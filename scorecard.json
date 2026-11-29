@@ -1,6 +1,6 @@
 {
  "about": "Daily Scoop forecasts graded against the La Porte airport (KPPO), same rules as laporteweathernow.com/track-record: temperatures count if within 3 degrees F; rain calls count at 50%+ (should rain) and 20% or less (should stay dry). Made by scripts/scorecard.py.",
- "generated": "2026-11-29T05:02:22-06:00",
+ "generated": "2026-11-29T12:39:31-06:00",
  "station": "La Porte Municipal Airport (KPPO)",
  "tolerance": 3,
  "since": "2026-09-27",
@@ -1562,12 +1562,23 @@
  },
  "days": [
   {
-   "date": "2026-11-30",
-   "fromPost": "2026-11-28",
+   "date": "2026-12-01",
+   "fromPost": "2026-11-29",
    "leadDays": 2,
    "forecast": {
-    "high": 39,
-    "low": 30,
+    "high": 45,
+    "low": 27,
+    "rain": 0
+   },
+   "status": "pending"
+  },
+  {
+   "date": "2026-11-30",
+   "fromPost": "2026-11-29",
+   "leadDays": 1,
+   "forecast": {
+    "high": 41,
+    "low": 32,
     "rain": 0
    },
    "status": "pending"
@@ -3198,36 +3209,6 @@
    "rain": {
     "hit": true,
     "kind": "likely"
-   },
-   "verdict": "close"
-  },
-  {
-   "date": "2026-09-30",
-   "fromPost": "2026-09-29",
-   "leadDays": 1,
-   "forecast": {
-    "high": 73,
-    "low": 58,
-    "rain": 30
-   },
-   "status": "scored",
-   "observed": {
-    "high": 64,
-    "low": 59,
-    "rained": true,
-    "rainText": "0.40 in of rain"
-   },
-   "high": {
-    "off": 9.0,
-    "hit": false
-   },
-   "low": {
-    "off": 1.0,
-    "hit": true
-   },
-   "rain": {
-    "hit": null,
-    "kind": "tossup"
    },
    "verdict": "close"
   }
