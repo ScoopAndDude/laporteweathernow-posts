@@ -1,26 +1,26 @@
 {
  "about": "Daily Scoop forecasts graded against the La Porte airport (KPPO), same rules as laporteweathernow.com/track-record: temperatures count if within 3 degrees F; rain calls count at 50%+ (should rain) and 20% or less (should stay dry). Made by scripts/scorecard.py.",
- "generated": "2026-11-28T12:10:11-06:00",
+ "generated": "2026-11-29T05:02:22-06:00",
  "station": "La Porte Municipal Airport (KPPO)",
  "tolerance": 3,
  "since": "2026-09-27",
  "window": {
   "days": 30,
-  "from": "2026-10-29",
-  "to": "2026-11-27"
+  "from": "2026-10-30",
+  "to": "2026-11-28"
  },
  "last30": {
   "days": 27,
   "highs": [
-   22,
+   21,
    27
   ],
   "lows": [
-   19,
+   20,
    27
   ],
   "rainLikely": [
-   11,
+   10,
    11
   ],
   "rainDry": [
@@ -28,25 +28,25 @@
    13
   ],
   "rain": [
-   24,
+   23,
    24
   ],
-  "highAvgOff": 2.2,
-  "lowAvgOff": 2.5
+  "highAvgOff": 2.3,
+  "lowAvgOff": 2.4
  },
  "allTime": {
-  "days": 55,
+  "days": 56,
   "highs": [
    40,
-   55
+   56
   ],
   "lows": [
-   39,
-   55
+   40,
+   56
   ],
   "rainLikely": [
    13,
-   15
+   16
   ],
   "rainDry": [
    32,
@@ -54,7 +54,7 @@
   ],
   "rain": [
    45,
-   47
+   48
   ],
   "highAvgOff": 2.6,
   "lowAvgOff": 2.6
@@ -62,9 +62,9 @@
  "bias": {
   "days": 27,
   "ready": true,
-  "high": -0.7,
+  "high": -0.9,
   "highDays": 27,
-  "low": 0.2,
+  "low": -0.0,
   "lowDays": 27,
   "note": "Average of (forecast minus airport reading) over the last 30 graded days; positive means we ran warm. Used to nudge the model blend once 14+ days are graded."
  },
@@ -88,6 +88,32 @@
    "blendHighAvgOff": 1.8
   },
   "days": [
+   {
+    "date": "2026-11-28",
+    "said": {
+     "nwsHigh": 49,
+     "blendHigh": 50,
+     "rain": 44
+    },
+    "status": "scored",
+    "observed": {
+     "high": 52,
+     "rained": false,
+     "rainText": "no rain recorded"
+    },
+    "nwsHigh": {
+     "off": 3.0,
+     "hit": true
+    },
+    "blendHigh": {
+     "off": 2.0,
+     "hit": true
+    },
+    "rain": {
+     "hit": null,
+     "kind": "tossup"
+    }
+   },
    {
     "date": "2026-11-27",
     "said": {
@@ -1505,34 +1531,34 @@
   ]
  },
  "latest": {
-  "date": "2026-11-27",
-  "fromPost": "2026-11-26",
+  "date": "2026-11-28",
+  "fromPost": "2026-11-27",
   "leadDays": 1,
   "forecast": {
-   "high": 46,
-   "low": 34,
-   "rain": 90
+   "high": 48,
+   "low": 32,
+   "rain": 70
   },
   "status": "scored",
   "observed": {
-   "high": 45,
-   "low": 36,
-   "rained": true,
-   "rainText": "0.09 in of rain"
+   "high": 52,
+   "low": 34,
+   "rained": false,
+   "rainText": "no rain recorded"
   },
   "high": {
-   "off": 1.0,
-   "hit": true
+   "off": 4.0,
+   "hit": false
   },
   "low": {
    "off": 2.0,
    "hit": true
   },
   "rain": {
-   "hit": true,
+   "hit": false,
    "kind": "likely"
   },
-  "verdict": "hit"
+  "verdict": "close"
  },
  "days": [
   {
@@ -1566,7 +1592,26 @@
     "low": 32,
     "rain": 70
    },
-   "status": "pending"
+   "status": "scored",
+   "observed": {
+    "high": 52,
+    "low": 34,
+    "rained": false,
+    "rainText": "no rain recorded"
+   },
+   "high": {
+    "off": 4.0,
+    "hit": false
+   },
+   "low": {
+    "off": 2.0,
+    "hit": true
+   },
+   "rain": {
+    "hit": false,
+    "kind": "likely"
+   },
+   "verdict": "close"
   },
   {
    "date": "2026-11-27",
@@ -3257,6 +3302,7 @@
   "2026-11-24": 24,
   "2026-11-25": 24,
   "2026-11-26": 24,
-  "2026-11-27": 24
+  "2026-11-27": 24,
+  "2026-11-28": 24
  }
 }
