@@ -1,11 +1,11 @@
 {
  "about": "The Shore Call: La Porte Weather Now's morning call for the La Porte County shore (Washington Park, Long Beach, Mount Baldy, the Michigan City harbor), made by fixed rules from National Weather Service forecasts and graded the next day against the Michigan City buoy (NDBC 45170), the Michigan City lighthouse station (MCYI3) and NWS snow reports. Our call, not a warning: NWS alerts always win. Rules: laporteweathernow.com/lake-michigan#shore-rules. Saved by the 'Shore Call' job (scripts/shore_call.py).",
- "updated": "2026-11-29T05:32:16-06:00",
+ "updated": "2026-11-30T05:32:22-06:00",
  "score": {
   "since": "2026-10-06",
-  "graded": 54,
+  "graded": 55,
   "hit": 35,
-  "close": 18,
+  "close": 19,
   "miss": 1
  },
  "marineCell": [
@@ -18,12 +18,173 @@
     7,
     67
    ],
-   "hours": 170,
-   "maxWaveFt": 8.0,
+   "hours": 171,
+   "maxWaveFt": 7.0,
    "elevationM": 175.8696
   }
  ],
  "calls": [
+  {
+   "date": "2026-11-30",
+   "made": "2026-11-30T05:32:22-06:00",
+   "counts": true,
+   "lake": "rough",
+   "swim": {
+    "call": null,
+    "why": "No swim forecast: the Weather Service's beach forecast runs from just before Memorial Day weekend through September, and there are no lifeguards out of season."
+   },
+   "piers": {
+    "call": "STAY OFF",
+    "why": "Waves up to 7 feet in the Weather Service's lake forecast, and a Small Craft Advisory is out."
+   },
+   "boats": {
+    "window": [
+     "15:00",
+     "20:00"
+    ],
+    "windowText": "3 p.m. to 8 p.m.",
+    "after": null,
+    "call": "GO",
+    "why": "Weather Service lake forecast for today: Northwest winds 15 to 20 knots becoming west 5 to 15 knots. Mostly sunny. Waves 4 to 7 feet subsiding to 2 to 3 feet. Small Craft Advisory out."
+   },
+   "band": null,
+   "alerts": [
+    {
+     "event": "Small Craft Advisory",
+     "when": "until 3 p.m.",
+     "zones": [
+      "New Buffalo to St. Joseph",
+      "Michigan City to New Buffalo"
+     ],
+     "sender": "NWS Northern Indiana"
+    },
+    {
+     "event": "Small Craft Advisory",
+     "when": "until noon",
+     "zones": [
+      "Burns Harbor to Michigan City"
+     ],
+     "sender": "NWS Chicago IL"
+    }
+   ],
+   "forecast": {
+    "waveMaxFt": 7,
+    "windMaxKt": 20,
+    "gustKt": null,
+    "waterF": 49
+   },
+   "nws": {
+    "lake": {
+     "issued": "2026-11-30T03:12-06:00",
+     "period": "Today",
+     "today": "Northwest winds 15 to 20 knots becoming west 5 to 15 knots. Mostly sunny. Waves 4 to 7 feet subsiding to 2 to 3 feet.",
+     "tonight": "Southwest winds 10 knots or less becoming south. Mostly clear in the evening, then becoming mostly cloudy. Waves 1 to 2 feet."
+    },
+    "beach": null
+   },
+   "hours": [
+    {
+     "hour": 6,
+     "status": "stay",
+     "waveFt": 6.0,
+     "windKt": 17,
+     "gustKt": 19
+    },
+    {
+     "hour": 7,
+     "status": "stay",
+     "waveFt": 6.0,
+     "windKt": 16,
+     "gustKt": 17
+    },
+    {
+     "hour": 8,
+     "status": "stay",
+     "waveFt": 5.0,
+     "windKt": 15,
+     "gustKt": 15
+    },
+    {
+     "hour": 9,
+     "status": "stay",
+     "waveFt": 5.0,
+     "windKt": 14,
+     "gustKt": 14
+    },
+    {
+     "hour": 10,
+     "status": "stay",
+     "waveFt": 4.0,
+     "windKt": 13,
+     "gustKt": 14
+    },
+    {
+     "hour": 11,
+     "status": "stay",
+     "waveFt": 4.0,
+     "windKt": 12,
+     "gustKt": 14
+    },
+    {
+     "hour": 12,
+     "status": "stay",
+     "waveFt": 3.0,
+     "windKt": 10,
+     "gustKt": 13
+    },
+    {
+     "hour": 13,
+     "status": "stay",
+     "waveFt": 3.0,
+     "windKt": 9,
+     "gustKt": 12
+    },
+    {
+     "hour": 14,
+     "status": "stay",
+     "waveFt": 3.0,
+     "windKt": 8,
+     "gustKt": 12
+    },
+    {
+     "hour": 15,
+     "status": "go",
+     "waveFt": 2.0,
+     "windKt": 8,
+     "gustKt": 11
+    },
+    {
+     "hour": 16,
+     "status": "go",
+     "waveFt": 2.0,
+     "windKt": 7,
+     "gustKt": 11
+    },
+    {
+     "hour": 17,
+     "status": "go",
+     "waveFt": 2.0,
+     "windKt": 6,
+     "gustKt": 8
+    },
+    {
+     "hour": 18,
+     "status": "go",
+     "waveFt": 2.0,
+     "windKt": 6,
+     "gustKt": 6
+    },
+    {
+     "hour": 19,
+     "status": "go",
+     "waveFt": 1.0,
+     "windKt": 6,
+     "gustKt": 6
+    }
+   ],
+   "grade": null,
+   "headline": "Rough lake: stay off the piers, small boats GO 3 p.m. to 8 p.m."
+  },
   {
    "date": "2026-11-29",
    "made": "2026-11-29T05:32:16-06:00",
@@ -82,107 +243,19 @@
     },
     "beach": null
    },
-   "hours": [
-    {
-     "hour": 6,
-     "status": "go",
-     "waveFt": 0.0,
-     "windKt": 5,
-     "gustKt": 6
+   "grade": {
+    "wind": {
+     "called": "breezy",
+     "calledKt": 20,
+     "measuredKt": 29,
+     "measured": "strong",
+     "where": "Michigan City lighthouse",
+     "result": "close"
     },
-    {
-     "hour": 7,
-     "status": "go",
-     "waveFt": 0.0,
-     "windKt": 4,
-     "gustKt": 6
-    },
-    {
-     "hour": 8,
-     "status": "go",
-     "waveFt": 0.0,
-     "windKt": 4,
-     "gustKt": 6
-    },
-    {
-     "hour": 9,
-     "status": "go",
-     "waveFt": 0.0,
-     "windKt": 4,
-     "gustKt": 7
-    },
-    {
-     "hour": 10,
-     "status": "go",
-     "waveFt": 0.0,
-     "windKt": 5,
-     "gustKt": 8
-    },
-    {
-     "hour": 11,
-     "status": "go",
-     "waveFt": 0.0,
-     "windKt": 5,
-     "gustKt": 9
-    },
-    {
-     "hour": 12,
-     "status": "go",
-     "waveFt": 0.0,
-     "windKt": 7,
-     "gustKt": 10
-    },
-    {
-     "hour": 13,
-     "status": "go",
-     "waveFt": 0.0,
-     "windKt": 9,
-     "gustKt": 13
-    },
-    {
-     "hour": 14,
-     "status": "go",
-     "waveFt": 0.0,
-     "windKt": 11,
-     "gustKt": 16
-    },
-    {
-     "hour": 15,
-     "status": "stay",
-     "waveFt": 1.0,
-     "windKt": 14,
-     "gustKt": 17
-    },
-    {
-     "hour": 16,
-     "status": "stay",
-     "waveFt": 2.0,
-     "windKt": 16,
-     "gustKt": 19
-    },
-    {
-     "hour": 17,
-     "status": "stay",
-     "waveFt": 3.0,
-     "windKt": 18,
-     "gustKt": 21
-    },
-    {
-     "hour": 18,
-     "status": "stay",
-     "waveFt": 4.0,
-     "windKt": 20,
-     "gustKt": 25
-    },
-    {
-     "hour": 19,
-     "status": "stay",
-     "waveFt": 6.0,
-     "windKt": 23,
-     "gustKt": 27
-    }
-   ],
-   "grade": null,
+    "result": "close",
+    "note": "Waves not graded: the Michigan City buoy didn't report (it's out of the water from late fall to spring).",
+    "graded": "2026-11-30T05:32-06:00"
+   },
    "headline": "Choppy lake: careful on the piers, small boats GO 6 a.m. to 3 p.m."
   },
   {
@@ -991,40 +1064,12 @@
    "made": "2026-11-16T05:32:24-06:00",
    "counts": true,
    "lake": "calm",
-   "swim": {
-    "call": null,
-    "why": "No swim forecast: the Weather Service's beach forecast runs from just before Memorial Day weekend through September, and there are no lifeguards out of season."
-   },
-   "piers": {
-    "call": "OK",
-    "why": "Waves up to 1 foot in the Weather Service's lake forecast. Piers are slick and the water is cold: stay back from the edge."
-   },
-   "boats": {
-    "window": [
-     "06:00",
-     "20:00"
-    ],
-    "windowText": "6 a.m. to 8 p.m.",
-    "after": null,
-    "call": "GO",
-    "why": "Weather Service lake forecast for today: Southwest winds 5 to 10 knots. Sunny. Waves 1 foot or less."
-   },
-   "band": null,
-   "alerts": [],
+   "headline": "Calm lake: piers OK, small boats GO 6 a.m. to 8 p.m.",
    "forecast": {
     "waveMaxFt": 1,
     "windMaxKt": 10,
     "gustKt": null,
     "waterF": 52
-   },
-   "nws": {
-    "lake": {
-     "issued": "2026-11-16T02:01-06:00",
-     "period": "Today",
-     "today": "Southwest winds 5 to 10 knots. Sunny. Waves 1 foot or less.",
-     "tonight": "South winds 5 to 15 knots becoming southwest. Mostly clear. Waves 2 feet or less."
-    },
-    "beach": null
    },
    "grade": {
     "wind": {
@@ -1039,7 +1084,16 @@
     "note": "Waves not graded: the Michigan City buoy didn't report (it's out of the water from late fall to spring).",
     "graded": "2026-11-17T05:32-06:00"
    },
-   "headline": "Calm lake: piers OK, small boats GO 6 a.m. to 8 p.m."
+   "swim": {
+    "call": null
+   },
+   "piers": {
+    "call": "OK"
+   },
+   "boats": {
+    "call": "GO",
+    "windowText": "6 a.m. to 8 p.m."
+   }
   },
   {
    "date": "2026-11-15",
