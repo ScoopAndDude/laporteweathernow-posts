@@ -243,23 +243,25 @@
   "hourlyFrom": "2026-12-04T05:47:00-06:00"
  },
  "published": {
-  "time": "2026-12-04T12:02:00-06:00",
+  "time": "2026-12-04T13:02:00-06:00",
   "alertKeys": [],
   "alerts": [],
   "changes": [
    {
     "k": "day 2026-12-04",
     "was": "Today",
-    "now": "Today",
+    "now": "This Afternoon",
     "shortWas": "Rain",
     "shortNow": "Chance Light Rain",
     "field": "rain",
     "from": 100,
-    "to": 50
+    "to": 30
    }
   ],
-  "off": [],
-  "paragraph": "Automatic update, 12:02 p.m.: Since the Scoop below was written, NWS has lowered its chance of rain for today to 50% (from 100%). At 11:15 a.m. the La Porte airport reported cloudy and 54 degrees. There are no watches, warnings, or advisories for La Porte County right now."
+  "off": [
+   "wet"
+  ],
+  "paragraph": "Automatic update, 1:02 p.m.: Since the Scoop below was written, NWS has lowered its chance of rain for this afternoon to 30% (from 100% for the whole day). At 12:15 p.m. the La Porte airport reported light drizzle and fog/mist and 54 degrees. NWS's earlier hour-by-hour forecast gave that hour only a 16% chance of rain. There are no watches, warnings, or advisories for La Porte County right now."
  },
  "alertRows": [],
  "missing": [],
@@ -275,6 +277,10 @@
   {
    "time": "2026-12-04T12:02:00-06:00",
    "why": "NWS forecast day 2026-12-04 rain 100->50"
+  },
+  {
+   "time": "2026-12-04T13:02:00-06:00",
+   "why": "NWS forecast day 2026-12-04 rain 100->30; airport running wet"
   }
  ]
 }
