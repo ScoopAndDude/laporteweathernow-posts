@@ -1,0 +1,198 @@
+{
+  "about": "The Daily Video for La Porte Weather Now (scripts/daily_video.py): official NWS weather, read aloud.",
+  "date": "2026-12-05",
+  "planned": "2026-12-05T06:02:00-06:00",
+  "source": "nws",
+  "forecastUpdated": "2026-12-05T11:29:34+00:00",
+  "observationTime": "2026-12-05T05:15:00-06:00",
+  "alerts": [],
+  "shortFused": [],
+  "hook": {
+    "kind": "normal",
+    "score": 63,
+    "big": "56°",
+    "small": "17° above normal",
+    "say": "LaPorte, ready for 56° in early December? That's about 17° above normal.",
+    "when": "today"
+  },
+  "hookOptions": [
+    {
+      "kind": "normal",
+      "score": 63,
+      "say": "LaPorte, ready for 56° in early December? That's about 17° above normal."
+    },
+    {
+      "kind": "normal",
+      "score": 55,
+      "say": "LaPorte, ready for 54° Sunday? That's about 15° above normal."
+    },
+    {
+      "kind": "plain",
+      "score": 10,
+      "say": "How's today looking, LaPorte? Patchy fog, then mostly cloudy, high near 56°."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "hook",
+      "label": "LAPORTE · SATURDAY, DEC. 5",
+      "big": "56°",
+      "small": "17° above normal",
+      "icon": "fog",
+      "tone": "warm",
+      "hookKind": "normal",
+      "say": "LaPorte, ready for 56° in early December? That's about 17° above normal.",
+      "ask": [
+        "LaPorte, ready for",
+        "in early December?"
+      ],
+      "sayParts": [
+        "LaPorte, ready for 56° in early December?",
+        "That's about 17° above normal."
+      ],
+      "spoken": "La Port, ready for fifty-six degrees in early December? That's about seventeen degrees above normal.",
+      "spokenParts": [
+        "La Port, ready for fifty-six degrees in early December?",
+        "That's about seventeen degrees above normal."
+      ],
+      "factAfter": 3.91,
+      "voiceFile": "voice/hook.wav",
+      "voiceSeconds": 6.75,
+      "start": 0.0,
+      "duration": 7.15,
+      "voiceAt": 0.04,
+      "factAt": 3.83
+    },
+    {
+      "id": "today",
+      "sun": null,
+      "kind": "period",
+      "title": "TODAY",
+      "date": "Saturday, Dec. 5",
+      "temp": 56,
+      "tempLabel": "HIGH",
+      "icon": "fog",
+      "text": "Patchy fog, then mostly cloudy",
+      "sentence": "Patchy fog, then mostly cloudy",
+      "rain": null,
+      "note": null,
+      "hours": [
+        {
+          "label": "6 AM",
+          "temp": 50,
+          "pop": 2
+        },
+        {
+          "label": "8 AM",
+          "temp": 51,
+          "pop": 2
+        },
+        {
+          "label": "10 AM",
+          "temp": 53,
+          "pop": 2
+        },
+        {
+          "label": "12 PM",
+          "temp": 55,
+          "pop": 6
+        },
+        {
+          "label": "2 PM",
+          "temp": 55,
+          "pop": 11
+        },
+        {
+          "label": "4 PM",
+          "temp": 55,
+          "pop": 13
+        }
+      ],
+      "say": "Today: patchy fog, then mostly cloudy. High 56. Tonight: low 47.",
+      "next": {
+        "name": "Tonight",
+        "temp": 47,
+        "tempLabel": "LOW"
+      },
+      "spoken": "Today: patchy fog, then mostly cloudy. High fifty-six. Tonight: low forty-seven.",
+      "voiceFile": "voice/today.wav",
+      "voiceSeconds": 5.42,
+      "start": 7.15,
+      "duration": 5.82,
+      "voiceAt": 7.25
+    },
+    {
+      "id": "days",
+      "kind": "days",
+      "title": "NEXT 3 DAYS",
+      "days": [
+        {
+          "name": "Sun",
+          "day": "Sunday",
+          "hi": 54,
+          "lo": 35,
+          "pop": 100,
+          "icon": "rain",
+          "text": "Light rain",
+          "short": "Light Rain",
+          "star": false
+        },
+        {
+          "name": "Mon",
+          "day": "Monday",
+          "hi": 40,
+          "lo": 27,
+          "pop": 20,
+          "icon": "mix",
+          "text": "A slight chance of rain and snow",
+          "short": "Slight Chance Rain And Snow then Mostly Sunny",
+          "star": false
+        },
+        {
+          "name": "Tue",
+          "day": "Tuesday",
+          "hi": 44,
+          "lo": 27,
+          "pop": null,
+          "icon": "sun",
+          "text": "Sunny",
+          "short": "Sunny",
+          "star": false
+        }
+      ],
+      "say": "Sunday: light rain, 54.",
+      "spoken": "Sunday: light rain, fifty-four.",
+      "voiceFile": "voice/days.wav",
+      "voiceSeconds": 2.38,
+      "start": 12.97,
+      "duration": 3.2,
+      "voiceAt": 13.07
+    },
+    {
+      "id": "end",
+      "kind": "end",
+      "say": "laporteweathernow.com.",
+      "spoken": "La Port Weather Now dot com.",
+      "voiceFile": "voice/end.wav",
+      "voiceSeconds": 2.02,
+      "start": 16.17,
+      "duration": 2.42,
+      "voiceAt": 16.27
+    }
+  ],
+  "caption": "LaPorte weather for Saturday, Dec. 5, from the National Weather Service:\nToday: Patchy fog, then mostly cloudy. High 56.\nTonight: Mostly cloudy. Low 47.\nSunday: Light rain, high 54. Monday: A slight chance of rain and snow, high 40. Tuesday: Sunny, high 44.\nToday's Daily Scoop: Mostly cloudy near 56; rain or snow likely Sunday\nFree forecast every morning: laporteweathernow.com\nNo hype. Just the forecast.\n#LaPorte #LaPorteIndiana #LaPorteCounty #IndianaWeather #NWIndiana",
+  "words": 36,
+  "mode": "auto",
+  "normalsStation": {
+    "id": "USC00124837",
+    "name": "LAPORTE, IN US",
+    "km": 1.0
+  },
+  "seconds": 18.59,
+  "voice": "Kokoro-82M af_heart, speed 1.1",
+  "video": "laporte-2026-12-05.mp4",
+  "cover": "cover.jpg",
+  "bytes": 8017944,
+  "rendered": "2026-12-05T06:04:14-06:00"
+}
