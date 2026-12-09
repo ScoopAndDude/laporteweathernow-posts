@@ -1,6 +1,6 @@
 {
  "about": "Official weather for La Porte, Indiana, saved by a GitHub job for the Daily Scoop (laporteweathernow.com/daily-scoop). Copied from NWS, SPC and WPC as-is; see scripts/nws_snapshot.py.",
- "fetched": "2026-12-08T15:53:33-06:00",
+ "fetched": "2026-12-09T05:02:17-06:00",
  "place": "La Porte, IN",
  "lat": 41.6081,
  "lon": -86.7189,
@@ -23,66 +23,44 @@
  },
  "observation": {
   "station": "KPPO (La Porte Municipal Airport)",
-  "time": "2026-12-08T14:55:00-06:00",
-  "weather": "",
-  "temperatureF": 45,
-  "dewpointF": 32,
-  "humidityPercent": 61,
+  "time": "2026-12-09T04:15:00-06:00",
+  "weather": "Clear",
+  "temperatureF": 25,
+  "dewpointF": 25,
+  "humidityPercent": 100,
   "wind": {
-   "from": "SW",
-   "degrees": 230,
-   "mph": 11,
+   "from": "S",
+   "degrees": 190,
+   "mph": 3,
    "gustMph": null
   },
-  "visibilityMiles": 10.0,
-  "pressureInHg": 30.1,
-  "metar": ""
+  "visibilityMiles": 8.0,
+  "pressureInHg": 30.09,
+  "metar": "KPPO 091015Z AUTO 19003KT 8SM CLR M04/M04 A3009 RMK AO2"
  },
  "forecast": {
-  "updated": "2026-12-08T21:00:15+00:00",
-  "generated": "2026-12-08T21:17:15+00:00",
+  "updated": "2026-12-09T09:29:30+00:00",
+  "generated": "2026-12-09T11:02:17+00:00",
   "timesNote": "Clock times in the forecast wording are already in America/Chicago (La Porte's real time). NWS writes them in America/Indiana/Indianapolis, which it has on file for La Porte by mistake.",
   "periods": [
    {
-    "name": "This Afternoon",
-    "start": "2026-12-08T16:00:00-05:00",
-    "end": "2026-12-08T18:00:00-05:00",
-    "isDaytime": true,
-    "temperatureF": 46,
-    "rainChancePercent": 0,
-    "wind": "SW 10 mph",
-    "short": "Sunny",
-    "detailed": "Sunny. High near 46, with temperatures falling to around 41 in the afternoon. Southwest wind around 10 mph."
-   },
-   {
-    "name": "Tonight",
-    "start": "2026-12-08T18:00:00-05:00",
-    "end": "2026-12-09T06:00:00-05:00",
-    "isDaytime": false,
-    "temperatureF": 27,
-    "rainChancePercent": 0,
-    "wind": "SW 0 to 10 mph",
-    "short": "Mostly Clear",
-    "detailed": "Mostly clear, with a low around 27. Southwest wind 0 to 10 mph."
-   },
-   {
-    "name": "Wednesday",
+    "name": "Today",
     "start": "2026-12-09T06:00:00-05:00",
     "end": "2026-12-09T18:00:00-05:00",
     "isDaytime": true,
-    "temperatureF": 44,
+    "temperatureF": 45,
     "rainChancePercent": 0,
     "wind": "SW 0 to 10 mph",
-    "short": "Mostly Sunny",
-    "detailed": "Mostly sunny, with a high near 44. Southwest wind 0 to 10 mph."
+    "short": "Patchy Fog then Sunny",
+    "detailed": "Patchy fog before 6am. Sunny, with a high near 45. Southwest wind 0 to 10 mph."
    },
    {
-    "name": "Wednesday Night",
+    "name": "Tonight",
     "start": "2026-12-09T18:00:00-05:00",
     "end": "2026-12-10T06:00:00-05:00",
     "isDaytime": false,
     "temperatureF": 28,
-    "rainChancePercent": 7,
+    "rainChancePercent": 1,
     "wind": "S 5 mph",
     "short": "Partly Cloudy",
     "detailed": "Partly cloudy, with a low around 28. South wind around 5 mph."
@@ -92,44 +70,44 @@
     "start": "2026-12-10T06:00:00-05:00",
     "end": "2026-12-10T18:00:00-05:00",
     "isDaytime": true,
-    "temperatureF": 41,
-    "rainChancePercent": 43,
-    "wind": "SW 5 to 10 mph",
-    "short": "Slight Chance Light Snow then Chance Light Rain",
-    "detailed": "A slight chance of snow before 6am, then a chance of rain. Mostly cloudy, with a high near 41. Southwest wind 5 to 10 mph. Chance of precipitation is 40%."
+    "temperatureF": 42,
+    "rainChancePercent": 45,
+    "wind": "SW 0 to 10 mph",
+    "short": "Mostly Cloudy then Chance Light Rain",
+    "detailed": "A chance of rain after 11am. Mostly cloudy, with a high near 42. Southwest wind 0 to 10 mph. Chance of precipitation is 50%."
    },
    {
     "name": "Thursday Night",
     "start": "2026-12-10T18:00:00-05:00",
     "end": "2026-12-11T06:00:00-05:00",
     "isDaytime": false,
-    "temperatureF": 31,
-    "rainChancePercent": 43,
-    "wind": "NW 10 mph",
-    "short": "Chance Rain And Snow",
-    "detailed": "A chance of rain before 9pm, then a chance of rain and snow between 9pm and midnight. Mostly cloudy, with a low around 31. Chance of precipitation is 40%."
+    "temperatureF": 32,
+    "rainChancePercent": 41,
+    "wind": "NW 5 to 10 mph",
+    "short": "Chance Light Rain",
+    "detailed": "A chance of rain before midnight. Mostly cloudy, with a low around 32. Northwest wind 5 to 10 mph. Chance of precipitation is 40%."
    },
    {
     "name": "Friday",
     "start": "2026-12-11T06:00:00-05:00",
     "end": "2026-12-11T18:00:00-05:00",
     "isDaytime": true,
-    "temperatureF": 40,
+    "temperatureF": 41,
     "rainChancePercent": 4,
-    "wind": "W 5 to 10 mph",
+    "wind": "W 5 mph",
     "short": "Mostly Sunny",
-    "detailed": "Mostly sunny, with a high near 40."
+    "detailed": "Mostly sunny, with a high near 41. West wind around 5 mph."
    },
    {
     "name": "Friday Night",
     "start": "2026-12-11T18:00:00-05:00",
     "end": "2026-12-12T06:00:00-05:00",
     "isDaytime": false,
-    "temperatureF": 30,
+    "temperatureF": 31,
     "rainChancePercent": 0,
     "wind": "S 5 to 10 mph",
     "short": "Mostly Clear",
-    "detailed": "Mostly clear, with a low around 30."
+    "detailed": "Mostly clear, with a low around 31."
    },
    {
     "name": "Saturday",
@@ -137,32 +115,32 @@
     "end": "2026-12-12T18:00:00-05:00",
     "isDaytime": true,
     "temperatureF": 52,
-    "rainChancePercent": 2,
+    "rainChancePercent": 5,
     "wind": "S 10 to 15 mph",
-    "short": "Sunny",
-    "detailed": "Sunny, with a high near 52."
+    "short": "Mostly Sunny",
+    "detailed": "Mostly sunny, with a high near 52."
    },
    {
     "name": "Saturday Night",
     "start": "2026-12-12T18:00:00-05:00",
     "end": "2026-12-13T06:00:00-05:00",
     "isDaytime": false,
-    "temperatureF": 37,
-    "rainChancePercent": 37,
-    "wind": "SW 5 to 15 mph",
+    "temperatureF": 38,
+    "rainChancePercent": 41,
+    "wind": "S 10 to 15 mph",
     "short": "Chance Light Rain",
-    "detailed": "A chance of rain after 6pm. Mostly cloudy, with a low around 37. Chance of precipitation is 40%."
+    "detailed": "A chance of rain after 6pm. Mostly cloudy, with a low around 38. Chance of precipitation is 40%."
    },
    {
     "name": "Sunday",
     "start": "2026-12-13T06:00:00-05:00",
     "end": "2026-12-13T18:00:00-05:00",
     "isDaytime": true,
-    "temperatureF": 45,
-    "rainChancePercent": 39,
-    "wind": "W 5 mph",
+    "temperatureF": 43,
+    "rainChancePercent": 41,
+    "wind": "SW 5 to 10 mph",
     "short": "Chance Light Rain",
-    "detailed": "A chance of rain. Mostly cloudy, with a high near 45. Chance of precipitation is 40%."
+    "detailed": "A chance of rain. Mostly cloudy, with a high near 43. Chance of precipitation is 40%."
    },
    {
     "name": "Sunday Night",
@@ -170,54 +148,68 @@
     "end": "2026-12-14T06:00:00-05:00",
     "isDaytime": false,
     "temperatureF": 30,
-    "rainChancePercent": 53,
-    "wind": "NW 0 to 5 mph",
+    "rainChancePercent": 36,
+    "wind": "SE 0 to 5 mph",
     "short": "Chance Rain And Snow",
-    "detailed": "A chance of rain before 9pm, then a chance of rain and snow. Mostly cloudy, with a low around 30."
+    "detailed": "A chance of rain before 9pm, then a chance of rain and snow. Mostly cloudy, with a low around 30. Chance of precipitation is 40%."
    },
    {
     "name": "Monday",
     "start": "2026-12-14T06:00:00-05:00",
     "end": "2026-12-14T18:00:00-05:00",
     "isDaytime": true,
-    "temperatureF": 43,
-    "rainChancePercent": 54,
-    "wind": "NW 5 to 10 mph",
+    "temperatureF": 42,
+    "rainChancePercent": 36,
+    "wind": "N 5 to 10 mph",
     "short": "Chance Rain And Snow",
-    "detailed": "A chance of rain and snow. Partly sunny, with a high near 43."
+    "detailed": "A chance of rain and snow. Partly sunny, with a high near 42. Chance of precipitation is 40%."
    },
    {
     "name": "Monday Night",
     "start": "2026-12-14T18:00:00-05:00",
     "end": "2026-12-15T06:00:00-05:00",
     "isDaytime": false,
-    "temperatureF": 29,
-    "rainChancePercent": 35,
-    "wind": "W 5 mph",
-    "short": "Chance Rain And Snow then Partly Cloudy",
-    "detailed": "A chance of rain and snow before 6pm. Partly cloudy, with a low around 29."
+    "temperatureF": 28,
+    "rainChancePercent": 22,
+    "wind": "W 5 to 10 mph",
+    "short": "Slight Chance Light Rain then Mostly Cloudy",
+    "detailed": "A slight chance of rain before 6pm. Mostly cloudy, with a low around 28."
+   },
+   {
+    "name": "Tuesday",
+    "start": "2026-12-15T06:00:00-05:00",
+    "end": "2026-12-15T18:00:00-05:00",
+    "isDaytime": true,
+    "temperatureF": 39,
+    "rainChancePercent": 9,
+    "wind": "SW 5 to 10 mph",
+    "short": "Mostly Sunny",
+    "detailed": "Mostly sunny, with a high near 39."
+   },
+   {
+    "name": "Tuesday Night",
+    "start": "2026-12-15T18:00:00-05:00",
+    "end": "2026-12-16T06:00:00-05:00",
+    "isDaytime": false,
+    "temperatureF": 26,
+    "rainChancePercent": 7,
+    "wind": "SW 5 mph",
+    "short": "Partly Cloudy",
+    "detailed": "Partly cloudy, with a low around 26."
    }
   ]
  },
  "rain": {
   "note": "NWS forecast grid rain totals (QPF) for the La Porte grid point; the forecast text's own wording comes first.",
   "next24hInches": 0.0,
-  "next72hInches": 0.04,
+  "next72hInches": 0.09,
   "byPeriod": [
    {
-    "name": "This Afternoon",
+    "name": "Today",
     "inches": 0.0
    },
    {
     "name": "Tonight",
-    "inches": 0.0
-   },
-   {
-    "name": "Wednesday",
-    "inches": 0.0
-   },
-   {
-    "name": "Wednesday Night",
     "inches": 0.0
    },
    {
@@ -226,7 +218,7 @@
    },
    {
     "name": "Thursday Night",
-    "inches": 0.02
+    "inches": 0.07
    },
    {
     "name": "Friday",
@@ -238,7 +230,7 @@
    },
    {
     "name": "Saturday",
-    "inches": 0
+    "inches": 0.0
    },
    {
     "name": "Saturday Night",
@@ -259,6 +251,14 @@
    {
     "name": "Monday Night",
     "inches": 0
+   },
+   {
+    "name": "Tuesday",
+    "inches": 0
+   },
+   {
+    "name": "Tuesday Night",
+    "inches": 0
    }
   ]
  },
@@ -266,16 +266,16 @@
  "alertsNearby": {
   "indiana": [
    {
-    "id": "urn:oid:2.49.0.1.840.0.70faef88af2bdcf120e30c17d8f0802b5ee4d9df.001.1",
+    "id": "urn:oid:2.49.0.1.840.0.a0a58927ae66200293714a5530109c34704cf9ba.001.1",
     "event": "Flood Warning",
-    "headline": "Flood Warning issued December 8 at 11:30AM EST until December 10 at 1:00AM EST by NWS Indianapolis IN",
-    "nwsHeadline": "FLOOD WARNING NOW IN EFFECT UNTIL LATE WEDNESDAY NIGHT",
+    "headline": "Flood Warning issued December 8 at 10:07PM EST until December 9 at 9:00PM EST by NWS Indianapolis IN",
+    "nwsHeadline": "FLOOD WARNING NOW IN EFFECT UNTIL WEDNESDAY EVENING",
     "area": "Jackson, IN; Lawrence, IN; Washington, IN",
     "sender": "NWS Indianapolis IN",
-    "sent": "2026-12-08T11:30:00-05:00",
-    "onset": "2026-12-08T11:30:00-05:00",
-    "ends": "2026-12-10T01:00:00-05:00",
-    "expires": "2026-12-08T23:30:00-05:00",
+    "sent": "2026-12-08T22:07:00-05:00",
+    "onset": "2026-12-08T22:07:00-05:00",
+    "ends": "2026-12-09T21:00:00-05:00",
+    "expires": "2026-12-09T13:00:00-05:00",
     "messageType": "Update",
     "severity": "Severe",
     "certainty": "Observed",
@@ -285,35 +285,26 @@
   "nearbyCountiesFullText": []
  },
  "discussion": {
-  "issued": "2026-12-08T12:37:00-06:00",
-  "ageHours": 3.3,
-  "text": "000\nFXUS63 KIWX 081837\nAFDIWX\n\nArea Forecast Discussion\nNational Weather Service Northern Indiana\n137 PM EST Tue Dec 8 2026\n\n.KEY MESSAGES...\n\n- Breezy for the remainder of the daytime hours.\n\n- There is a 20% to 40% chance of rain showers Thursday. Cannot\n  completely rule out a few snowflakes early Thursday morning\n  and again Thursday night.\n\n- Another period of rain is possible Sunday (40-80% chance).\n \n&&\n\n.DISCUSSION...\nIssued at 136 PM EST Tue Dec 8 2026\n\nHigh pressure over the Southeast US extends through the far southern \nreaches of the Great Lakes this afternoon. Zonal flow aloft is \nkeeping temperatures close to normal for the onset of December.\nBreezy, however with a deepening low over Newfoundland and \nLabrador. A weakening pressure gradient tonight and the presence\nof high pressure may permit patchy fog early Wednesday, yet the\ndepth of low- level saturation on forecast soundings leaves \nsomething to be desired. The primary forecast concerns for this \npackage are a clipper on Thursday and a synoptic low to end the \nweekend. \n\nAn emerging trough in the Lee of the Rockies early Thursday faces \nmeager moisture transport with a subtropical jet focused along the \neastern seaboard, and Pacific Moisture confined to interior Ontario \nwith a trough there. The result is a moisture-starved quick-moving\nsystem Thursday. Warm air advection ahead of this feature along\nwith a DGZ in excess of 10k FT favors rain. Furthermore, the \ndaytime arrival of this disturbance looks to preclude any \nfreezing rain concern as well. Cold air behind this shortwave \nelicits a brief lake effect response bringing a 20-40% chance of\nrain and snow showers. The swift pace of the wave means \nnorthwest flow behind the system is fleeting. \n\nA continued progressive upper-air pattern then ushers in our next \nlongwave trough, lifting in from Texas late Sunday. Plenty of warm \nair is noted ahead of this system. However, depending on how quickly \nthe subsequent surface low can wrap up, a period of snow is within \nthe realm of possibility. Alternatively, a delayed dose of cold air \nadvection would keep this system all-rain for our local area. There \nhas been some waffling of this feature, and so rain/snow is the \nforecast for now.\n\n&&\n\n.AVIATION /18Z TAFS THROUGH 18Z WEDNESDAY/...\nIssued at 1210 PM EST Tue Dec 8 2026\n\nVFR conditions expected through the period with only passing\nhigh clouds. Mainly light S-SW winds, with a few gusts up to \naround 22 knots possible at both sites this afternoon.\n\n&&\n\n.IWX WATCHES/WARNINGS/ADVISORIES...\nIN...None.\nOH...None.\nMI...None.\nMARINE...Small Craft Advisory until 4 PM EST this afternoon for LMZ043.\n\n&&\n\n$$\n\nDISCUSSION...Brown\nAVIATION...Cobb"
+  "issued": "2026-12-09T00:06:00-06:00",
+  "ageHours": 4.9,
+  "text": "000\nFXUS63 KIWX 090606\nAFDIWX\n\nArea Forecast Discussion\nNational Weather Service Northern Indiana\n106 AM EST Wed Dec 9 2026\n\n.KEY MESSAGES...\n\n- Dry and seasonable today with highs in the mid 40s.\n\n- Light rain is likely at times Thursday afternoon and evening.\n  A few light snow showers possible late Thursday but no \n  accumulation is expected. \n\n- Seasonable this week with highs in the low to mid 40s and lows in \n the 20s.\n\n- Additional periods of rain possible Sunday into Monday.\n\n&&\n\n.DISCUSSION...\nIssued at 106 AM EST Wed Dec 9 2026\n\nA large area of surface high pressure centered over the mid \nMississippi River valley will keep things dry through at least the \nfirst half of Thursday. Much like last night, increased radiational \ncooling due to mostly clear skies will result in temperatures \ndropping into the 20s. With light winds as well, I wouldn't be \nsurprised if some patchy fog develops between now and daybreak. \nTemperatures warm to near normal with highs in the low 40s by the \nafternoon with WAA from light southerly winds.\n\nThe next system (albeit weak) arrives Thursday with an upper \nlevel trough pivoting through the Great Lakes. Have maintained \n20-60% PoPs starting Thursday afternoon through Thursday night. \nThe best chances for any precipitation will be across northern \nand central Indiana as hi-res guidance has trended further south\nwith this system over the past 12-24 hours. With a 500 mb vort \nmax pivoting south of the area across the Ohio River valley, \nhave kept the highest chances for PoPs south of US 24. Forecast \nsoundings continue to depict the dominant precip type to be \nrain, but some light snow could mix in briefly Thursday night as\ncold air wraps with CAA in on the back side of the trough after\nsunset. There is very limited moisture with this system so \nprecipitation will be fairly light throughout the day Thursday. \nNo snow accumulation is expected.\n\nNear to slightly warmer than normal temperatures continue into the \nupcoming weekend with highs in the 40s to low 50s. Saturday will be \nthe warmest day of the week; increased WAA ahead of the next system \nwill boost temperatures into the low 50s for highs. A progressive, \nactive weather pattern continues as the next system arrives Sunday \ninto Monday. A developing area of low pressure lifting into the Ohio \nRiver Valley and subsequent cold front passing through will bring \nadditional chances for rain to the area. With a lack of snowpack to \nour northwest and a very delayed start to winter this year, I am \nskeptical if this system will be one to break the recent mild and \nrainy stretch. Models have recently struggled beyond 3-5 days with \nbringing into too much cold air so despite what is shown by mid to \nlong range models, it is highly uncertain if any snow will wrap in \non the backside of this system. Have maintained just a brief chance \nfor rain/snow mix Monday morning until this becomes more clear.\n\n&&\n\n.AVIATION /06Z TAFS THROUGH 06Z THURSDAY/...\nIssued at 1225 AM EST Wed Dec 9 2026\n\nRidge of high pressure slowly drifts eastward this period and \nreturn flow will bring increasing midlevel moisture/clouds\ntoday. Low levels remain very dry though and VFR is expected to\npersist through the period with light SW winds. The next trough\nand associated rain/lower ceilings arrives on Thursday but any \nimpacts will likely not arrive until after 12Z Thursday.\n\n&&\n\n.IWX WATCHES/WARNINGS/ADVISORIES...\nIN...None.\nOH...None.\nMI...None.\nMARINE...None.\n\n&&\n\n$$\n\nDISCUSSION...Johnson\nAVIATION...AGD"
  },
  "hazardousWeatherOutlook": null,
  "hydrologicOutlook": null,
  "spc": [
   {
    "day": 1,
-   "valid": "202612082000",
-   "expires": "202612091200",
+   "valid": "202612091200",
+   "expires": "202612101200",
    "riskAtLaPorte": "No thunderstorm or severe risk area",
    "riskAreasAnywhere": [
     "General Thunderstorms Risk"
    ],
-   "summary": "Severe thunderstorms are not forecast across the U.S. today and tonight.",
-   "text": "SPC AC 081930\n\n   Day 1 Convective Outlook  \n   NWS Storm Prediction Center Norman OK\n   0130 PM CST Tue Dec 08 2026\n\n   Valid 082000Z - 091200Z\n\n   ...NO SEVERE THUNDERSTORM AREAS FORECAST...\n\n   ...SUMMARY...\n   Severe thunderstorms are not forecast across the U.S. today and\n   tonight.\n\n   ...20z Update...\n   Adjustments were made to remove thunder chances from the Pacific\n   Northwest. A few isolated storms may still develop across portions\n   of southeast Florida later this afternoon. See previous discussion\n   below for more information.\n\n   ..Halbert-E.. 12/08/2026\n\n   .PREV DISCUSSION... /ISSUED 1016 AM CST Tue Dec 08 2026/\n\n   ...Synopsis...\n   A potent 500-mb speed max over the eastern Pacific will move across\n   the Pacific Northwest and into the northern Rockies through late\n   tonight.  Scant instability with low-topped convection generally\n   west of the WA/OR Cascades will probably result in isolated\n   lightning flashes through the early afternoon.  Despite strong\n   westerly low-level flow increasing with height, the magnitude of\n   forecast surface-based instability (at or below 150 J/kg SBCAPE near\n   the Puget Sound) will likely limit potential updraft intensity. \n   Farther southeast, a residual front draped over the FL Peninsula may\n   support the development of weak convection late today.  Elsewhere,\n   tranquil conditions are forecast across much of the contiguous U.S.\n\n   CLICK TO GET WUUS01 PTSDY1 PRODUCT\n\n   NOTE: THE NEXT DAY 1 OUTLOOK IS SCHEDULED BY 0100Z"
+   "summary": "No severe thunderstorms are forecast across the U.S. today and tonight.",
+   "text": "SPC AC 090544\n\n   Day 1 Convective Outlook  \n   NWS Storm Prediction Center Norman OK\n   1144 PM CST Tue Dec 08 2026\n\n   Valid 091200Z - 101200Z\n\n   ...NO SEVERE THUNDERSTORM AREAS FORECAST...\n\n   ...SUMMARY...\n   No severe thunderstorms are forecast across the U.S. today and\n   tonight.\n\n   ...DISCUSSION...\n   An upper-level trough will move from the southern and central Plains\n   this afternoon into the lower to mid Mississippi Valley tonight.\n   Ahead of the trough, a moist airmass will be in place from the\n   central Gulf eastward across the Florida Peninsula. An area of\n   strong large-scale ascent, associated with a mid-level jet streak,\n   will move eastward across the central and eastern Gulf tonight. In\n   response, a cluster of thunderstorms is forecast to move eastward\n   toward the western coast of the Florida Peninsula, moving inland\n   near Tampa Bay after 09Z. The chance for thunderstorms will be\n   confined to a very small area. No severe threat is expected with\n   this activity, and thunderstorms are not forecast over the remainder\n   of the continental U.S.\n\n   ..Broyles/Weinman.. 12/09/2026\n\n   CLICK TO GET WUUS01 PTSDY1 PRODUCT\n\n   NOTE: THE NEXT DAY 1 OUTLOOK IS SCHEDULED BY 1300Z"
   },
   {
    "day": 2,
-   "valid": "202612091200",
-   "expires": "202612101200",
-   "riskAtLaPorte": "No thunderstorm or severe risk area",
-   "riskAreasAnywhere": [],
-   "summary": "Thunderstorms are unlikely Wednesday.",
-   "text": "SPC AC 081720\n\n   Day 2 Convective Outlook  \n   NWS Storm Prediction Center Norman OK\n   1120 AM CST Tue Dec 08 2026\n\n   Valid 091200Z - 101200Z\n\n   ...NO THUNDERSTORM AREAS FORECAST...\n\n   ...SUMMARY...\n   Thunderstorms are unlikely Wednesday.\n\n   ...Synopsis...\n\n   Late-morning mid-level water-vapor imagery shows an upper-level\n   trough over the southern Plains, which is expected to migrate\n   eastward along the Gulf coast over the next 48 hours. The 12z\n   observed sounding from BRO reveals a modest mid-level lapse rate\n   plume within the 700-500 mb layer that is expected to advect\n   eastward with the aforementioned upper-level trough. This coupled\n   with modest ascent associated with the trough will support isolated\n   to perhaps scattered thunderstorms over the Gulf. However, limited\n   moisture return inland along with warm temperatures aloft across the\n   FL Peninsula will likely limit the coverage of thunderstorms,\n   precluding thunderstorm probabilities at this time.\n\n   ..Moore.. 12/08/2026\n\n   CLICK TO GET WUUS02 PTSDY2 PRODUCT\n\n   NOTE: THE NEXT DAY 2 OUTLOOK IS SCHEDULED BY 0700Z"
-  },
-  {
-   "day": 3,
    "valid": "202612101200",
    "expires": "202612111200",
    "riskAtLaPorte": "No thunderstorm or severe risk area",
@@ -321,7 +312,16 @@
     "General Thunderstorms Risk"
    ],
    "summary": "Severe thunderstorms are not expected on Thursday.",
-   "text": "SPC AC 081915\n\n   Day 3 Convective Outlook  \n   NWS Storm Prediction Center Norman OK\n   0115 PM CST Tue Dec 08 2026\n\n   Valid 101200Z - 111200Z\n\n   ...NO SEVERE THUNDERSTORM AREAS FORECAST...\n\n   ...SUMMARY...\n   Severe thunderstorms are not expected on Thursday.\n\n   ...Synopsis...\n   An upper-level wave will continue to push off the Southeast Atlantic\n   coast through the day Thursday. At the surface, an intensifying\n   surface trough/cold front will push southeastward along the FL\n   Peninsula, and will likely support convective showers and a few\n   thunderstorms. Most forecast guidance suggests thermodynamic\n   profiles will remain somewhat shallow - especially for mixed-layer\n   parcels - due to warm temperatures aloft, which should act to limit\n   overall convective intensity despite some degree of deep-layer wind\n   shear. Consequently, the potential for severe thunderstorms appears\n   limited. Elsewhere, a lightning flash or two appears possible across\n   portions of the Mid-Atlantic under the upper low where mid-level\n   temperatures may be cold enough to support lightning production, but\n   calibrated guidance suggests this potential will remain below 10%\n   probability. Additionally, lightning flashes appear possible along\n   the WA/OR coast as an upper wave begins to move onshore through the\n   forecast period, though thunderstorm potential should quickly\n   diminish inland where conditions will be cooler and more stable.\n\n   ..Moore.. 12/08/2026\n\n   CLICK TO GET WUUS03 PTSDY3 PRODUCT\n\n   NOTE: THE NEXT DAY 3 OUTLOOK IS SCHEDULED BY 0830Z"
+   "text": "SPC AC 090649\n\n   Day 2 Convective Outlook  \n   NWS Storm Prediction Center Norman OK\n   1249 AM CST Wed Dec 09 2026\n\n   Valid 101200Z - 111200Z\n\n   ...NO SEVERE THUNDERSTORM AREAS FORECAST...\n\n   ...SUMMARY...\n   Severe thunderstorms are not expected on Thursday.\n\n   ...Synopsis...\n   A mid-level trough will impinge on the Atlantic Coastline while an\n   upper ridge traverses the Rockies and a second mid-level trough\n   overspreads the northwestern U.S. on Thursday. This upper air\n   pattern will encourage anticyclone progression across the Southwest\n   to the Gulf Coast. Therefore, large scale low-level stability and\n   subsidence will limit thunderstorm development over much of the\n   central U.S.\n\n   At least isolated thunderstorm development is possible across\n   portions of the FL Peninsula as low-level convergence along a\n   surface cold front, amid mid 60s F surface dewpoints, will encourage\n   the lifting of a marginally unstable airmass. Cooler temperatures\n   aloft will overspread a maritime polar airmass over the Pacific\n   Northwest coastline, supporting a few lightning flashes with the\n   stronger convective cells given scant buoyancy. Finally, modestly\n   cold temperatures aloft will overspread the central Appalachians\n   into the Carolina Piedmont during the afternoon in association with\n   the eastern upper trough. While a stray lightning flash is possible,\n   overall buoyancy appears too meager for the introduction of 10\n   percent thunder probabilities this outlook.\n\n   ..Squitieri.. 12/09/2026\n\n   CLICK TO GET WUUS02 PTSDY2 PRODUCT\n\n   NOTE: THE NEXT DAY 2 OUTLOOK IS SCHEDULED BY 1730Z"
+  },
+  {
+   "day": 3,
+   "valid": "202612111200",
+   "expires": "202612121200",
+   "riskAtLaPorte": "No thunderstorm or severe risk area",
+   "riskAreasAnywhere": [],
+   "summary": "Thunderstorms are not expected on Friday.",
+   "text": "SPC AC 090813\n\n   Day 3 Convective Outlook  \n   NWS Storm Prediction Center Norman OK\n   0213 AM CST Wed Dec 09 2026\n\n   Valid 111200Z - 121200Z\n\n   ...NO THUNDERSTORM AREAS FORECAST...\n\n   ...SUMMARY...\n   Thunderstorms are not expected on Friday.\n\n   ...Synopsis...\n   A mid-level trough will eject into the Atlantic as a second upper\n   trough overspreads the Rockies and Great Plains on Friday. At the\n   surface, an anticyclone will become established over the Carolina\n   Piedmont as surface troughing rapidly intensifies over the southern\n   Plains to Upper MS Valley, encouraging the onset of Gulf moisture\n   return over eastern TX and the Sabine River Valley. At the end of\n   the period (roughly 06-12Z Saturday), cooler temperatures aloft will\n   begin to overspread initial low-level moisture return. However,\n   deep-layer ascent and overall buoyancy will be relatively scant by\n   12Z Saturday. Though thunder will become more probable after 12Z\n   Saturday with increased ascent and buoyancy, thunderstorm chances\n   beforehand appear too low to warrant thunder probabilities this\n   outlook.\n\n   ..Squitieri.. 12/09/2026\n\n   CLICK TO GET WUUS03 PTSDY3 PRODUCT\n\n   NOTE: THE NEXT DAY 3 OUTLOOK IS SCHEDULED BY 1930Z"
   }
  ],
  "wpcExcessiveRain": [
@@ -349,24 +349,6 @@
  "workdayRain": {
   "about": "NWS hour-by-hour rain chances for work hours, 6 a.m. to 6 p.m. Central (30-49% = possible, 50%+ = likely).",
   "days": [
-   {
-    "date": "2026-12-08",
-    "summary": "dry through work hours (6 a.m. to 6 p.m.)",
-    "hours": [
-     {
-      "hour": 15,
-      "rainChancePercent": 0
-     },
-     {
-      "hour": 16,
-      "rainChancePercent": 0
-     },
-     {
-      "hour": 17,
-      "rainChancePercent": 0
-     }
-    ]
-   },
    {
     "date": "2026-12-09",
     "summary": "dry through work hours (6 a.m. to 6 p.m.)",
@@ -420,6 +402,60 @@
       "rainChancePercent": 0
      }
     ]
+   },
+   {
+    "date": "2026-12-10",
+    "summary": "mostly dry 6 a.m.-2 p.m.; rain possible 2 p.m.-5 p.m. (up to 45%); mostly dry 5 p.m.-6 p.m.",
+    "hours": [
+     {
+      "hour": 6,
+      "rainChancePercent": 0
+     },
+     {
+      "hour": 7,
+      "rainChancePercent": 0
+     },
+     {
+      "hour": 8,
+      "rainChancePercent": 0
+     },
+     {
+      "hour": 9,
+      "rainChancePercent": 5
+     },
+     {
+      "hour": 10,
+      "rainChancePercent": 11
+     },
+     {
+      "hour": 11,
+      "rainChancePercent": 15
+     },
+     {
+      "hour": 12,
+      "rainChancePercent": 22
+     },
+     {
+      "hour": 13,
+      "rainChancePercent": 27
+     },
+     {
+      "hour": 14,
+      "rainChancePercent": 41
+     },
+     {
+      "hour": 15,
+      "rainChancePercent": 45
+     },
+     {
+      "hour": 16,
+      "rainChancePercent": 33
+     },
+     {
+      "hour": 17,
+      "rainChancePercent": 27
+     }
+    ]
    }
   ]
  },
@@ -442,79 +478,36 @@
   },
   "days": [
    {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "nws": {
-     "high": 46,
+     "high": 45,
      "low": null,
-     "rain": 0
+     "rain": 1
     },
     "models": {
      "ncep_nbm_conus": {
       "high": 45,
-      "low": 29,
-      "rain": 0
+      "low": 28,
+      "rain": 1
      },
      "ncep_hrrr_conus": {
-      "high": 45,
-      "low": 30,
-      "rain": 0
+      "high": 42,
+      "low": 27,
+      "rain": 1
      },
      "gfs_seamless": {
-      "high": 45,
-      "low": 30,
-      "rain": 0
+      "high": 42,
+      "low": 27,
+      "rain": 1
      },
      "ecmwf_ifs025": {
-      "high": 46,
-      "low": 29,
+      "high": 45,
+      "low": 28,
       "rain": 0
      }
     },
     "blend": {
      "high": 45,
-     "low": 30
-    },
-    "adjusted": {
-     "high": 46,
-     "low": 29
-    },
-    "spread": {
-     "high": 1,
-     "low": 1
-    },
-    "note": "NWS and the models agree within a few degrees"
-   },
-   {
-    "date": "2026-12-09",
-    "nws": {
-     "high": 44,
-     "low": 27,
-     "rain": 7
-    },
-    "models": {
-     "ncep_nbm_conus": {
-      "high": 45,
-      "low": 28,
-      "rain": 1
-     },
-     "ncep_hrrr_conus": {
-      "high": 43,
-      "low": 32,
-      "rain": 1
-     },
-     "gfs_seamless": {
-      "high": 43,
-      "low": 32,
-      "rain": 1
-     },
-     "ecmwf_ifs025": {
-      "high": 45,
-      "low": 28,
-      "rain": 0
-     }
-    },
-    "blend": {
-     "high": 44,
      "low": 28
     },
     "adjusted": {
@@ -522,106 +515,149 @@
      "low": 27
     },
     "spread": {
-     "high": 2,
-     "low": 5
+     "high": 3,
+     "low": 1
     },
     "note": "NWS and the models agree within a few degrees"
    },
    {
     "date": "2026-12-10",
     "nws": {
-     "high": 41,
+     "high": 42,
      "low": 28,
-     "rain": 43
+     "rain": 45
     },
     "models": {
      "ncep_nbm_conus": {
-      "high": 41,
-      "low": 29,
-      "rain": 56
+      "high": 43,
+      "low": 31,
+      "rain": 45
      },
      "ncep_hrrr_conus": {
-      "rain": 56
+      "high": 41,
+      "low": 30,
+      "rain": 45
      },
      "gfs_seamless": {
-      "high": 42,
-      "low": 33,
-      "rain": 56
+      "high": 41,
+      "low": 30,
+      "rain": 45
      },
      "ecmwf_ifs025": {
       "high": 43,
       "low": 29,
-      "rain": 41
+      "rain": 48
      }
     },
     "blend": {
      "high": 42,
-     "low": 29
+     "low": 30
     },
     "adjusted": {
      "high": 44,
-     "low": 28
+     "low": 29
     },
     "spread": {
      "high": 2,
-     "low": 5
+     "low": 3
     },
-    "note": "our blend's high (44) differs from NWS (41) by 3 degrees"
+    "note": "NWS and the models agree within a few degrees"
    },
    {
     "date": "2026-12-11",
     "nws": {
-     "high": 40,
-     "low": 31,
+     "high": 41,
+     "low": 32,
      "rain": 4
     },
     "models": {
      "ncep_nbm_conus": {
-      "high": 41,
+      "high": 42,
       "low": 33,
-      "rain": 42
+      "rain": 45
      },
      "ncep_hrrr_conus": {
-      "rain": 42
+      "rain": 45
      },
      "gfs_seamless": {
-      "high": 40,
+      "high": 42,
       "low": 33,
-      "rain": 42
+      "rain": 45
      },
      "ecmwf_ifs025": {
       "high": 41,
-      "low": 28,
-      "rain": 24
+      "low": 27,
+      "rain": 14
      }
     },
     "blend": {
-     "high": 40,
+     "high": 42,
      "low": 32
     },
     "adjusted": {
-     "high": 42,
+     "high": 44,
      "low": 31
     },
     "spread": {
      "high": 1,
-     "low": 5
+     "low": 6
     },
-    "note": "NWS and the models agree within a few degrees"
+    "note": "our blend's high (44) differs from NWS (41) by 3 degrees; the models disagree on the low by 6 degrees (less certain)"
+   },
+   {
+    "date": "2026-12-12",
+    "nws": {
+     "high": 52,
+     "low": 31,
+     "rain": 41
+    },
+    "models": {
+     "ncep_nbm_conus": {
+      "high": 54,
+      "low": 35,
+      "rain": 24
+     },
+     "ncep_hrrr_conus": {
+      "rain": 24
+     },
+     "gfs_seamless": {
+      "high": 51,
+      "low": 35,
+      "rain": 24
+     },
+     "ecmwf_ifs025": {
+      "high": 53,
+      "low": 35,
+      "rain": 43
+     }
+    },
+    "blend": {
+     "high": 52,
+     "low": 35
+    },
+    "adjusted": {
+     "high": 54,
+     "low": 34
+    },
+    "spread": {
+     "high": 3,
+     "low": 4
+    },
+    "note": "our blend's low (34) differs from NWS (31) by 3 degrees"
    }
   ],
   "suggested": [
    {
-    "date": "2026-12-09",
-    "high": 46,
-    "low": 27,
-    "rain": 7
-   },
-   {
     "date": "2026-12-10",
     "high": 44,
-    "low": 28,
-    "rain": 43
+    "low": 29,
+    "rain": 45
+   },
+   {
+    "date": "2026-12-11",
+    "high": 44,
+    "low": 31,
+    "rain": 4
    }
   ]
  },
