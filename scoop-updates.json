@@ -243,7 +243,7 @@
   "hourlyFrom": "2026-12-09T05:47:00-06:00"
  },
  "published": {
-  "time": "2026-12-09T22:02:00-06:00",
+  "time": "2026-12-09T23:02:00-06:00",
   "alertKeys": [],
   "alerts": [],
   "changes": [
@@ -258,8 +258,10 @@
     "to": 20
    }
   ],
-  "off": [],
-  "paragraph": "Automatic update, 10:02 p.m.: Since the Scoop below was written, NWS has lowered its chance of rain for Thursday to 20% (from 50%). At 9:15 p.m. the La Porte airport reported clear and 32 degrees. There are no watches, warnings, or advisories for La Porte County right now."
+  "off": [
+   "cool"
+  ],
+  "paragraph": "Automatic update, 11:02 p.m.: Since the Scoop below was written, NWS has lowered its chance of rain for Thursday to 20% (from 50%). It's running cooler than NWS's earlier hour-by-hour forecast: at 10:35 p.m. the La Porte airport reported 28 degrees, where that forecast had about 33. There are no watches, warnings, or advisories for La Porte County right now."
  },
  "alertRows": [],
  "missing": [],
@@ -279,6 +281,10 @@
   {
    "time": "2026-12-09T22:02:00-06:00",
    "why": "NWS forecast day 2026-12-10 rain 50->20"
+  },
+  {
+   "time": "2026-12-09T23:02:00-06:00",
+   "why": "airport running cool"
   }
  ]
 }
