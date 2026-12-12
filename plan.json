@@ -1,0 +1,198 @@
+{
+  "about": "The Daily Video for La Porte Weather Now (scripts/daily_video.py): official NWS weather, read aloud.",
+  "date": "2026-12-12",
+  "planned": "2026-12-12T06:02:00-06:00",
+  "source": "nws",
+  "forecastUpdated": "2026-12-12T11:29:52+00:00",
+  "observationTime": "2026-12-12T00:55:00-06:00",
+  "alerts": [],
+  "shortFused": [],
+  "hook": {
+    "kind": "wind",
+    "score": 78,
+    "big": "35 mph",
+    "small": "Wind S 10 to 20 mph",
+    "say": "LaPorte, ready for gusts to 35 mph today? That's the Weather Service forecast.",
+    "when": "today"
+  },
+  "hookOptions": [
+    {
+      "kind": "wind",
+      "score": 78,
+      "say": "LaPorte, ready for gusts to 35 mph today? That's the Weather Service forecast."
+    },
+    {
+      "kind": "normal",
+      "score": 63,
+      "say": "LaPorte, ready for 54° in mid-December? That's about 17° above normal."
+    },
+    {
+      "kind": "plain",
+      "score": 10,
+      "say": "How's today looking, LaPorte? Mostly sunny, high near 54°."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "hook",
+      "label": "LAPORTE · SATURDAY, DEC. 12",
+      "big": "35 mph",
+      "small": "Wind S 10 to 20 mph",
+      "icon": "wind",
+      "tone": "storm",
+      "hookKind": "wind",
+      "say": "LaPorte, ready for gusts to 35 mph today? That's the Weather Service forecast.",
+      "ask": [
+        "LaPorte, ready for gusts to",
+        "today?"
+      ],
+      "sayParts": [
+        "LaPorte, ready for gusts to 35 mph today?",
+        "That's the Weather Service forecast."
+      ],
+      "spoken": "La Port, ready for gusts to thirty-five miles an hour today? That's the Weather Service forecast.",
+      "spokenParts": [
+        "La Port, ready for gusts to thirty-five miles an hour today?",
+        "That's the Weather Service forecast."
+      ],
+      "factAfter": 3.96,
+      "voiceFile": "voice/hook.wav",
+      "voiceSeconds": 6.25,
+      "start": 0.0,
+      "duration": 6.65,
+      "voiceAt": 0.04,
+      "factAt": 3.88
+    },
+    {
+      "id": "today",
+      "sun": null,
+      "kind": "period",
+      "title": "TODAY",
+      "date": "Saturday, Dec. 12",
+      "temp": 54,
+      "tempLabel": "HIGH",
+      "icon": "sun-small-cloud",
+      "text": "Mostly sunny",
+      "sentence": "Mostly sunny",
+      "rain": null,
+      "note": "Gusts to 35 mph",
+      "hours": [
+        {
+          "label": "6 AM",
+          "temp": 36,
+          "pop": 0
+        },
+        {
+          "label": "8 AM",
+          "temp": 38,
+          "pop": 0
+        },
+        {
+          "label": "10 AM",
+          "temp": 45,
+          "pop": 0
+        },
+        {
+          "label": "12 PM",
+          "temp": 51,
+          "pop": 1
+        },
+        {
+          "label": "2 PM",
+          "temp": 54,
+          "pop": 2
+        },
+        {
+          "label": "4 PM",
+          "temp": 52,
+          "pop": 4
+        }
+      ],
+      "say": "Today: mostly sunny. High 54. Tonight: low 36.",
+      "next": {
+        "name": "Tonight",
+        "temp": 36,
+        "tempLabel": "LOW"
+      },
+      "spoken": "Today: mostly sunny. High fifty-four. Tonight: low thirty-six.",
+      "voiceFile": "voice/today.wav",
+      "voiceSeconds": 4.2,
+      "start": 6.65,
+      "duration": 4.6,
+      "voiceAt": 6.75
+    },
+    {
+      "id": "days",
+      "kind": "days",
+      "title": "NEXT 3 DAYS",
+      "days": [
+        {
+          "name": "Sun",
+          "day": "Sunday",
+          "hi": 43,
+          "lo": 30,
+          "pop": null,
+          "icon": "sun-cloud",
+          "text": "Partly sunny",
+          "short": "Partly Sunny",
+          "star": false
+        },
+        {
+          "name": "Mon",
+          "day": "Monday",
+          "hi": 37,
+          "lo": 26,
+          "pop": 90,
+          "icon": "snow",
+          "text": "Light snow",
+          "short": "Light Snow",
+          "star": false
+        },
+        {
+          "name": "Tue",
+          "day": "Tuesday",
+          "hi": 33,
+          "lo": 19,
+          "pop": 20,
+          "icon": "snow",
+          "text": "A slight chance of light snow",
+          "short": "Slight Chance Light Snow then Mostly Sunny",
+          "star": false
+        }
+      ],
+      "say": "Sunday: partly sunny, 43.",
+      "spoken": "Sunday: partly sunny, forty-three.",
+      "voiceFile": "voice/days.wav",
+      "voiceSeconds": 2.58,
+      "start": 11.25,
+      "duration": 3.2,
+      "voiceAt": 11.35
+    },
+    {
+      "id": "end",
+      "kind": "end",
+      "say": "laporteweathernow.com.",
+      "spoken": "La Port Weather Now dot com.",
+      "voiceFile": "voice/end.wav",
+      "voiceSeconds": 2.02,
+      "start": 14.45,
+      "duration": 2.42,
+      "voiceAt": 14.55
+    }
+  ],
+  "caption": "LaPorte weather for Saturday, Dec. 12, from the National Weather Service:\nToday: Mostly sunny. High 54. Gusts to 35 mph.\nTonight: A 40% chance of light rain after 8 p.m. Low 36. Gusts to 35 mph.\nSunday: Partly sunny, high 43. Monday: Light snow, high 37. Tuesday: A slight chance of light snow, high 33.\nToday's Daily Scoop: Mostly sunny near 54; snow likely Monday\nFree forecast every morning: laporteweathernow.com\nNo hype. Just the forecast.\n#LaPorte #LaPorteIndiana #LaPorteCounty #IndianaWeather #NWIndiana",
+  "words": 34,
+  "mode": "auto",
+  "normalsStation": {
+    "id": "USC00124837",
+    "name": "LAPORTE, IN US",
+    "km": 1.0
+  },
+  "seconds": 16.87,
+  "voice": "Kokoro-82M af_heart, speed 1.1",
+  "video": "laporte-2026-12-12.mp4",
+  "cover": "cover.jpg",
+  "bytes": 7455090,
+  "rendered": "2026-12-12T06:04:26-06:00"
+}
