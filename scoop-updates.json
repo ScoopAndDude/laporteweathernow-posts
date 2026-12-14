@@ -243,14 +243,25 @@
   "hourlyFrom": "2026-12-13T05:47:00-06:00"
  },
  "published": {
-  "time": "2026-12-13T17:32:00-06:00",
+  "time": "2026-12-13T20:47:00-06:00",
   "alertKeys": [],
   "alerts": [],
-  "changes": [],
+  "changes": [
+   {
+    "k": "night 2026-12-13",
+    "was": "Sunday Night",
+    "now": "Tonight",
+    "shortWas": "Mostly Cloudy",
+    "shortNow": "Cloudy",
+    "field": "temp",
+    "from": 31,
+    "to": 27
+   }
+  ],
   "off": [
    "cool"
   ],
-  "paragraph": "Automatic update, 5:32 p.m.: It's running cooler than NWS's earlier hour-by-hour forecast: at 4:55 p.m. the La Porte airport reported clear and 34 degrees, where that forecast had about 40. There are no watches, warnings, or advisories for La Porte County right now."
+  "paragraph": "Automatic update, 8:47 p.m.: Since the Scoop below was written, NWS has lowered its low for tonight to 27 (from 31). It's running cooler than NWS's earlier hour-by-hour forecast: at 8:15 p.m. the La Porte airport reported mostly clear and 27 degrees, where that forecast had about 34. Over the next 12 hours, NWS's hour-by-hour forecast has snow possible from 8 a.m. to 9 a.m. (up to 34%). There are no watches, warnings, or advisories for La Porte County right now."
  },
  "alertRows": [],
  "missing": [],
@@ -258,6 +269,10 @@
   {
    "time": "2026-12-13T17:32:00-06:00",
    "why": "airport running cool"
+  },
+  {
+   "time": "2026-12-13T20:47:00-06:00",
+   "why": "NWS forecast night 2026-12-13 temp 31->27"
   }
  ]
 }
