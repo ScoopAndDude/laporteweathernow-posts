@@ -260,7 +260,7 @@
   "hourlyFrom": "2026-12-15T05:47:00-06:00"
  },
  "published": {
-  "time": "2026-12-15T12:02:00-06:00",
+  "time": "2026-12-15T15:47:00-06:00",
   "alertKeys": [],
   "alerts": [],
   "changes": [
@@ -275,8 +275,10 @@
     "to": 0
    }
   ],
-  "off": [],
-  "paragraph": "Automatic update, 12:02 p.m.: The Winter Weather Advisory for La Porte County has ended. Since the Scoop below was written, NWS has taken the rain or snow out of its forecast for this afternoon (it had 90% for the whole day). At 11:15 a.m. the La Porte airport reported cloudy and 30 degrees. There are no watches, warnings, or advisories for La Porte County right now."
+  "off": [
+   "cool"
+  ],
+  "paragraph": "Automatic update, 3:47 p.m.: The Winter Weather Advisory for La Porte County has ended. Since the Scoop below was written, NWS has taken the rain or snow out of its forecast for this afternoon (it had 90% for the whole day). It's running cooler than NWS's earlier hour-by-hour forecast: at 3:15 p.m. the La Porte airport reported cloudy and 28 degrees, where that forecast had about 33. There are no watches, warnings, or advisories for La Porte County right now."
  },
  "alertRows": [],
  "missing": [],
@@ -296,6 +298,10 @@
   {
    "time": "2026-12-15T12:02:00-06:00",
    "why": "NWS forecast day 2026-12-15 rain 90->0"
+  },
+  {
+   "time": "2026-12-15T15:47:00-06:00",
+   "why": "airport running cool"
   }
  ]
 }
