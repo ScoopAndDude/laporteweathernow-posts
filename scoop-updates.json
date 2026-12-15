@@ -243,21 +243,42 @@
   "hourlyFrom": "2026-12-14T05:47:00-06:00"
  },
  "published": {
-  "time": "2026-12-14T16:47:00-06:00",
-  "alertKeys": [],
-  "alerts": [],
-  "changes": [],
-  "off": [
-   "cool"
+  "time": "2026-12-14T18:47:00-06:00",
+  "alertKeys": [
+   "Winter Weather Advisory | La Porte County | 2026-12-15 09:00"
   ],
-  "paragraph": "Automatic update, 4:47 p.m.: It's running cooler than NWS's earlier hour-by-hour forecast: at 3:55 p.m. the La Porte airport reported light snow and fog/mist and 28 degrees, where that forecast had about 33. Over the next 12 hours, NWS's hour-by-hour forecast has snow likely from 4 p.m. to 2 a.m. (up to 80%) and snow possible from 2 a.m. to 5 a.m. (up to 46%). There are no watches, warnings, or advisories for La Porte County right now."
+  "alerts": [
+   {
+    "key": "Winter Weather Advisory | La Porte County | 2026-12-15 09:00",
+    "event": "Winter Weather Advisory",
+    "where": "La Porte County"
+   }
+  ],
+  "changes": [],
+  "off": [],
+  "paragraph": "Automatic update, 6:47 p.m.: NWS has a Winter Weather Advisory for La Porte County until 9 a.m. Tuesday. We pass these along as NWS issues them; details are at weather.gov/iwx. At 6:15 p.m. the La Porte airport reported light snow and fog/mist and 30 degrees. Over the next 12 hours, NWS's hour-by-hour forecast has snow likely from 6 p.m. to 1 a.m. (up to 90%) and snow possible from 3 a.m. to 5 a.m. (up to 35%)."
  },
- "alertRows": [],
+ "alertRows": [
+  {
+   "id": "urn:oid:2.49.0.1.840.0.8d27f443b865abff2273391b905449575768bb2b.001.1",
+   "event": "Winter Weather Advisory",
+   "area": "Northern La Porte; Southern La Porte; Northern Berrien; Southern Berrien",
+   "onset": "2026-12-14T19:41:00-05:00",
+   "ends": "2026-12-15T10:00:00-05:00",
+   "expires": "2026-12-15T10:00:00-05:00",
+   "sent": "2026-12-14T19:41:00-05:00",
+   "messageType": "Alert"
+  }
+ ],
  "missing": [],
  "updates": [
   {
    "time": "2026-12-14T16:47:00-06:00",
    "why": "airport running cool"
+  },
+  {
+   "time": "2026-12-14T18:47:00-06:00",
+   "why": "alerts changed (Winter Weather Advisory | La Porte County | 2026-12-15 09:00)"
   }
  ]
 }
