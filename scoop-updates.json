@@ -259,7 +259,33 @@
   },
   "hourlyFrom": "2026-12-15T05:47:00-06:00"
  },
- "published": null,
+ "published": {
+  "time": "2026-12-15T07:02:00-06:00",
+  "alertKeys": [
+   "Winter Weather Advisory | La Porte County | 2026-12-15 09:00"
+  ],
+  "alerts": [
+   {
+    "key": "Winter Weather Advisory | La Porte County | 2026-12-15 09:00",
+    "event": "Winter Weather Advisory",
+    "where": "La Porte County"
+   }
+  ],
+  "changes": [
+   {
+    "k": "day 2026-12-15",
+    "was": "Today",
+    "now": "Today",
+    "shortWas": "Snow Showers",
+    "shortNow": "Snow Showers Likely",
+    "field": "rain",
+    "from": 90,
+    "to": 70
+   }
+  ],
+  "off": [],
+  "paragraph": "Automatic update, 7:02 a.m.: NWS has a Winter Weather Advisory for La Porte County until 9 a.m. today. We pass these along as NWS issues them; details are at weather.gov/iwx. Since the Scoop below was written, NWS has lowered its chance of rain or snow for today to 70% (from 90%). At 6:15 a.m. the La Porte airport reported cloudy and 28 degrees. Over the next 12 hours, NWS's hour-by-hour forecast has rain or snow likely from 7 a.m. to 9 a.m. (up to 71%) and rain or snow possible from 9 a.m. to 11 a.m. (up to 49%)."
+ },
  "alertRows": [
   {
    "id": "urn:oid:2.49.0.1.840.0.5a127edaf615f6ce58a5d8452e791c02764af430.002.1",
@@ -273,5 +299,10 @@
   }
  ],
  "missing": [],
- "updates": []
+ "updates": [
+  {
+   "time": "2026-12-15T07:02:00-06:00",
+   "why": "NWS forecast day 2026-12-15 rain 90->70"
+  }
+ ]
 }
