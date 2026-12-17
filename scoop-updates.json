@@ -243,10 +243,20 @@
   "hourlyFrom": "2026-12-17T05:47:00-06:00"
  },
  "published": {
-  "time": "2026-12-17T09:47:00-06:00",
+  "time": "2026-12-17T13:17:00-06:00",
   "alertKeys": [],
   "alerts": [],
   "changes": [
+   {
+    "k": "day 2026-12-17",
+    "was": "Thursday",
+    "now": "This Afternoon",
+    "shortWas": "Light Snow",
+    "shortNow": "Snow Showers Likely",
+    "field": "rain",
+    "from": 80,
+    "to": 60
+   },
    {
     "k": "night 2026-12-17",
     "was": "Thursday Night",
@@ -259,7 +269,7 @@
    }
   ],
   "off": [],
-  "paragraph": "Automatic update, 9:47 a.m.: Since the Scoop below was written, NWS has taken the snow out of its forecast for tonight (it had 30%). At 9:15 a.m. the La Porte airport reported light snow and fog/mist and 34 degrees. Over the next 12 hours, NWS's hour-by-hour forecast has rain or snow likely from 9 a.m. to 2 p.m. (up to 83%) and rain or snow possible from 2 p.m. to 4 p.m. (up to 49%). There are no watches, warnings, or advisories for La Porte County right now."
+  "paragraph": "Automatic update, 1:17 p.m.: Since the Scoop below was written, NWS has lowered its chance of rain or snow for this afternoon to 60% (from 80% for the whole day) and taken the snow out of its forecast for tonight (it had 30%). At 12:35 p.m. the La Porte airport reported light snow and fog/mist and 34 degrees. Over the next 12 hours, NWS's hour-by-hour forecast has rain or snow likely from 1 p.m. to 2 p.m. (up to 57%) and rain or snow possible from 2 p.m. to 4 p.m. (up to 49%). There are no watches, warnings, or advisories for La Porte County right now."
  },
  "alertRows": [],
  "missing": [],
@@ -267,6 +277,10 @@
   {
    "time": "2026-12-17T09:47:00-06:00",
    "why": "NWS forecast night 2026-12-17 rain 30->0"
+  },
+  {
+   "time": "2026-12-17T13:17:00-06:00",
+   "why": "NWS forecast day 2026-12-17 rain 80->60; night 2026-12-17 rain 30->0"
   }
  ]
 }
