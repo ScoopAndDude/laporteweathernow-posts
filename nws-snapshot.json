@@ -1,6 +1,6 @@
 {
  "about": "Official weather for La Porte, Indiana, saved by a GitHub job for the Daily Scoop (laporteweathernow.com/daily-scoop). Copied from NWS, SPC and WPC as-is; see scripts/nws_snapshot.py.",
- "fetched": "2026-12-17T05:02:23-06:00",
+ "fetched": "2026-12-17T10:27:31-06:00",
  "place": "La Porte, IN",
  "lat": 41.6081,
  "lon": -86.7189,
@@ -23,58 +23,47 @@
  },
  "observation": {
   "station": "KPPO (La Porte Municipal Airport)",
-  "time": "2026-12-17T04:35:00-06:00",
-  "weather": "Cloudy",
-  "temperatureF": 30,
-  "dewpointF": 30,
+  "time": "2026-12-17T09:15:00-06:00",
+  "weather": "Light Snow and Fog/Mist",
+  "temperatureF": 34,
+  "dewpointF": 34,
   "humidityPercent": 100,
   "wind": {
-   "from": "SSE",
-   "degrees": 150,
+   "from": "SSW",
+   "degrees": 200,
    "mph": 5,
    "gustMph": null
   },
-  "visibilityMiles": 10.0,
-  "pressureInHg": 29.96,
-  "metar": "KPPO 171035Z AUTO 15004KT 10SM SCT031 BKN065 OVC075 M01/M01 A2996 RMK AO2"
+  "visibilityMiles": 5.0,
+  "pressureInHg": 29.95,
+  "metar": "KPPO 171515Z AUTO 20004KT 5SM -SN BR OVC014 01/01 A2995 RMK AO2"
  },
  "forecast": {
-  "updated": "2026-12-17T10:15:06+00:00",
-  "generated": "2026-12-17T10:32:07+00:00",
+  "updated": "2026-12-17T15:29:59+00:00",
+  "generated": "2026-12-17T16:02:10+00:00",
   "timesNote": "Clock times in the forecast wording are already in America/Chicago (La Porte's real time). NWS writes them in America/Indiana/Indianapolis, which it has on file for La Porte by mistake.",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-17T05:00:00-05:00",
-    "end": "2026-12-17T06:00:00-05:00",
-    "isDaytime": false,
-    "temperatureF": 21,
-    "rainChancePercent": 42,
-    "wind": "S 5 mph",
-    "short": "Chance Light Snow",
-    "detailed": "A chance of snow. Cloudy. Low around 21, with temperatures rising to around 30 overnight. South wind around 5 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible."
-   },
-   {
-    "name": "Thursday",
-    "start": "2026-12-17T06:00:00-05:00",
+    "name": "Today",
+    "start": "2026-12-17T11:00:00-05:00",
     "end": "2026-12-17T18:00:00-05:00",
     "isDaytime": true,
     "temperatureF": 36,
-    "rainChancePercent": 81,
+    "rainChancePercent": 80,
     "wind": "SW 5 to 10 mph",
-    "short": "Light Snow",
-    "detailed": "Snow. Cloudy, with a high near 36. Southwest wind 5 to 10 mph. Chance of precipitation is 80%. New snow accumulation of less than one inch possible."
+    "short": "Snow Showers",
+    "detailed": "Snow showers. Cloudy, with a high near 36. Southwest wind 5 to 10 mph. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible."
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-17T18:00:00-05:00",
     "end": "2026-12-18T06:00:00-05:00",
     "isDaytime": false,
-    "temperatureF": 28,
-    "rainChancePercent": 27,
-    "wind": "NW 10 mph",
-    "short": "Chance Light Snow then Cloudy",
-    "detailed": "A chance of snow before 6pm, then a slight chance of rain and snow between 6pm and 8pm. Cloudy, with a low around 28. Northwest wind around 10 mph. Chance of precipitation is 30%."
+    "temperatureF": 29,
+    "rainChancePercent": 14,
+    "wind": "W 5 to 10 mph",
+    "short": "Mostly Cloudy",
+    "detailed": "Mostly cloudy, with a low around 29. West wind 5 to 10 mph."
    },
    {
     "name": "Friday",
@@ -92,11 +81,11 @@
     "start": "2026-12-18T18:00:00-05:00",
     "end": "2026-12-19T06:00:00-05:00",
     "isDaytime": false,
-    "temperatureF": 16,
+    "temperatureF": 17,
     "rainChancePercent": 0,
-    "wind": "SW 5 mph",
-    "short": "Partly Cloudy",
-    "detailed": "Partly cloudy, with a low around 16. Southwest wind around 5 mph."
+    "wind": "SW 0 to 5 mph",
+    "short": "Mostly Cloudy",
+    "detailed": "Mostly cloudy, with a low around 17. Southwest wind 0 to 5 mph."
    },
    {
     "name": "Saturday",
@@ -107,7 +96,7 @@
     "rainChancePercent": 3,
     "wind": "S 5 to 15 mph",
     "short": "Partly Sunny",
-    "detailed": "Partly sunny, with a high near 36."
+    "detailed": "Partly sunny, with a high near 36. South wind 5 to 15 mph, with gusts as high as 25 mph."
    },
    {
     "name": "Saturday Night",
@@ -173,7 +162,7 @@
     "rainChancePercent": 56,
     "wind": "S 15 mph",
     "short": "Light Rain Likely",
-    "detailed": "Rain likely after 6am. Mostly cloudy, with a high near 53."
+    "detailed": "Rain likely after 6am. Mostly cloudy, with a high near 53. Chance of precipitation is 60%."
    },
    {
     "name": "Tuesday Night",
@@ -196,24 +185,31 @@
     "wind": "NW 10 to 15 mph",
     "short": "Light Rain Likely",
     "detailed": "Rain likely. Mostly cloudy, with a high near 45."
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-23T18:00:00-05:00",
+    "end": "2026-12-24T06:00:00-05:00",
+    "isDaytime": false,
+    "temperatureF": 26,
+    "rainChancePercent": 57,
+    "wind": "SW 10 mph",
+    "short": "Rain And Snow Likely",
+    "detailed": "A chance of rain before 6pm, then rain and snow likely. Mostly cloudy, with a low around 26."
    }
   ]
  },
  "rain": {
   "note": "NWS forecast grid rain totals (QPF) for the La Porte grid point; the forecast text's own wording comes first.",
-  "next24hInches": 0.12,
-  "next72hInches": 0.12,
+  "next24hInches": 0.01,
+  "next72hInches": 0.01,
   "byPeriod": [
    {
-    "name": "Overnight",
+    "name": "Today",
     "inches": 0.01
    },
    {
-    "name": "Thursday",
-    "inches": 0.11
-   },
-   {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "inches": 0.0
    },
    {
@@ -259,68 +255,36 @@
    {
     "name": "Wednesday",
     "inches": 0
+   },
+   {
+    "name": "Wednesday Night",
+    "inches": 0
    }
   ]
  },
  "alertsLaPorteCounty": [],
  "alertsNearby": {
-  "indiana": [
-   {
-    "id": "urn:oid:2.49.0.1.840.0.985ba4f5a5225bc305372229a1106e9721a6741f.001.1",
-    "event": "Special Weather Statement",
-    "headline": "Special Weather Statement issued December 17 at 4:18AM CST by NWS Chicago IL",
-    "nwsHeadline": "Snow and a brief period of freezing rain may lead to slick travel this morning",
-    "area": "Kankakee; Livingston; Iroquois; Ford; Lake; Porter; Newton; Jasper; Benton",
-    "sender": "NWS Chicago IL",
-    "sent": "2026-12-17T04:18:00-06:00",
-    "onset": "2026-12-17T04:18:00-06:00",
-    "ends": null,
-    "expires": "2026-12-17T08:00:00-06:00",
-    "messageType": "Alert",
-    "severity": "Moderate",
-    "certainty": "Observed",
-    "urgency": "Expected"
-   }
-  ],
-  "nearbyCountiesFullText": [
-   {
-    "id": "urn:oid:2.49.0.1.840.0.985ba4f5a5225bc305372229a1106e9721a6741f.001.1",
-    "event": "Special Weather Statement",
-    "headline": "Special Weather Statement issued December 17 at 4:18AM CST by NWS Chicago IL",
-    "nwsHeadline": "Snow and a brief period of freezing rain may lead to slick travel this morning",
-    "area": "Kankakee; Livingston; Iroquois; Ford; Lake; Porter; Newton; Jasper; Benton",
-    "sender": "NWS Chicago IL",
-    "sent": "2026-12-17T04:18:00-06:00",
-    "onset": "2026-12-17T04:18:00-06:00",
-    "ends": null,
-    "expires": "2026-12-17T08:00:00-06:00",
-    "messageType": "Alert",
-    "severity": "Moderate",
-    "certainty": "Observed",
-    "urgency": "Expected",
-    "description": "A band of snowfall will be moving across the area this morning,\npossibly mixed with freezing rain initially, then changing over\nto a rain and snow mix before tapering off in the afternoon. With\ntemperatures in the upper 20s to around 30, untreated or elevated\nsurfaces like bridge decks and overpasses may become hazardous.\nMotorists should use caution and allow for extra travel time.",
-    "instruction": null
-   }
-  ]
+  "indiana": [],
+  "nearbyCountiesFullText": []
  },
  "discussion": {
-  "issued": "2026-12-17T03:18:00-06:00",
-  "ageHours": 1.7,
-  "text": "000\nFXUS63 KIWX 170918\nAFDIWX\n\nArea Forecast Discussion\nNational Weather Service Northern Indiana\n418 AM EST Thu Dec 17 2026\n\n.KEY MESSAGES...\n\n- A mix of rain and snow expected today and tonight, with around\n  an inch or less of snow accumulation expected. Greatest totals\n  will be in Michigan and along the IN/MI state line. There\n  could be a period of low visibility and quick accumulation\n  this morning, but expect only minor impacts to travel (mainly\n  west and north).\n\n- Mostly dry Friday and Saturday outside of a few light snow\n  showers in Michigan counties and along the IN/MI state line\n  Friday morning and Saturday evening. Highs will be in the 30s.\n\n- Dry Sunday into Monday night, with highs in the upper 30s, low\n  40s on Sunday and the 40s Monday (mid-upper 40s west of US 31\n  and south of US 24). Highs in the mid-upper 40s and 50s on\n  Tuesday and Wednesday, with chances (40-80%) for rain.\n\n&&\n\n.DISCUSSION...\nIssued at 417 AM EST Thu Dec 17 2026\n\nA ridge of high pressure over the area drifts eastward through the \nday as an upper level trough builds in. The trough exits the area by \nlate tonight/Friday morning. Meanwhile, an upper level low in the \nCentral plains dives ESE into TN/KY through Friday night/early \nSaturday, reaching the Atlantic by Saturday evening. Flow aloft is \nslightly troughed to zonal during that period, with another upper \nlevel ridge building in over Lake Superior/Ontario. \n\nThe occluding surface low associated with today/tonights trough \nmoves from around Western Lake superior into southern Lake \nHuron/Ontario. We'll have some initially light precipitation occur \nwith WAA, with the warm front lifting north through the \nafternoon/evening hours into SE MI/OH. The cold front follows \nquickly behind. An area of FGEN develops in our west/northwest this \nmorning, so have the greatest pops starting there and then working \neastward (gradually diminishing with time as the system weakens). \nThanks to marginal temperatures today, we'll see a rain/snow mix \nthrough the day, with rain most likely along and south of US 24. \nNorth is a mix very close to LAKE MI (especially this afternoon), \notherwise all snow. Lake effect builds in for WNW snow belts \ntonight, but should come to an end by Friday morning. Moisture \nbecomes extremely limited (Dewpoint depressions of >10 deg), so \nwhile we may see some light showers initially or cloud cover Friday \nAM-it will likely come to an end despite the secondary trough \nthat pinwheels around the low over Ontario. If we do get showers\nbeyond early Fri AM, they will likely be limited in terms of \nintensity and accumulation. \n\nWe have around an inch of snow accumulations along the MI/IN line \nand into MI (especially in Cass/St. Joseph Counties in MI) through \nFriday AM. There could be a period of low visibility and quick \naccumulation this morning, but expect only minor impacts to travel \n(mainly west and north). Highs Friday and Saturday will be in the \n30s. \n\nSaturday night we have a shortwave trough move through with deeper \nmoisture (Dewp Dep less than 5), mainly impacting areas north of US \n30. Expect we'll see some snow (20-35%), but should be short lived \nand light. \n\nSunday into Monday night we'll see dry conditions thanks to an upper \nlevel ridge/strong surface high pressure system. Highs build into \nthe mid-upper 30s, low 40s Sunday and the 40s Monday (mid-upper 40s \nalong and south of US 24). Winds strengthen from the south-\nsouthwest as the next trough approaches--extending roughly from \nthe Central Plains into Upper MI Tue Afternoon. We could see \nwind gusts up to around 30-35 mph Tuesday into early Wednesday, \nalong with chances for rain (40-80%, best on Tue PM). The system\nwinds up and lifts northeastward, but models are still \nuncertain as to where/how fast it moves between Tuesday and \nWednesday--the GFS is a little slower to bring the low north \ninto Upper MI/Lake Superior, whereas the ECMWF brings it north \nfaster and instead of going more central/east, it has a much \nstronger low that lifts up to northern Ontario (further west \nfrom GFS). \n\nEither way, a cold front may eventually pass through the CWA between \nTue PM-Thursday. For now, have change over to a rain/snow mix \nstarting Wed PM. All snow is expected by Thursday. Highs on Tuesday \nwill climb into the 50s, areas south of US 24 into the mid-upper \n50s. On Wednesday we'll see the beginning of cold air infiltrating \ntowards the late afternoon in the west, where highs are in the mid-\nupper 40s. Areas east of I 69 are in the low-mid 50s still. On \nThursday, highs drop into the 30s (coldest west). Still a lot to \ndetermine with this system given upper level pattern\ndiscrepancies. \n\n&&\n\n.AVIATION /06Z TAFS THROUGH 06Z FRIDAY/...\nIssued at 115 AM EST Thu Dec 17 2026\n\nBroad southwest flow continues to increase early this morning\ndownstream of a pair of mid/upper level disturbances that will\nimpact the region today. The lead vort max across across\nsouthern Missouri will race across the Ohio Valley which will\nallow continued strengthening of southwest low/mid level flow in\nadvance of this feature. Toward daybreak, low/mid level\nbaroclinicity will also be enhanced by another vort max\napproaching the Mid MS River Valley, with an axis of 850-700 mb\nfrontogenesis strengthening from northeast Illinois into\nnorthwest Indiana. The combination of this frontogenesis and the\nbroad warm advection forcing should allow for a band of light\nsnow to form after 10 or 11Z across northwest IN likely affecting\nthe KSBN area. Instability in the layer of strongest lift is \nnot particularly strong, so would expect accumulations to be \nlimited to an inch or less. While there should be fairly sharp \ncut off in the measureable snow this morning, forecast \nconfidence continues to increase for at least KSBN to be better \naligned with these more favorable ingredients for a period of \nlight snow from 11 to 15Z. Some light snow is likely to continue\ninto this afternoon as the primary upper vort max approaches, \nbut the greater precip rates are expected this morning. Forecast\nconfidence is somewhat more limited at KFWA which will be more \ndivorced from the stronger forcing this morning, but given \nincrease in larger scale forcing later today will maintain \nTEMPO -RASN at KFWA this afternoon. Conditions should \ndeteriorate to IFR this morning at KSBN, and at KFWA this \nafternoon. Dry air advection tonight will eventually improve \ncigs to MVFR this evening with winds becoming west-northwest.\n\n&&\n\n.IWX WATCHES/WARNINGS/ADVISORIES...\nIN...None.\nOH...None.\nMI...None.\nMARINE...Small Craft Advisory from 6 PM EST /5 PM CST/ this evening to \n     4 PM EST /3 PM CST/ Friday for LMZ043-046.\n\n&&\n\n$$\n\nDISCUSSION...MCD\nAVIATION...Marsili"
+  "issued": "2026-12-17T05:35:00-06:00",
+  "ageHours": 4.9,
+  "text": "000\nFXUS63 KIWX 171135\nAFDIWX\n\nArea Forecast Discussion\nNational Weather Service Northern Indiana\n635 AM EST Thu Dec 17 2026\n\n.KEY MESSAGES...\n\n- A mix of rain and snow expected today and tonight, with around\n  an inch or less of snow accumulation expected. Greatest totals\n  will be in Michigan and along the IN/MI state line. There\n  could be a period of low visibility and quick accumulation\n  this morning, but expect only minor impacts to travel (mainly\n  west and north).\n\n- Mostly dry Friday and Saturday outside of a few light snow\n  showers in Michigan counties and along the IN/MI state line\n  Friday morning and Saturday evening. Highs will be in the 30s.\n\n- Dry Sunday into Monday night, with highs in the upper 30s, low\n  40s on Sunday and the 40s Monday (mid-upper 40s west of US 31\n  and south of US 24). Highs in the mid-upper 40s and 50s on\n  Tuesday and Wednesday, with chances (40-80%) for rain.\n\n&&\n\n.DISCUSSION...\nIssued at 417 AM EST Thu Dec 17 2026\n\nA ridge of high pressure over the area drifts eastward through the \nday as an upper level trough builds in. The trough exits the area by \nlate tonight/Friday morning. Meanwhile, an upper level low in the \nCentral plains dives ESE into TN/KY through Friday night/early \nSaturday, reaching the Atlantic by Saturday evening. Flow aloft is \nslightly troughed to zonal during that period, with another upper \nlevel ridge building in over Lake Superior/Ontario. \n\nThe occluding surface low associated with today/tonights trough \nmoves from around Western Lake superior into southern Lake \nHuron/Ontario. We'll have some initially light precipitation occur \nwith WAA, with the warm front lifting north through the \nafternoon/evening hours into SE MI/OH. The cold front follows \nquickly behind. An area of FGEN develops in our west/northwest this \nmorning, so have the greatest pops starting there and then working \neastward (gradually diminishing with time as the system weakens). \nThanks to marginal temperatures today, we'll see a rain/snow mix \nthrough the day, with rain most likely along and south of US 24. \nNorth is a mix very close to LAKE MI (especially this afternoon), \notherwise all snow. Lake effect builds in for WNW snow belts \ntonight, but should come to an end by Friday morning. Moisture \nbecomes extremely limited (Dewpoint depressions of >10 deg), so \nwhile we may see some light showers initially or cloud cover Friday \nAM-it will likely come to an end despite the secondary trough \nthat pinwheels around the low over Ontario. If we do get showers\nbeyond early Fri AM, they will likely be limited in terms of \nintensity and accumulation. \n\nWe have around an inch of snow accumulations along the MI/IN line \nand into MI (especially in Cass/St. Joseph Counties in MI) through \nFriday AM. There could be a period of low visibility and quick \naccumulation this morning, but expect only minor impacts to travel \n(mainly west and north). Highs Friday and Saturday will be in the \n30s. \n\nSaturday night we have a shortwave trough move through with deeper \nmoisture (Dewp Dep less than 5), mainly impacting areas north of US \n30. Expect we'll see some snow (20-35%), but should be short lived \nand light. \n\nSunday into Monday night we'll see dry conditions thanks to an upper \nlevel ridge/strong surface high pressure system. Highs build into \nthe mid-upper 30s, low 40s Sunday and the 40s Monday (mid-upper 40s \nalong and south of US 24). Winds strengthen from the south-\nsouthwest as the next trough approaches--extending roughly from \nthe Central Plains into Upper MI Tue Afternoon. We could see \nwind gusts up to around 30-35 mph Tuesday into early Wednesday, \nalong with chances for rain (40-80%, best on Tue PM). The system\nwinds up and lifts northeastward, but models are still \nuncertain as to where/how fast it moves between Tuesday and \nWednesday--the GFS is a little slower to bring the low north \ninto Upper MI/Lake Superior, whereas the ECMWF brings it north \nfaster and instead of going more central/east, it has a much \nstronger low that lifts up to northern Ontario (further west \nfrom GFS). \n\nEither way, a cold front may eventually pass through the CWA between \nTue PM-Thursday. For now, have change over to a rain/snow mix \nstarting Wed PM. All snow is expected by Thursday. Highs on Tuesday \nwill climb into the 50s, areas south of US 24 into the mid-upper \n50s. On Wednesday we'll see the beginning of cold air infiltrating \ntowards the late afternoon in the west, where highs are in the mid-\nupper 40s. Areas east of I 69 are in the low-mid 50s still. On \nThursday, highs drop into the 30s (coldest west). Still a lot to \ndetermine with this system given upper level pattern\ndiscrepancies.\n\n&&\n\n.AVIATION /12Z TAFS THROUGH 12Z FRIDAY/...\nIssued at 633 AM EST Thu Dec 17 2026\n\nSome initial warm advection induced light snow has been \nreported at KSBN over the past hour, with attention turning to \nmore organized precip bands lifting north northeast out of \ncentral Illinois this morning. This area should expand into \nnorthwest Indiana over the next several hours as some weak \nlow/mid level frontogenesis shifts eastward. A very weak warm \nlayer preceding this front could induce a brief period of some \nsleet at KSBN at onset of precip, but expecting primarily light \nsnow this morning. Forecast confidence in timing the \ndeteriorating conditions is on the low side to begin the period,\nwith greater confidence in trends to lower end MVFR or IFR \nheading into the 15Z time period. This frontogenesis forcing \nshould largely weaken by midday, but approach of Mid MS Valley \nupper trough should continue prospects of pockets of rain/snow \ninto this afternoon. Best chance of rain/snow at KFWA should \noccur in the 19Z-00Z window, with onset of IFR conditions also \nexpected during the mid afternoon period. Lake effect snow \nshower potential will increase tonight as better push of colder \nair accompanies a reinforcing mid level trough. Northwest fetch \nand marginal moisture profiles into the lower reaches of the DGZ\nsuggest a low confidence setup for KSBN.\n\n&&\n\n.IWX WATCHES/WARNINGS/ADVISORIES...\nIN...None.\nOH...None.\nMI...None.\nMARINE...Small Craft Advisory from 6 PM EST /5 PM CST/ this evening to \n     4 PM EST /3 PM CST/ Friday for LMZ043-046.\n\n&&\n\n$$\n\nDISCUSSION...MCD\nAVIATION...Marsili"
  },
  "hazardousWeatherOutlook": null,
  "hydrologicOutlook": null,
  "spc": [
   {
    "day": 1,
-   "valid": "202612171200",
+   "valid": "202612171630",
    "expires": "202612181200",
    "riskAtLaPorte": "No thunderstorm or severe risk area",
    "riskAreasAnywhere": [
     "General Thunderstorms Risk"
    ],
-   "summary": "Severe thunderstorms are not expected Today.",
-   "text": "SPC AC 170536\n\n   Day 1 Convective Outlook  \n   NWS Storm Prediction Center Norman OK\n   1136 PM CST Wed Dec 16 2026\n\n   Valid 171200Z - 181200Z\n\n   ...NO SEVERE THUNDERSTORM AREAS FORECAST...\n\n   ...SUMMARY...\n   Severe thunderstorms are not expected Today.\n\n   ...Synopsis...\n   Multiple mid-level troughs will traverse the CONUS as surface\n   anticyclones overspread the Interior West and MS/TN Valley regions.\n   Low-level cool/stable air, and large-scale subsidence over the CONUS\n   should limit thunderstorm development over most locales. The one\n   exception will be the FL Keys into the southern FL Peninsula. Here,\n   low-level warm-air advection atop a moist post-cold frontal airmass\n   will support enough lift, amid adequate buoyancy, to support\n   isolated to scattered thunderstorm development. While strengthening\n   and some veering of the flow with height will supported modestly\n   curved, elongated hodographs, marginal buoyancy suggests that the\n   severe threat is too limited to address with probabilities this\n   outlook.\n\n   ..Squitieri/Chalmers.. 12/17/2026\n\n   CLICK TO GET WUUS01 PTSDY1 PRODUCT\n\n   NOTE: THE NEXT DAY 1 OUTLOOK IS SCHEDULED BY 1300Z"
+   "summary": "Severe thunderstorms are not expected through tonight.",
+   "text": "SPC AC 171619\n\n   Day 1 Convective Outlook  \n   NWS Storm Prediction Center Norman OK\n   1019 AM CST Thu Dec 17 2026\n\n   Valid 171630Z - 181200Z\n\n   ...NO SEVERE THUNDERSTORM AREAS FORECAST...\n\n   ...SUMMARY...\n   Severe thunderstorms are not expected through tonight.\n\n   ...South FL today...\n   A stalled front across the Keys and FL Straits will provide a focus\n   for thunderstorm development today.  Based on local VWPs, hodograph\n   length and low-level curvature are sufficient for weakly rotating\n   storms immediately along the coast and just offshore of the upper\n   Keys and southeast FL coast.  However, 12z soundings revealed nearly\n   saturated profiles that are contributing to poor lapse rates and\n   modest buoyancy, which will limit the potential for severe storms. \n   Otherwise, a few elevated storms will be possible farther inland\n   across south FL within a zone of weak ascent atop the frontal\n   surface.\n\n   ..Thompson.. 12/17/2026\n\n   CLICK TO GET WUUS01 PTSDY1 PRODUCT\n\n   NOTE: THE NEXT DAY 1 OUTLOOK IS SCHEDULED BY 2000Z"
   },
   {
    "day": 2,
@@ -368,43 +332,27 @@
   "days": [
    {
     "date": "2026-12-17",
-    "summary": "rain likely 6 a.m.-3 p.m. (up to 81%); rain possible 3 p.m.-5 p.m. (up to 48%); mostly dry 5 p.m.-6 p.m.",
+    "summary": "rain likely 10 a.m.-2 p.m. (up to 80%); rain possible 2 p.m.-4 p.m. (up to 49%); mostly dry 4 p.m.-6 p.m.",
     "hours": [
      {
-      "hour": 6,
-      "rainChancePercent": 81
-     },
-     {
-      "hour": 7,
-      "rainChancePercent": 79
-     },
-     {
-      "hour": 8,
-      "rainChancePercent": 77
-     },
-     {
-      "hour": 9,
-      "rainChancePercent": 74
-     },
-     {
       "hour": 10,
-      "rainChancePercent": 74
+      "rainChancePercent": 80
      },
      {
       "hour": 11,
-      "rainChancePercent": 74
+      "rainChancePercent": 78
      },
      {
       "hour": 12,
-      "rainChancePercent": 74
+      "rainChancePercent": 70
      },
      {
       "hour": 13,
-      "rainChancePercent": 65
+      "rainChancePercent": 57
      },
      {
       "hour": 14,
-      "rainChancePercent": 57
+      "rainChancePercent": 49
      },
      {
       "hour": 15,
@@ -412,11 +360,11 @@
      },
      {
       "hour": 16,
-      "rainChancePercent": 37
+      "rainChancePercent": 24
      },
      {
       "hour": 17,
-      "rainChancePercent": 27
+      "rainChancePercent": 14
      }
     ]
    },
@@ -450,23 +398,23 @@
      },
      {
       "hour": 12,
-      "rainChancePercent": 1
+      "rainChancePercent": 0
      },
      {
       "hour": 13,
-      "rainChancePercent": 1
+      "rainChancePercent": 0
      },
      {
       "hour": 14,
-      "rainChancePercent": 1
+      "rainChancePercent": 0
      },
      {
       "hour": 15,
-      "rainChancePercent": 1
+      "rainChancePercent": 0
      },
      {
       "hour": 16,
-      "rainChancePercent": 1
+      "rainChancePercent": 0
      },
      {
       "hour": 17,
@@ -487,9 +435,9 @@
   "bias": {
    "days": 30,
    "ready": true,
-   "high": -1.1,
+   "high": -1.0,
    "highDays": 30,
-   "low": 1.2,
+   "low": 1.5,
    "lowDays": 30,
    "note": "Average of (forecast minus airport reading) over the last 30 graded days; positive means we ran warm. Used to nudge the model blend once 14+ days are graded."
   },
@@ -499,41 +447,41 @@
     "nws": {
      "high": 36,
      "low": null,
-     "rain": 81
+     "rain": 80
     },
     "models": {
      "ncep_nbm_conus": {
-      "high": 37,
+      "high": 35,
       "low": 25,
-      "rain": 58
+      "rain": 73
      },
      "ncep_hrrr_conus": {
-      "high": 34,
+      "high": 35,
       "low": 26,
-      "rain": 58
+      "rain": 73
      },
      "gfs_seamless": {
-      "high": 34,
+      "high": 35,
       "low": 26,
-      "rain": 58
+      "rain": 73
      },
      "ecmwf_ifs025": {
       "high": 33,
-      "low": 26,
+      "low": 27,
       "rain": 100
      }
     },
     "blend": {
-     "high": 34,
+     "high": 35,
      "low": 26
     },
     "adjusted": {
-     "high": 35,
-     "low": 25
+     "high": 36,
+     "low": 24
     },
     "spread": {
-     "high": 4,
-     "low": 1
+     "high": 3,
+     "low": 2
     },
     "note": "NWS and the models agree within a few degrees"
    },
@@ -541,56 +489,56 @@
     "date": "2026-12-18",
     "nws": {
      "high": 33,
-     "low": 28,
+     "low": 29,
      "rain": 9
     },
     "models": {
      "ncep_nbm_conus": {
-      "high": 34,
-      "low": 23,
-      "rain": 4
-     },
-     "ncep_hrrr_conus": {
-      "high": 32,
-      "low": 26,
-      "rain": 4
-     },
-     "gfs_seamless": {
       "high": 32,
       "low": 22,
-      "rain": 4
+      "rain": 1
+     },
+     "ncep_hrrr_conus": {
+      "high": 33,
+      "low": 29,
+      "rain": 1
+     },
+     "gfs_seamless": {
+      "high": 33,
+      "low": 29,
+      "rain": 1
      },
      "ecmwf_ifs025": {
       "high": 32,
-      "low": 20,
-      "rain": 2
+      "low": 21,
+      "rain": 0
      }
     },
     "blend": {
-     "high": 32,
-     "low": 23
+     "high": 33,
+     "low": 29
     },
     "adjusted": {
-     "high": 33,
-     "low": 22
+     "high": 34,
+     "low": 28
     },
     "spread": {
-     "high": 2,
+     "high": 1,
      "low": 8
     },
-    "note": "our blend's low (22) differs from NWS (28) by 6 degrees; the models disagree on the low by 8 degrees (less certain)"
+    "note": "the models disagree on the low by 8 degrees (less certain)"
    },
    {
     "date": "2026-12-19",
     "nws": {
      "high": 36,
-     "low": 16,
+     "low": 17,
      "rain": 10
     },
     "models": {
      "ncep_nbm_conus": {
-      "high": 35,
-      "low": 19,
+      "high": 34,
+      "low": 17,
       "rain": 4
      },
      "ncep_hrrr_conus": {
@@ -598,26 +546,26 @@
      },
      "gfs_seamless": {
       "high": 35,
-      "low": 20,
+      "low": 21,
       "rain": 4
      },
      "ecmwf_ifs025": {
       "high": 35,
-      "low": 19,
-      "rain": 16
+      "low": 16,
+      "rain": 13
      }
     },
     "blend": {
      "high": 35,
-     "low": 19
+     "low": 17
     },
     "adjusted": {
      "high": 36,
-     "low": 18
+     "low": 16
     },
     "spread": {
-     "high": 1,
-     "low": 4
+     "high": 2,
+     "low": 5
     },
     "note": "NWS and the models agree within a few degrees"
    },
@@ -630,50 +578,50 @@
     },
     "models": {
      "ncep_nbm_conus": {
-      "high": 41,
-      "low": 33,
+      "high": 38,
+      "low": 31,
       "rain": 4
      },
      "ncep_hrrr_conus": {
       "rain": 4
      },
      "gfs_seamless": {
-      "high": 38,
-      "low": 27,
+      "high": 37,
+      "low": 28,
       "rain": 4
      },
      "ecmwf_ifs025": {
-      "high": 35,
-      "low": 31,
-      "rain": 8
+      "high": 39,
+      "low": 27,
+      "rain": 14
      }
     },
     "blend": {
      "high": 38,
-     "low": 30
+     "low": 29
     },
     "adjusted": {
      "high": 39,
-     "low": 29
+     "low": 28
     },
     "spread": {
-     "high": 6,
-     "low": 6
+     "high": 2,
+     "low": 4
     },
-    "note": "the models disagree on the high by 6 degrees (less certain); the models disagree on the low by 6 degrees (less certain)"
+    "note": "NWS and the models agree within a few degrees"
    }
   ],
   "suggested": [
    {
     "date": "2026-12-18",
-    "high": 33,
-    "low": 22,
+    "high": 34,
+    "low": 28,
     "rain": 9
    },
    {
     "date": "2026-12-19",
     "high": 36,
-    "low": 18,
+    "low": 16,
     "rain": 10
    }
   ]
