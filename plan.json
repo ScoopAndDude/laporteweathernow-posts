@@ -1,0 +1,188 @@
+{
+  "about": "The Daily Video for La Porte Weather Now (scripts/daily_video.py): official NWS weather, read aloud.",
+  "date": "2026-12-19",
+  "planned": "2026-12-19T06:02:00-06:00",
+  "source": "nws",
+  "forecastUpdated": "2026-12-19T11:29:52+00:00",
+  "observationTime": "2026-12-19T05:35:00-06:00",
+  "alerts": [],
+  "shortFused": [],
+  "hook": {
+    "kind": "plain",
+    "score": 10,
+    "big": "35°",
+    "small": null,
+    "say": "How's today looking, LaPorte? Mostly cloudy, high near 35°.",
+    "when": "today"
+  },
+  "hookOptions": [
+    {
+      "kind": "plain",
+      "score": 10,
+      "say": "How's today looking, LaPorte? Mostly cloudy, high near 35°."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "hook",
+      "label": "LAPORTE · SATURDAY, DEC. 19",
+      "big": "35°",
+      "small": null,
+      "icon": "cloud",
+      "tone": "plain",
+      "hookKind": "plain",
+      "say": "How's today looking, LaPorte? Mostly cloudy, high near 35°.",
+      "ask": [
+        "How's today looking?",
+        "mostly cloudy"
+      ],
+      "sayParts": [
+        "How's today looking, LaPorte?",
+        "Mostly cloudy, high near 35°."
+      ],
+      "spoken": "How's today looking, La Port? Mostly cloudy, high near thirty-five degrees.",
+      "spokenParts": [
+        "How's today looking, La Port?",
+        "Mostly cloudy, high near thirty-five degrees."
+      ],
+      "factAfter": 2.16,
+      "voiceFile": "voice/hook.wav",
+      "voiceSeconds": 5.25,
+      "start": 0.0,
+      "duration": 5.65,
+      "voiceAt": 0.04,
+      "factAt": 2.08
+    },
+    {
+      "id": "today",
+      "sun": null,
+      "kind": "period",
+      "title": "TODAY",
+      "date": "Saturday, Dec. 19",
+      "temp": 35,
+      "tempLabel": "HIGH",
+      "icon": "cloud",
+      "text": "Mostly cloudy",
+      "sentence": "Mostly cloudy",
+      "rain": null,
+      "note": "Gusts to 30 mph",
+      "hours": [
+        {
+          "label": "6 AM",
+          "temp": 21,
+          "pop": 0
+        },
+        {
+          "label": "8 AM",
+          "temp": 23,
+          "pop": 0
+        },
+        {
+          "label": "10 AM",
+          "temp": 26,
+          "pop": 1
+        },
+        {
+          "label": "12 PM",
+          "temp": 31,
+          "pop": 1
+        },
+        {
+          "label": "2 PM",
+          "temp": 33,
+          "pop": 1
+        },
+        {
+          "label": "4 PM",
+          "temp": 34,
+          "pop": 1
+        }
+      ],
+      "say": "Today: mostly cloudy. High 35. Gusts to 30 mph. Tonight: low 28.",
+      "next": {
+        "name": "Tonight",
+        "temp": 28,
+        "tempLabel": "LOW"
+      },
+      "spoken": "Today: mostly cloudy. High thirty-five. Gusts to thirty miles an hour. Tonight: low twenty-eight.",
+      "voiceFile": "voice/today.wav",
+      "voiceSeconds": 6.15,
+      "start": 5.65,
+      "duration": 6.55,
+      "voiceAt": 5.75
+    },
+    {
+      "id": "days",
+      "kind": "days",
+      "title": "NEXT 3 DAYS",
+      "days": [
+        {
+          "name": "Sun",
+          "day": "Sunday",
+          "hi": 39,
+          "lo": 26,
+          "pop": null,
+          "icon": "sun-small-cloud",
+          "text": "Mostly sunny",
+          "short": "Mostly Sunny",
+          "star": false
+        },
+        {
+          "name": "Mon",
+          "day": "Monday",
+          "hi": 40,
+          "lo": 36,
+          "pop": null,
+          "icon": "sun-small-cloud",
+          "text": "Mostly sunny",
+          "short": "Mostly Sunny",
+          "star": false
+        },
+        {
+          "name": "Tue",
+          "day": "Tuesday",
+          "hi": 55,
+          "lo": 45,
+          "pop": 30,
+          "icon": "sun-rain",
+          "text": "A chance of light rain",
+          "short": "Mostly Cloudy then Chance Light Rain",
+          "star": false
+        }
+      ],
+      "say": "Sunday: mostly sunny, 39.",
+      "spoken": "Sunday: mostly sunny, thirty-nine.",
+      "voiceFile": "voice/days.wav",
+      "voiceSeconds": 2.55,
+      "start": 12.2,
+      "duration": 3.2,
+      "voiceAt": 12.3
+    },
+    {
+      "id": "end",
+      "kind": "end",
+      "say": "laporteweathernow.com.",
+      "spoken": "La Port Weather Now dot com.",
+      "voiceFile": "voice/end.wav",
+      "voiceSeconds": 2.02,
+      "start": 15.4,
+      "duration": 2.42,
+      "voiceAt": 15.5
+    }
+  ],
+  "caption": "LaPorte weather for Saturday, Dec. 19, from the National Weather Service:\nToday: Mostly cloudy. High 35. Gusts to 30 mph.\nTonight: Mostly cloudy. Low 28. Gusts to 25 mph.\nSunday: Mostly sunny, high 39. Monday: Mostly sunny, high 40. Tuesday: A chance of light rain, high 55.\nToday's Daily Scoop: Mostly cloudy near 35; rain likely Tuesday\nFree forecast every morning: laporteweathernow.com\nNo hype. Just the forecast.\n#LaPorte #LaPorteIndiana #LaPorteCounty #IndianaWeather #NWIndiana",
+  "words": 35,
+  "mode": "auto",
+  "normalsStation": {
+    "id": "USC00124837",
+    "name": "LAPORTE, IN US",
+    "km": 1.0
+  },
+  "seconds": 17.82,
+  "voice": "Kokoro-82M af_heart, speed 1.1",
+  "video": "laporte-2026-12-19.mp4",
+  "cover": "cover.jpg",
+  "bytes": 7425552,
+  "rendered": "2026-12-19T06:06:47-06:00"
+}
