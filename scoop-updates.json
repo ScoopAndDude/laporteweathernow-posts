@@ -243,10 +243,20 @@
   "hourlyFrom": "2026-12-20T05:47:00-06:00"
  },
  "published": {
-  "time": "2026-12-20T13:32:00-06:00",
+  "time": "2026-12-20T15:02:00-06:00",
   "alertKeys": [],
   "alerts": [],
   "changes": [
+   {
+    "k": "day 2026-12-20",
+    "was": "Today",
+    "now": "This Afternoon",
+    "shortWas": "Partly Sunny",
+    "shortNow": "Mostly Sunny",
+    "field": "temp",
+    "from": 40,
+    "to": 45
+   },
    {
     "k": "night 2026-12-20",
     "was": "Tonight",
@@ -261,7 +271,7 @@
   "off": [
    "warm"
   ],
-  "paragraph": "Automatic update, 1:32 p.m.: Since the Scoop below was written, NWS has raised its low for tonight to 30 (from 27). It's running warmer than NWS's earlier hour-by-hour forecast: at 12:55 p.m. the La Porte airport reported 45 degrees, where that forecast had about 39. There are no watches, warnings, or advisories for La Porte County right now."
+  "paragraph": "Automatic update, 3:02 p.m.: Since the Scoop below was written, NWS has raised its high for today to 45 (from 40) and raised its low for tonight to 30 (from 27). It's running warmer than NWS's earlier hour-by-hour forecast: at 1:35 p.m. the La Porte airport reported cloudy and 45 degrees, where that forecast had about 40. There are no watches, warnings, or advisories for La Porte County right now."
  },
  "alertRows": [],
  "missing": [],
@@ -273,6 +283,10 @@
   {
    "time": "2026-12-20T13:32:00-06:00",
    "why": "airport running warm"
+  },
+  {
+   "time": "2026-12-20T15:02:00-06:00",
+   "why": "NWS forecast day 2026-12-20 temp 40->45; night 2026-12-20 temp 27->30"
   }
  ]
 }
