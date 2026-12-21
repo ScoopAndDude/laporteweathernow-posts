@@ -1,6 +1,6 @@
 {
  "about": "The Forecast Race: NOAA's new AI weather model, the National Weather Service's own forecasters and three other computer models, graded every day against the La Porte airport (KPPO). Each morning we save what each racer says about tomorrow (temperatures at four checkpoints and the 24-hour rain total) and grade it the next day. Saved forecasts are never changed. Run by La Porte Weather Now (scripts/forecast_race.py).",
- "generated": "2026-12-20T07:32:31-06:00",
+ "generated": "2026-12-21T05:32:27-06:00",
  "started": "2026-10-06",
  "station": {
   "id": "KPPO",
@@ -76,10 +76,10 @@
     "id": "ifs",
     "days": 29,
     "avgMiss": 1.7,
-    "hitPct": 87,
+    "hitPct": 86,
     "rainRight": 18,
     "rainCalls": 26,
-    "wins": 10,
+    "wins": 9,
     "ties": 1,
     "rank": 1
    },
@@ -87,8 +87,8 @@
     "id": "aifs",
     "days": 29,
     "avgMiss": 1.9,
-    "hitPct": 82,
-    "rainRight": 12,
+    "hitPct": 81,
+    "rainRight": 11,
     "rainCalls": 26,
     "wins": 8,
     "ties": 0,
@@ -101,7 +101,7 @@
     "hitPct": 73,
     "rainRight": 19,
     "rainCalls": 26,
-    "wins": 2,
+    "wins": 3,
     "ties": 0,
     "rank": 3
    },
@@ -109,7 +109,7 @@
     "id": "gfs",
     "days": 29,
     "avgMiss": 2.4,
-    "hitPct": 75,
+    "hitPct": 73,
     "rainRight": 22,
     "rainCalls": 26,
     "wins": 4,
@@ -120,7 +120,7 @@
     "id": "nws",
     "days": 29,
     "avgMiss": 2.5,
-    "hitPct": 65,
+    "hitPct": 64,
     "rainRight": 21,
     "rainCalls": 26,
     "wins": 4,
@@ -131,55 +131,55 @@
   "all": [
    {
     "id": "aifs",
-    "days": 71,
+    "days": 72,
     "avgMiss": 2.2,
     "hitPct": 73,
     "rainRight": 42,
-    "rainCalls": 65,
+    "rainCalls": 66,
     "wins": 23,
     "ties": 3,
     "rank": 1
    },
    {
     "id": "ifs",
-    "days": 71,
+    "days": 72,
     "avgMiss": 2.4,
     "hitPct": 71,
-    "rainRight": 54,
-    "rainCalls": 65,
+    "rainRight": 55,
+    "rainCalls": 66,
     "wins": 13,
     "ties": 2,
     "rank": 2
    },
    {
     "id": "nws",
-    "days": 78,
-    "avgMiss": 2.5,
-    "hitPct": 65,
-    "rainRight": 64,
-    "rainCalls": 72,
+    "days": 79,
+    "avgMiss": 2.6,
+    "hitPct": 64,
+    "rainRight": 65,
+    "rainCalls": 73,
     "wins": 20,
     "ties": 2,
     "rank": 3
    },
    {
     "id": "aigfs",
-    "days": 78,
+    "days": 79,
     "avgMiss": 3.0,
-    "hitPct": 64,
-    "rainRight": 62,
-    "rainCalls": 72,
-    "wins": 7,
+    "hitPct": 65,
+    "rainRight": 63,
+    "rainCalls": 73,
+    "wins": 8,
     "ties": 2,
     "rank": 4
    },
    {
     "id": "gfs",
-    "days": 78,
+    "days": 79,
     "avgMiss": 3.3,
     "hitPct": 61,
-    "rainRight": 67,
-    "rainCalls": 72,
+    "rainRight": 68,
+    "rainCalls": 73,
     "wins": 9,
     "ties": 4,
     "rank": 5
@@ -190,18 +190,18 @@
   "aiVsNws": {
    "a": "aigfs",
    "b": "nws",
-   "days": 78,
-   "aBetter": 37,
+   "days": 79,
+   "aBetter": 38,
    "bBetter": 38,
    "same": 3,
    "aAvgMiss": 3.0,
-   "bAvgMiss": 2.5
+   "bAvgMiss": 2.6
   },
   "aiVsGfs": {
    "a": "aigfs",
    "b": "gfs",
-   "days": 78,
-   "aBetter": 45,
+   "days": 79,
+   "aBetter": 46,
    "bBetter": 28,
    "same": 5,
    "aAvgMiss": 3.0,
@@ -210,8 +210,8 @@
   "europeAiVsNws": {
    "a": "aifs",
    "b": "nws",
-   "days": 71,
-   "aBetter": 40,
+   "days": 72,
+   "aBetter": 41,
    "bBetter": 29,
    "same": 2,
    "aAvgMiss": 2.2,
@@ -2920,11 +2920,11 @@
     "temps": [
      null,
      null,
-     null,
-     null
+     68.0,
+     55.4
     ],
     "rainIn": null,
-    "rainHours": 1
+    "rainHours": 15
    },
    "scores": {},
    "winners": []
@@ -10685,7 +10685,57 @@
      "saved": "2026-12-19T11:33Z"
     }
    },
-   "status": "waiting"
+   "status": "scored",
+   "observed": {
+    "temps": [
+     37.4,
+     32.0,
+     41.0,
+     39.2
+    ],
+    "rainIn": 0.0,
+    "rainHours": 24
+   },
+   "scores": {
+    "nws": {
+     "avgMiss": 4.2,
+     "hits": 1,
+     "checks": 4,
+     "worst": 5.5,
+     "rainRight": true
+    },
+    "aigfs": {
+     "avgMiss": 1.6,
+     "hits": 3,
+     "checks": 4,
+     "worst": 3.6,
+     "rainRight": true
+    },
+    "gfs": {
+     "avgMiss": 3.9,
+     "hits": 1,
+     "checks": 4,
+     "worst": 4.7,
+     "rainRight": true
+    },
+    "aifs": {
+     "avgMiss": 2.8,
+     "hits": 2,
+     "checks": 4,
+     "worst": 4.5,
+     "rainRight": false
+    },
+    "ifs": {
+     "avgMiss": 2.0,
+     "hits": 3,
+     "checks": 4,
+     "worst": 3.7,
+     "rainRight": true
+    }
+   },
+   "winners": [
+    "aigfs"
+   ]
   },
   {
    "target": "2026-12-21",
@@ -10763,6 +10813,86 @@
      "rainIn": 0.0,
      "run": "2026-12-20T00:00Z",
      "saved": "2026-12-20T11:35Z"
+    }
+   },
+   "status": "waiting"
+  },
+  {
+   "target": "2026-12-22",
+   "made": "2026-12-21",
+   "checkpoints": [
+    {
+     "utc": "2026-12-22T06:00Z",
+     "local": "midnight"
+    },
+    {
+     "utc": "2026-12-22T12:00Z",
+     "local": "6 AM"
+    },
+    {
+     "utc": "2026-12-22T18:00Z",
+     "local": "noon"
+    },
+    {
+     "utc": "2026-12-23T00:00Z",
+     "local": "6 PM"
+    }
+   ],
+   "forecasts": {
+    "nws": {
+     "temps": [
+      37.0,
+      45.1,
+      54.1,
+      53.0
+     ],
+     "rainIn": 0.26,
+     "issued": "2026-12-21T11:16Z",
+     "saved": "2026-12-21T11:32Z"
+    },
+    "aigfs": {
+     "temps": [
+      39.8,
+      45.3,
+      53.7,
+      54.2
+     ],
+     "rainIn": 0.19,
+     "run": "2026-12-21T00:00Z",
+     "saved": "2026-12-21T11:32Z"
+    },
+    "gfs": {
+     "temps": [
+      38.0,
+      43.7,
+      50.2,
+      51.5
+     ],
+     "rainIn": 0.09,
+     "run": "2026-12-21T00:00Z",
+     "saved": "2026-12-21T11:32Z"
+    },
+    "aifs": {
+     "temps": [
+      41.6,
+      49.2,
+      55.3,
+      56.1
+     ],
+     "rainIn": 197.76,
+     "run": "2026-12-21T00:00Z",
+     "saved": "2026-12-21T11:32Z"
+    },
+    "ifs": {
+     "temps": [
+      38.6,
+      46.5,
+      53.8,
+      54.2
+     ],
+     "rainIn": 0.13,
+     "run": "2026-12-21T00:00Z",
+     "saved": "2026-12-21T11:33Z"
     }
    },
    "status": "waiting"
