@@ -243,20 +243,10 @@
   "hourlyFrom": "2026-12-22T05:47:00-06:00"
  },
  "published": {
-  "time": "2026-12-22T11:32:00-06:00",
+  "time": "2026-12-22T20:47:00-06:00",
   "alertKeys": [],
   "alerts": [],
   "changes": [
-   {
-    "k": "day 2026-12-22",
-    "was": "Tuesday",
-    "now": "This Afternoon",
-    "shortWas": "Slight Chance Light Rain then Mostly Cloudy",
-    "shortNow": "Mostly Cloudy",
-    "field": "rain",
-    "from": 20,
-    "to": 0
-   },
    {
     "k": "day 2026-12-23",
     "was": "Wednesday",
@@ -265,11 +255,13 @@
     "shortNow": "Rain Showers",
     "field": "rain",
     "from": 70,
-    "to": 100
+    "to": 90
    }
   ],
-  "off": [],
-  "paragraph": "Automatic update, 11:32 a.m.: Since the Scoop below was written, NWS has taken the rain out of its forecast for this afternoon (it had 20% for the whole day) and raised its chance of rain for Wednesday to 100% (from 70%). At 10:55 a.m. the La Porte airport reported cloudy and 54 degrees. Over the next 12 hours, NWS's hour-by-hour forecast has rain possible from 7 p.m. to 9 p.m. (up to 46%) and rain likely from 9 p.m. to midnight (up to 57%). There are no watches, warnings, or advisories for La Porte County right now."
+  "off": [
+   "warm"
+  ],
+  "paragraph": "Automatic update, 8:47 p.m.: Since the Scoop below was written, NWS has raised its chance of rain for Wednesday to 90% (from 70%). It's running warmer than NWS's earlier hour-by-hour forecast: at 8:15 p.m. the La Porte airport reported cloudy and 57 degrees, where that forecast had about 52. Over the next 12 hours, NWS's hour-by-hour forecast has rain likely from 8 p.m. to 10 p.m. (up to 51%), rain possible from 10 p.m. to 1 a.m. (up to 49%) and rain likely from 1 a.m. to 9 a.m. (up to 80%). There are no watches, warnings, or advisories for La Porte County right now."
  },
  "alertRows": [],
  "missing": [],
@@ -281,6 +273,10 @@
   {
    "time": "2026-12-22T11:32:00-06:00",
    "why": "NWS forecast day 2026-12-22 rain 20->0; day 2026-12-23 rain 70->100"
+  },
+  {
+   "time": "2026-12-22T20:47:00-06:00",
+   "why": "airport running warm"
   }
  ]
 }
