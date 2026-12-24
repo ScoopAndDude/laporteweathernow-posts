@@ -1,11 +1,11 @@
 {
  "about": "The Shore Call: La Porte Weather Now's morning call for the La Porte County shore (Washington Park, Long Beach, Mount Baldy, the Michigan City harbor), made by fixed rules from National Weather Service forecasts and graded the next day against the Michigan City buoy (NDBC 45170), the Michigan City lighthouse station (MCYI3) and NWS snow reports. Our call, not a warning: NWS alerts always win. Rules: laporteweathernow.com/lake-michigan#shore-rules. Saved by the 'Shore Call' job (scripts/shore_call.py).",
- "updated": "2026-12-23T05:32:19-06:00",
+ "updated": "2026-12-24T05:32:19-06:00",
  "score": {
   "since": "2026-10-06",
-  "graded": 78,
+  "graded": 79,
   "hit": 45,
-  "close": 32,
+  "close": 33,
   "miss": 1
  },
  "marineCell": [
@@ -18,12 +18,275 @@
     7,
     67
    ],
-   "hours": 171,
-   "maxWaveFt": 8.0,
+   "hours": 170,
+   "maxWaveFt": 7.0,
    "elevationM": 175.8696
   }
  ],
  "calls": [
+  {
+   "date": "2026-12-24",
+   "made": "2026-12-24T05:32:19-06:00",
+   "counts": true,
+   "lake": "rough",
+   "swim": {
+    "call": null,
+    "why": "No swim forecast: the Weather Service's beach forecast runs from just before Memorial Day weekend through September, and there are no lifeguards out of season."
+   },
+   "piers": {
+    "call": "STAY OFF",
+    "why": "Waves up to 8 feet in the Weather Service's lake forecast, and a Gale Warning is out."
+   },
+   "boats": {
+    "window": null,
+    "windowText": null,
+    "after": null,
+    "call": "STAY IN",
+    "why": "Weather Service lake forecast for today: Southwest winds to 30 knots. Gusts up to 35 knot gales. A chance of snow showers. Waves 5 to 8 feet. Gale Warning out."
+   },
+   "band": {
+    "from": "2026-12-24T06:00-06:00",
+    "to": "2026-12-25T06:00-06:00",
+    "headline": "Heaviest snow today: Rolling Prairie, about 1 inch.",
+    "towns": [
+     {
+      "town": "Long Beach",
+      "inches": 0.9,
+      "group": "outside",
+      "text": "under an inch"
+     },
+     {
+      "town": "Michigan City",
+      "inches": 0.9,
+      "group": "outside",
+      "text": "under an inch"
+     },
+     {
+      "town": "Rolling Prairie",
+      "inches": 1.0,
+      "group": "band",
+      "text": "about 1 inch"
+     },
+     {
+      "town": "La Porte",
+      "inches": 0.9,
+      "group": "outside",
+      "text": "under an inch"
+     },
+     {
+      "town": "Westville",
+      "inches": 0.8,
+      "group": "outside",
+      "text": "under an inch"
+     },
+     {
+      "town": "Union Mills",
+      "inches": 0.8,
+      "group": "outside",
+      "text": "under an inch"
+     },
+     {
+      "town": "Kingsford Heights",
+      "inches": 0.9,
+      "group": "outside",
+      "text": "under an inch"
+     },
+     {
+      "town": "Wanatah",
+      "inches": 0.8,
+      "group": "outside",
+      "text": "under an inch"
+     },
+     {
+      "town": "La Crosse",
+      "inches": 0.7,
+      "group": "outside",
+      "text": "under an inch"
+     }
+    ],
+    "inBand": [
+     "Rolling Prairie"
+    ],
+    "districts": [
+     {
+      "district": "Michigan City Area Schools",
+      "inches": 0.9,
+      "text": "under an inch",
+      "inBand": false
+     },
+     {
+      "district": "La Porte Community Schools",
+      "inches": 0.9,
+      "text": "under an inch",
+      "inBand": false
+     },
+     {
+      "district": "New Prairie United Schools",
+      "inches": 1.0,
+      "text": "about 1 inch",
+      "inBand": true
+     },
+     {
+      "district": "MSD of New Durham Township (Westville)",
+      "inches": 0.8,
+      "text": "under an inch",
+      "inBand": false
+     },
+     {
+      "district": "South Central Community Schools (Union Mills)",
+      "inches": 0.8,
+      "text": "under an inch",
+      "inBand": false
+     },
+     {
+      "district": "Tri-Township Consolidated Schools (Wanatah)",
+      "inches": 0.8,
+      "text": "under an inch",
+      "inBand": false
+     }
+    ],
+    "roads": [
+     "US 20"
+    ],
+    "alerts": []
+   },
+   "alerts": [
+    {
+     "event": "Gale Warning",
+     "when": "until 10 p.m.",
+     "zones": [
+      "Burns Harbor to Michigan City"
+     ],
+     "sender": "NWS Chicago IL"
+    },
+    {
+     "event": "Gale Warning",
+     "when": "until Fri. 9 a.m.",
+     "zones": [
+      "New Buffalo to St. Joseph",
+      "Michigan City to New Buffalo"
+     ],
+     "sender": "NWS Northern Indiana"
+    }
+   ],
+   "forecast": {
+    "waveMaxFt": 8,
+    "windMaxKt": 30,
+    "gustKt": null,
+    "waterF": 43
+   },
+   "nws": {
+    "lake": {
+     "issued": "2026-12-24T03:17-06:00",
+     "period": "Today",
+     "today": "Southwest winds to 30 knots. Gusts up to 35 knot gales. A chance of snow showers. Waves 5 to 8 feet.",
+     "tonight": "Southwest winds to 30 knots becoming west. Gusts up to 35 knot gales. A chance of snow showers in the evening, then a slight chance of snow showers overnight. Waves 5 to 8 feet."
+    },
+    "beach": null
+   },
+   "hours": [
+    {
+     "hour": 6,
+     "status": "stay",
+     "waveFt": 7.0,
+     "windKt": 30,
+     "gustKt": 36
+    },
+    {
+     "hour": 7,
+     "status": "stay",
+     "waveFt": 7.0,
+     "windKt": 30,
+     "gustKt": 36
+    },
+    {
+     "hour": 8,
+     "status": "stay",
+     "waveFt": 7.0,
+     "windKt": 29,
+     "gustKt": 35
+    },
+    {
+     "hour": 9,
+     "status": "stay",
+     "waveFt": 7.0,
+     "windKt": 29,
+     "gustKt": 35
+    },
+    {
+     "hour": 10,
+     "status": "stay",
+     "waveFt": 7.0,
+     "windKt": 29,
+     "gustKt": 34
+    },
+    {
+     "hour": 11,
+     "status": "stay",
+     "waveFt": 7.0,
+     "windKt": 28,
+     "gustKt": 34
+    },
+    {
+     "hour": 12,
+     "status": "stay",
+     "waveFt": 7.0,
+     "windKt": 28,
+     "gustKt": 34
+    },
+    {
+     "hour": 13,
+     "status": "stay",
+     "waveFt": 7.0,
+     "windKt": 28,
+     "gustKt": 34
+    },
+    {
+     "hour": 14,
+     "status": "stay",
+     "waveFt": 7.0,
+     "windKt": 28,
+     "gustKt": 35
+    },
+    {
+     "hour": 15,
+     "status": "stay",
+     "waveFt": 7.0,
+     "windKt": 28,
+     "gustKt": 35
+    },
+    {
+     "hour": 16,
+     "status": "stay",
+     "waveFt": 7.0,
+     "windKt": 28,
+     "gustKt": 35
+    },
+    {
+     "hour": 17,
+     "status": "stay",
+     "waveFt": 6.0,
+     "windKt": 28,
+     "gustKt": 34
+    },
+    {
+     "hour": 18,
+     "status": "stay",
+     "waveFt": 6.0,
+     "windKt": 27,
+     "gustKt": 33
+    },
+    {
+     "hour": 19,
+     "status": "stay",
+     "waveFt": 7.0,
+     "windKt": 27,
+     "gustKt": 33
+    }
+   ],
+   "grade": null,
+   "headline": "Heaviest snow today: Rolling Prairie, about 1 inch. Rough lake: stay off the piers, small boats stay in."
+  },
   {
    "date": "2026-12-23",
    "made": "2026-12-23T05:32:19-06:00",
@@ -96,107 +359,19 @@
     },
     "beach": null
    },
-   "hours": [
-    {
-     "hour": 6,
-     "status": "stay",
-     "waveFt": 1.0,
-     "windKt": 17,
-     "gustKt": 22
+   "grade": {
+    "wind": {
+     "called": "strong",
+     "calledKt": 25,
+     "measuredKt": 17,
+     "measured": "breezy",
+     "where": "Michigan City lighthouse",
+     "result": "close"
     },
-    {
-     "hour": 7,
-     "status": "stay",
-     "waveFt": 1.0,
-     "windKt": 18,
-     "gustKt": 23
-    },
-    {
-     "hour": 8,
-     "status": "stay",
-     "waveFt": 1.0,
-     "windKt": 18,
-     "gustKt": 24
-    },
-    {
-     "hour": 9,
-     "status": "stay",
-     "waveFt": 1.0,
-     "windKt": 18,
-     "gustKt": 25
-    },
-    {
-     "hour": 10,
-     "status": "stay",
-     "waveFt": 1.0,
-     "windKt": 18,
-     "gustKt": 25
-    },
-    {
-     "hour": 11,
-     "status": "stay",
-     "waveFt": 1.0,
-     "windKt": 17,
-     "gustKt": 25
-    },
-    {
-     "hour": 12,
-     "status": "stay",
-     "waveFt": 1.0,
-     "windKt": 17,
-     "gustKt": 24
-    },
-    {
-     "hour": 13,
-     "status": "stay",
-     "waveFt": 1.0,
-     "windKt": 17,
-     "gustKt": 25
-    },
-    {
-     "hour": 14,
-     "status": "stay",
-     "waveFt": 2.0,
-     "windKt": 18,
-     "gustKt": 26
-    },
-    {
-     "hour": 15,
-     "status": "stay",
-     "waveFt": 2.0,
-     "windKt": 19,
-     "gustKt": 26
-    },
-    {
-     "hour": 16,
-     "status": "stay",
-     "waveFt": 2.0,
-     "windKt": 19,
-     "gustKt": 27
-    },
-    {
-     "hour": 17,
-     "status": "stay",
-     "waveFt": 2.0,
-     "windKt": 19,
-     "gustKt": 28
-    },
-    {
-     "hour": 18,
-     "status": "stay",
-     "waveFt": 2.0,
-     "windKt": 19,
-     "gustKt": 28
-    },
-    {
-     "hour": 19,
-     "status": "stay",
-     "waveFt": 2.0,
-     "windKt": 20,
-     "gustKt": 28
-    }
-   ],
-   "grade": null,
+    "result": "close",
+    "note": "Waves not graded: the Michigan City buoy didn't report (it's out of the water from late fall to spring).",
+    "graded": "2026-12-24T05:32-06:00"
+   },
    "headline": "Choppy lake: careful on the piers, small boats stay in."
   },
   {
@@ -1292,58 +1467,12 @@
    "made": "2026-12-10T05:32:17-06:00",
    "counts": true,
    "lake": "choppy",
-   "swim": {
-    "call": null,
-    "why": "No swim forecast: the Weather Service's beach forecast runs from just before Memorial Day weekend through September, and there are no lifeguards out of season."
-   },
-   "piers": {
-    "call": "CAUTION",
-    "why": "Waves up to 4 feet in the Weather Service's lake forecast, and a Small Craft Advisory is out."
-   },
-   "boats": {
-    "window": [
-     "06:00",
-     "15:00"
-    ],
-    "windowText": "6 a.m. to 3 p.m.",
-    "after": "stay",
-    "call": "GO",
-    "why": "Weather Service lake forecast for today: Southwest winds 5 to 15 knots becoming northwest. A chance of rain late. Waves 2 feet or less building to 2 to 4 feet. Small Craft Advisory out."
-   },
-   "band": null,
-   "alerts": [
-    {
-     "event": "Small Craft Advisory",
-     "when": "from 3 p.m. until Fri. 9 a.m.",
-     "zones": [
-      "Burns Harbor to Michigan City"
-     ],
-     "sender": "NWS Chicago IL"
-    },
-    {
-     "event": "Small Craft Advisory",
-     "when": "from 3 p.m. until Fri. 9 a.m.",
-     "zones": [
-      "New Buffalo to St. Joseph",
-      "Michigan City to New Buffalo"
-     ],
-     "sender": "NWS Northern Indiana"
-    }
-   ],
+   "headline": "Choppy lake: careful on the piers, small boats GO 6 a.m. to 3 p.m.",
    "forecast": {
     "waveMaxFt": 4,
     "windMaxKt": 15,
     "gustKt": null,
     "waterF": 48
-   },
-   "nws": {
-    "lake": {
-     "issued": "2026-12-10T02:46-06:00",
-     "period": "Today",
-     "today": "Southwest winds 5 to 15 knots becoming northwest. A chance of rain late. Waves 2 feet or less building to 2 to 4 feet.",
-     "tonight": "Northwest winds 15 to 20 knots. Gusts up to 25 knots. A chance of rain in the evening. Waves 4 to 7 feet."
-    },
-    "beach": null
    },
    "grade": {
     "wind": {
@@ -1358,7 +1487,16 @@
     "note": "Waves not graded: the Michigan City buoy didn't report (it's out of the water from late fall to spring).",
     "graded": "2026-12-11T05:32-06:00"
    },
-   "headline": "Choppy lake: careful on the piers, small boats GO 6 a.m. to 3 p.m."
+   "swim": {
+    "call": null
+   },
+   "piers": {
+    "call": "CAUTION"
+   },
+   "boats": {
+    "call": "GO",
+    "windowText": "6 a.m. to 3 p.m."
+   }
   },
   {
    "date": "2026-12-09",
