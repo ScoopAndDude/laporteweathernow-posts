@@ -1,0 +1,214 @@
+{
+  "about": "The Daily Video for La Porte Weather Now (scripts/daily_video.py): official NWS weather, read aloud.",
+  "date": "2026-12-26",
+  "planned": "2026-12-26T06:02:00-06:00",
+  "source": "nws",
+  "forecastUpdated": "2026-12-26T10:44:42+00:00",
+  "observationTime": "2026-12-26T05:35:00-06:00",
+  "alerts": [],
+  "shortFused": [],
+  "hook": {
+    "kind": "normal",
+    "score": 61,
+    "big": "45°",
+    "small": "11° above normal",
+    "say": "LaPorte, ready for 45° in late December? That's about 11° above normal.",
+    "when": "today"
+  },
+  "hookOptions": [
+    {
+      "kind": "normal",
+      "score": 61,
+      "say": "LaPorte, ready for 45° in late December? That's about 11° above normal."
+    },
+    {
+      "kind": "normal",
+      "score": 53,
+      "say": "LaPorte, ready for 43° Sunday? That's about 10° above normal."
+    },
+    {
+      "kind": "plain",
+      "score": 10,
+      "say": "How's today looking, LaPorte? Mostly cloudy, then a slight chance of light rain, high near 45°."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "hook",
+      "label": "LAPORTE · SATURDAY, DEC. 26",
+      "big": "45°",
+      "small": "11° above normal",
+      "icon": "sun-rain",
+      "tone": "warm",
+      "hookKind": "normal",
+      "say": "LaPorte, ready for 45° in late December? That's about 11° above normal.",
+      "ask": [
+        "LaPorte, ready for",
+        "in late December?"
+      ],
+      "sayParts": [
+        "LaPorte, ready for 45° in late December?",
+        "That's about 11° above normal."
+      ],
+      "spoken": "La Port, ready for forty-five degrees in late December? That's about eleven degrees above normal.",
+      "spokenParts": [
+        "La Port, ready for forty-five degrees in late December?",
+        "That's about eleven degrees above normal."
+      ],
+      "factAfter": 3.76,
+      "voiceFile": "voice/hook.wav",
+      "voiceSeconds": 6.55,
+      "start": 0.0,
+      "duration": 6.95,
+      "voiceAt": 0.04,
+      "factAt": 3.68
+    },
+    {
+      "id": "today",
+      "sun": null,
+      "kind": "period",
+      "title": "TODAY",
+      "date": "Saturday, Dec. 26",
+      "temp": 45,
+      "tempLabel": "HIGH",
+      "icon": "sun-rain",
+      "text": "Mostly cloudy, then a slight chance of light rain",
+      "sentence": "Mostly cloudy, then a 20% chance of light rain",
+      "rain": {
+        "pct": 20,
+        "what": "rain",
+        "window": null
+      },
+      "note": null,
+      "hours": [
+        {
+          "label": "6 AM",
+          "temp": 36,
+          "pop": 3
+        },
+        {
+          "label": "8 AM",
+          "temp": 36,
+          "pop": 6
+        },
+        {
+          "label": "10 AM",
+          "temp": 39,
+          "pop": 10
+        },
+        {
+          "label": "12 PM",
+          "temp": 44,
+          "pop": 15
+        },
+        {
+          "label": "2 PM",
+          "temp": 44,
+          "pop": 10
+        },
+        {
+          "label": "4 PM",
+          "temp": 42,
+          "pop": 9
+        }
+      ],
+      "say": "Today: a 20% chance of rain. High 45. Tonight: low 33.",
+      "next": {
+        "name": "Tonight",
+        "temp": 33,
+        "tempLabel": "LOW"
+      },
+      "spoken": "Today: a twenty percent chance of rain. High forty-five. Tonight: low thirty-three.",
+      "voiceFile": "voice/today.wav",
+      "voiceSeconds": 5.15,
+      "start": 6.95,
+      "duration": 5.55,
+      "voiceAt": 7.05
+    },
+    {
+      "id": "radar",
+      "kind": "radar",
+      "title": "RADAR",
+      "say": "Here's the radar right now.",
+      "spoken": "Here's the radar right now.",
+      "voiceFile": "voice/radar.wav",
+      "voiceSeconds": 1.98,
+      "start": 12.5,
+      "duration": 3.2,
+      "voiceAt": 12.6
+    },
+    {
+      "id": "days",
+      "kind": "days",
+      "title": "NEXT 3 DAYS",
+      "days": [
+        {
+          "name": "Sun",
+          "day": "Sunday",
+          "hi": 43,
+          "lo": 27,
+          "pop": 60,
+          "icon": "mix",
+          "text": "Rain and snow likely",
+          "short": "Rain And Snow Likely",
+          "star": false
+        },
+        {
+          "name": "Mon",
+          "day": "Monday",
+          "hi": 42,
+          "lo": 27,
+          "pop": null,
+          "icon": "sun-small-cloud",
+          "text": "Mostly sunny",
+          "short": "Mostly Sunny",
+          "star": false
+        },
+        {
+          "name": "Tue",
+          "day": "Tuesday",
+          "hi": 41,
+          "lo": 27,
+          "pop": null,
+          "icon": "sun-cloud",
+          "text": "Partly sunny",
+          "short": "Partly Sunny",
+          "star": false
+        }
+      ],
+      "say": "Sunday: rain and snow likely, 43.",
+      "spoken": "Sunday: rain and snow likely, forty-three.",
+      "voiceFile": "voice/days.wav",
+      "voiceSeconds": 2.95,
+      "start": 15.7,
+      "duration": 3.35,
+      "voiceAt": 15.8
+    },
+    {
+      "id": "end",
+      "kind": "end",
+      "say": "I hope everyone has a safe and happy holiday. laporteweathernow.com.",
+      "spoken": "I hope everyone has a safe and happy holiday. La Port Weather Now dot com.",
+      "voiceFile": "voice/end.wav",
+      "voiceSeconds": 4.72,
+      "start": 19.05,
+      "duration": 5.12,
+      "voiceAt": 19.15
+    }
+  ],
+  "caption": "LaPorte weather for Saturday, Dec. 26, from the National Weather Service:\nToday: Mostly cloudy, then a 20% chance of light rain. High 45.\nTonight: A 50% chance of light rain after 3 a.m. Low 33.\nSunday: Rain and snow likely, high 43. Monday: Mostly sunny, high 42. Tuesday: Partly sunny, high 41.\nToday's Daily Scoop: Mostly cloudy near 45; rain likely tonight\nFree forecast every morning: laporteweathernow.com\nNo hype. Just the forecast.\n#LaPorte #LaPorteIndiana #LaPorteCounty #IndianaWeather #NWIndiana",
+  "words": 53,
+  "mode": "auto",
+  "normalsStation": {
+    "id": "USC00124837",
+    "name": "LAPORTE, IN US",
+    "km": 1.0
+  },
+  "seconds": 24.17,
+  "voice": "Kokoro-82M af_heart, speed 1.1",
+  "video": "laporte-2026-12-26.mp4",
+  "cover": "cover.jpg",
+  "bytes": 10702858,
+  "rendered": "2026-12-26T06:04:24-06:00"
+}
