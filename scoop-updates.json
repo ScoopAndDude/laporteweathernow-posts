@@ -243,21 +243,42 @@
   "hourlyFrom": "2026-12-28T05:47:00-06:00"
  },
  "published": {
-  "time": "2026-12-28T06:02:00-06:00",
-  "alertKeys": [],
-  "alerts": [],
-  "changes": [],
-  "off": [
-   "cool"
+  "time": "2026-12-28T08:17:00-06:00",
+  "alertKeys": [
+   "Special Weather Statement | La Porte County | no set end"
   ],
-  "paragraph": "Automatic update, 6:02 a.m.: It's running cooler than NWS's earlier hour-by-hour forecast: at 5:35 a.m. the La Porte airport reported fog/mist and 21 degrees, where that forecast had about 27. There are no watches, warnings, or advisories for La Porte County right now."
+  "alerts": [
+   {
+    "key": "Special Weather Statement | La Porte County | no set end",
+    "event": "Special Weather Statement",
+    "where": "La Porte County"
+   }
+  ],
+  "changes": [],
+  "off": [],
+  "paragraph": "Automatic update, 8:17 a.m.: NWS has a Special Weather Statement for La Porte County. We pass these along as NWS issues them; details are at weather.gov/iwx. At 7:35 a.m. the La Porte airport reported fog and 27 degrees."
  },
- "alertRows": [],
+ "alertRows": [
+  {
+   "id": "urn:oid:2.49.0.1.840.0.5bdf9c5ca2d388148dcb9ddd1cc62b6d399c1588.001.1",
+   "event": "Special Weather Statement",
+   "area": "Starke; Pulaski; White; Cass; Northern La Porte; Southern La Porte",
+   "onset": "2026-12-28T09:10:00-05:00",
+   "ends": null,
+   "expires": "2026-12-28T11:15:00-05:00",
+   "sent": "2026-12-28T09:10:00-05:00",
+   "messageType": "Alert"
+  }
+ ],
  "missing": [],
  "updates": [
   {
    "time": "2026-12-28T06:02:00-06:00",
    "why": "airport running cool"
+  },
+  {
+   "time": "2026-12-28T08:17:00-06:00",
+   "why": "alerts changed (Special Weather Statement | La Porte County | no set end)"
   }
  ]
 }
