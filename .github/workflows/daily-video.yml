@@ -8,7 +8,7 @@
 #
 # The newest video, its cover picture and video.json (what it said, where it was posted) go to the
 # "video" branch, which keeps only the newest, plus NOAA's normals and the radar map between runs.
-# Started by the Timer at 6:00 AM Central (6:45 as a second chance; one video a day).
+# Started by the Timer at 6:45 AM Central only, as a Buffer second-chance; Ned generates the morning reel's Helio voice himself.
 # By hand: Actions > Daily video > Run workflow.
 #   preview: make one now without posting (it goes to the "video-preview" branch instead)
 #   force:   make one now and post it (once per platform per day)
@@ -26,9 +26,6 @@ on:
         description: "preview only: always show the radar scene, even on a dry morning (to check it)"
         type: boolean
         default: false
-  schedule:
-    - cron: "10 11 * * *"   # backups in case the Timer's tick doesn't come; the script only makes
-    - cron: "10 12 * * *"   # the day's video between 5:45 and 9:30 AM Central, once
 
 permissions:
   contents: write
