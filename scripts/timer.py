@@ -18,8 +18,8 @@ starts whichever jobs are due at that moment, in La Porte (Central) time:
                        picks today's devotion, the second does nothing once it's saved)
   5:30, 6:30 and 7:30 AM (each for 15 minutes)   The Forecast Race (added Oct. 6, 2026; saves this morning's
                        forecasts and grades yesterday's; later starts only fill in a racer that didn't answer)
-  6:00 and 6:45 AM (each for 15 minutes)   The Daily Video (added Oct. 8, 2026; the first start makes and
-                       posts the day's forecast video, the second does nothing once it's made)
+  6:45 AM (for 15 minutes)                The Daily Video, as a Buffer second-chance only; Ned
+                       generates the morning reel's Helio voice himself)
   4:45, 5:15, 5:45, 6:15 and 6:45 AM (each for 15 minutes)   The Hard Hat sender watch (added Oct. 11,
                        2026; asks the 5 AM sender whether it's running and whether any morning call is late)
   5:30-6:14 AM (every tick), 7:00 and 9:00 AM (each for 15 minutes)   The Daily Scoop writer (added Oct. 18,
@@ -79,7 +79,7 @@ WINDOWS = [
     # does nothing outside Nov.-Mar.), plus 8:00 PM Sunday-Thursday to learn the pages and start the day empty.
     ("closings.yml", [("04:30", "08:29")], {0, 1, 2, 3, 4}),
     ("closings.yml", [("20:00", "20:14")], {6, 0, 1, 2, 3}),
-    ("daily-video.yml", [("06:00", "06:14"), ("06:45", "06:59")], None),
+    ("daily-video.yml", [("06:45", "06:59")], None),
     ("sender-watch.yml", [("04:45", "04:59"), ("05:15", "05:29"), ("05:45", "05:59"), ("06:15", "06:29"), ("06:45", "06:59")], None),
     # World Watch (Oct. 19, 2026): Mondays, on the Claude API credit; the later starts do nothing once the week's update is in.
     ("world-watch.yml", [("08:45", "08:59"), ("10:45", "10:59"), ("13:45", "13:59")], {0}),
