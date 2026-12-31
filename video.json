@@ -44,8 +44,25 @@
       "permalink": "https://www.instagram.com/reel/DhnQ97lwKdc/",
       "place": "La Porte, Indiana",
       "at": "2026-12-31T06:49:00-06:00"
+    },
+    "tiktok": {
+      "id": "6b364f71897ea290660fe097",
+      "via": "buffer",
+      "status": "sent",
+      "permalink": "https://tiktok.com/@scoopanddude/video/7725449386280406286",
+      "at": "2026-12-31T06:50:00-06:00"
     }
   },
-  "errors": [],
-  "postNote": "Posted."
+  "errors": [
+    {
+      "at": "2026-12-31T06:50:00-06:00",
+      "error": "X (Buffer): no X account named 'ScoopAndDude' is connected in Buffer (the name is in video/config.json, buffer.accounts)"
+    }
+  ],
+  "postNote": "Posted.",
+  "bufferTries": {
+    "tiktok": 1,
+    "x": 1
+  },
+  "bufferNote": "Not posted on X (see errors). Posted on TikTok."
 }
