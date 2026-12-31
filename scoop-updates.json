@@ -243,21 +243,44 @@
   "hourlyFrom": "2026-12-30T05:47:00-06:00"
  },
  "published": {
-  "time": "2026-12-30T07:17:00-06:00",
-  "alertKeys": [],
-  "alerts": [],
+  "time": "2026-12-30T20:32:00-06:00",
+  "alertKeys": [
+   "Special Weather Statement | La Porte County | no set end"
+  ],
+  "alerts": [
+   {
+    "key": "Special Weather Statement | La Porte County | no set end",
+    "event": "Special Weather Statement",
+    "where": "La Porte County"
+   }
+  ],
   "changes": [],
   "off": [
    "cool"
   ],
-  "paragraph": "Automatic update, 7:17 a.m.: It's running cooler than NWS's earlier hour-by-hour forecast: at 6:35 a.m. the La Porte airport reported clear and 21 degrees, where that forecast had about 28. There are no watches, warnings, or advisories for La Porte County right now."
+  "paragraph": "Automatic update, 8:32 p.m.: NWS has a Special Weather Statement for La Porte County. We pass these along as NWS issues them; details are at weather.gov/iwx. It's running cooler than NWS's earlier hour-by-hour forecast: at 7:35 p.m. the La Porte airport reported clear and 25 degrees, where that forecast had about 31."
  },
- "alertRows": [],
+ "alertRows": [
+  {
+   "id": "urn:oid:2.49.0.1.840.0.dc22f9c3e54e536bb0d81ddbd2522720b9cc9275.001.1",
+   "event": "Special Weather Statement",
+   "area": "Elkhart; Starke; Pulaski; Marshall; Fulton; Whitley; White; Cass; Miami; Wabash; Huntington; Wells; Grant; Blackford; Jay; Northern La Porte; Eastern St. Joseph; Northern Kosciusko; Southern La Porte; Western St. Joseph; Southern Kosciusko; Cass; Northern Berrien; Southern Berrien",
+   "onset": "2026-12-30T21:20:00-05:00",
+   "ends": null,
+   "expires": "2026-12-31T02:15:00-05:00",
+   "sent": "2026-12-30T21:20:00-05:00",
+   "messageType": "Alert"
+  }
+ ],
  "missing": [],
  "updates": [
   {
    "time": "2026-12-30T07:17:00-06:00",
    "why": "airport running cool"
+  },
+  {
+   "time": "2026-12-30T20:32:00-06:00",
+   "why": "alerts changed (Special Weather Statement | La Porte County | no set end)"
   }
  ]
 }
