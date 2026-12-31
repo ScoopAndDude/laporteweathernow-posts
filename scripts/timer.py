@@ -79,7 +79,6 @@ WINDOWS = [
     # does nothing outside Nov.-Mar.), plus 8:00 PM Sunday-Thursday to learn the pages and start the day empty.
     ("closings.yml", [("04:30", "08:29")], {0, 1, 2, 3, 4}),
     ("closings.yml", [("20:00", "20:14")], {6, 0, 1, 2, 3}),
-    ("daily-video.yml", [("06:45", "06:59")], None),
     ("sender-watch.yml", [("04:45", "04:59"), ("05:15", "05:29"), ("05:45", "05:59"), ("06:15", "06:29"), ("06:45", "06:59")], None),
     # World Watch (Oct. 19, 2026): Mondays, on the Claude API credit; the later starts do nothing once the week's update is in.
     ("world-watch.yml", [("08:45", "08:59"), ("10:45", "10:59"), ("13:45", "13:59")], {0}),
