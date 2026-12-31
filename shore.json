@@ -1,6 +1,6 @@
 {
  "about": "The Shore Call: La Porte Weather Now's morning call for the La Porte County shore (Washington Park, Long Beach, Mount Baldy, the Michigan City harbor), made by fixed rules from National Weather Service forecasts and graded the next day against the Michigan City buoy (NDBC 45170), the Michigan City lighthouse station (MCYI3) and NWS snow reports. Our call, not a warning: NWS alerts always win. Rules: laporteweathernow.com/lake-michigan#shore-rules. Saved by the 'Shore Call' job (scripts/shore_call.py).",
- "updated": "2026-12-30T05:32:31-06:00",
+ "updated": "2026-12-31T05:32:18-06:00",
  "score": {
   "since": "2026-10-06",
   "graded": 85,
@@ -24,6 +24,149 @@
   }
  ],
  "calls": [
+  {
+   "date": "2026-12-31",
+   "made": "2026-12-31T05:32:18-06:00",
+   "counts": true,
+   "lake": "calm",
+   "swim": {
+    "call": null,
+    "why": "No swim forecast: the Weather Service's beach forecast runs from just before Memorial Day weekend through September, and there are no lifeguards out of season."
+   },
+   "piers": {
+    "call": "OK",
+    "why": "Waves up to 2 feet in the Weather Service's lake forecast. Piers are slick and the water is cold: stay back from the edge."
+   },
+   "boats": {
+    "window": [
+     "06:00",
+     "14:00"
+    ],
+    "windowText": "6 a.m. to 2 p.m.",
+    "after": "caution",
+    "call": "GO",
+    "why": "Weather Service lake forecast for today: South winds 5 to 15 knots. Patchy fog this morning. Waves 2 feet or less."
+   },
+   "band": null,
+   "alerts": [],
+   "forecast": {
+    "waveMaxFt": 2,
+    "windMaxKt": 15,
+    "gustKt": null,
+    "waterF": 43
+   },
+   "nws": {
+    "lake": {
+     "issued": "2026-12-31T01:55-06:00",
+     "period": "Today",
+     "today": "South winds 5 to 15 knots. Patchy fog this morning. Waves 2 feet or less.",
+     "tonight": "South winds 10 to 15 knots becoming southwest. Mostly cloudy. Waves 2 feet or less."
+    },
+    "beach": null
+   },
+   "hours": [
+    {
+     "hour": 6,
+     "status": "go",
+     "waveFt": 0.0,
+     "windKt": 11,
+     "gustKt": 13
+    },
+    {
+     "hour": 7,
+     "status": "go",
+     "waveFt": 0.0,
+     "windKt": 11,
+     "gustKt": 14
+    },
+    {
+     "hour": 8,
+     "status": "go",
+     "waveFt": 0.0,
+     "windKt": 12,
+     "gustKt": 15
+    },
+    {
+     "hour": 9,
+     "status": "go",
+     "waveFt": 1.0,
+     "windKt": 13,
+     "gustKt": 16
+    },
+    {
+     "hour": 10,
+     "status": "go",
+     "waveFt": 1.0,
+     "windKt": 14,
+     "gustKt": 17
+    },
+    {
+     "hour": 11,
+     "status": "go",
+     "waveFt": 1.0,
+     "windKt": 14,
+     "gustKt": 18
+    },
+    {
+     "hour": 12,
+     "status": "go",
+     "waveFt": 1.0,
+     "windKt": 14,
+     "gustKt": 19
+    },
+    {
+     "hour": 13,
+     "status": "go",
+     "waveFt": 1.0,
+     "windKt": 14,
+     "gustKt": 19
+    },
+    {
+     "hour": 14,
+     "status": "caution",
+     "waveFt": 1.0,
+     "windKt": 15,
+     "gustKt": 20
+    },
+    {
+     "hour": 15,
+     "status": "caution",
+     "waveFt": 1.0,
+     "windKt": 15,
+     "gustKt": 19
+    },
+    {
+     "hour": 16,
+     "status": "go",
+     "waveFt": 1.0,
+     "windKt": 14,
+     "gustKt": 19
+    },
+    {
+     "hour": 17,
+     "status": "go",
+     "waveFt": 1.0,
+     "windKt": 14,
+     "gustKt": 18
+    },
+    {
+     "hour": 18,
+     "status": "go",
+     "waveFt": 1.0,
+     "windKt": 13,
+     "gustKt": 16
+    },
+    {
+     "hour": 19,
+     "status": "go",
+     "waveFt": 1.0,
+     "windKt": 14,
+     "gustKt": 16
+    }
+   ],
+   "grade": null,
+   "headline": "Calm lake: piers OK, small boats GO 6 a.m. to 2 p.m."
+  },
   {
    "date": "2026-12-30",
    "made": "2026-12-30T05:32:31-06:00",
@@ -64,107 +207,11 @@
     },
     "beach": null
    },
-   "hours": [
-    {
-     "hour": 6,
-     "status": "go",
-     "waveFt": 1.0,
-     "windKt": 3,
-     "gustKt": 4
-    },
-    {
-     "hour": 7,
-     "status": "go",
-     "waveFt": 1.0,
-     "windKt": 3,
-     "gustKt": 4
-    },
-    {
-     "hour": 8,
-     "status": "go",
-     "waveFt": 1.0,
-     "windKt": 3,
-     "gustKt": 4
-    },
-    {
-     "hour": 9,
-     "status": "go",
-     "waveFt": 1.0,
-     "windKt": 3,
-     "gustKt": 4
-    },
-    {
-     "hour": 10,
-     "status": "go",
-     "waveFt": 1.0,
-     "windKt": 3,
-     "gustKt": 5
-    },
-    {
-     "hour": 11,
-     "status": "go",
-     "waveFt": 0.0,
-     "windKt": 3,
-     "gustKt": 5
-    },
-    {
-     "hour": 12,
-     "status": "go",
-     "waveFt": 0.0,
-     "windKt": 4,
-     "gustKt": 6
-    },
-    {
-     "hour": 13,
-     "status": "go",
-     "waveFt": 0.0,
-     "windKt": 3,
-     "gustKt": 5
-    },
-    {
-     "hour": 14,
-     "status": "go",
-     "waveFt": 0.0,
-     "windKt": 2,
-     "gustKt": 4
-    },
-    {
-     "hour": 15,
-     "status": "go",
-     "waveFt": 0.0,
-     "windKt": 2,
-     "gustKt": 4
-    },
-    {
-     "hour": 16,
-     "status": "go",
-     "waveFt": 0.0,
-     "windKt": 1,
-     "gustKt": 3
-    },
-    {
-     "hour": 17,
-     "status": "go",
-     "waveFt": 0.0,
-     "windKt": 1,
-     "gustKt": 2
-    },
-    {
-     "hour": 18,
-     "status": "go",
-     "waveFt": 0.0,
-     "windKt": 1,
-     "gustKt": 2
-    },
-    {
-     "hour": 19,
-     "status": "go",
-     "waveFt": 0.0,
-     "windKt": 3,
-     "gustKt": 4
-    }
-   ],
-   "grade": null,
+   "grade": {
+    "result": null,
+    "note": "Waves not graded: the Michigan City buoy didn't report (it's out of the water from late fall to spring).",
+    "graded": "2026-12-31T05:32-06:00"
+   },
    "headline": "Calm lake: piers OK, small boats GO 6 a.m. to 8 p.m."
   },
   {
@@ -1089,58 +1136,12 @@
    "made": "2026-12-17T05:32:17-06:00",
    "counts": true,
    "lake": "choppy",
-   "swim": {
-    "call": null,
-    "why": "No swim forecast: the Weather Service's beach forecast runs from just before Memorial Day weekend through September, and there are no lifeguards out of season."
-   },
-   "piers": {
-    "call": "CAUTION",
-    "why": "Waves up to 3 feet in the Weather Service's lake forecast, and a Small Craft Advisory is out."
-   },
-   "boats": {
-    "window": [
-     "06:00",
-     "16:00"
-    ],
-    "windowText": "6 a.m. to 4 p.m.",
-    "after": "stay",
-    "call": "GO",
-    "why": "Weather Service lake forecast for today: South winds 10 to 15 knots becoming west 10 to 20 knots in the afternoon. Snow developing in the morning with a slight chance of rain, then rain and snow likely this afternoon. Waves 1 foot or less building to 1 to 3 feet. Small Craft Advisory out."
-   },
-   "band": null,
-   "alerts": [
-    {
-     "event": "Small Craft Advisory",
-     "when": "from 5 p.m. until Fri. 3 p.m.",
-     "zones": [
-      "Burns Harbor to Michigan City"
-     ],
-     "sender": "NWS Chicago IL"
-    },
-    {
-     "event": "Small Craft Advisory",
-     "when": "from 5 p.m. until Fri. 3 p.m.",
-     "zones": [
-      "New Buffalo to St. Joseph",
-      "Michigan City to New Buffalo"
-     ],
-     "sender": "NWS Northern Indiana"
-    }
-   ],
+   "headline": "Choppy lake: careful on the piers, small boats GO 6 a.m. to 4 p.m.",
    "forecast": {
     "waveMaxFt": 3,
     "windMaxKt": 20,
     "gustKt": null,
     "waterF": 45
-   },
-   "nws": {
-    "lake": {
-     "issued": "2026-12-17T02:42-06:00",
-     "period": "Today",
-     "today": "South winds 10 to 15 knots becoming west 10 to 20 knots in the afternoon. Snow developing in the morning with a slight chance of rain, then rain and snow likely this afternoon. Waves 1 foot or less building to 1 to 3 feet.",
-     "tonight": "Northwest winds 15 to 20 knots. Gusts up to 25 knots. A chance of rain in the evening. Waves building to 3 to 6 feet."
-    },
-    "beach": null
    },
    "grade": {
     "wind": {
@@ -1155,7 +1156,16 @@
     "note": "Waves not graded: the Michigan City buoy didn't report (it's out of the water from late fall to spring).",
     "graded": "2026-12-18T05:32-06:00"
    },
-   "headline": "Choppy lake: careful on the piers, small boats GO 6 a.m. to 4 p.m."
+   "swim": {
+    "call": null
+   },
+   "piers": {
+    "call": "CAUTION"
+   },
+   "boats": {
+    "call": "GO",
+    "windowText": "6 a.m. to 4 p.m."
+   }
   },
   {
    "date": "2026-12-16",
