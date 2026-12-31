@@ -1,26 +1,21 @@
 {
   "about": "The Daily Video for La Porte Weather Now (scripts/daily_video.py): official NWS weather, read aloud.",
   "date": "2026-12-31",
-  "planned": "2026-12-31T06:47:00-06:00",
+  "planned": "2026-12-31T06:48:00-06:00",
   "source": "nws",
-  "forecastUpdated": "2026-12-31T11:29:31+00:00",
+  "forecastUpdated": "2026-12-31T12:44:36+00:00",
   "observationTime": "2026-12-31T06:15:00-06:00",
   "alerts": [],
   "shortFused": [],
   "hook": {
     "kind": "normal",
-    "score": 61,
-    "big": "43°",
-    "small": "10° above normal",
-    "say": "LaPorte, ready for 43° in late December? That's about 10° above normal.",
-    "when": "today"
+    "score": 54,
+    "big": "44°",
+    "small": "12° above normal",
+    "say": "LaPorte, ready for 44° Friday? That's about 12° above normal.",
+    "when": "Friday"
   },
   "hookOptions": [
-    {
-      "kind": "normal",
-      "score": 61,
-      "say": "LaPorte, ready for 43° in late December? That's about 10° above normal."
-    },
     {
       "kind": "normal",
       "score": 54,
@@ -29,7 +24,7 @@
     {
       "kind": "plain",
       "score": 10,
-      "say": "How's today looking, LaPorte? Patchy fog, then mostly cloudy, high near 43°."
+      "say": "How's today looking, LaPorte? Mostly cloudy, high near 41°."
     }
   ],
   "scenes": [
@@ -37,32 +32,32 @@
       "id": "hook",
       "kind": "hook",
       "label": "LAPORTE · THURSDAY, DEC. 31",
-      "big": "43°",
-      "small": "10° above normal",
-      "icon": "fog",
+      "big": "44°",
+      "small": "12° above normal",
+      "icon": "sun-cloud",
       "tone": "warm",
       "hookKind": "normal",
-      "say": "LaPorte, ready for 43° in late December? That's about 10° above normal.",
+      "say": "LaPorte, ready for 44° Friday? That's about 12° above normal.",
       "ask": [
         "LaPorte, ready for",
-        "in late December?"
+        "Friday?"
       ],
       "sayParts": [
-        "LaPorte, ready for 43° in late December?",
-        "That's about 10° above normal."
+        "LaPorte, ready for 44° Friday?",
+        "That's about 12° above normal."
       ],
-      "spoken": "La Port, ready for forty-three degrees in late December? That's about ten degrees above normal.",
+      "spoken": "La Port, ready for forty-four degrees Friday? That's about twelve degrees above normal.",
       "spokenParts": [
-        "La Port, ready for forty-three degrees in late December?",
-        "That's about ten degrees above normal."
+        "La Port, ready for forty-four degrees Friday?",
+        "That's about twelve degrees above normal."
       ],
-      "factAfter": 3.73,
+      "factAfter": 3.47,
       "voiceFile": "voice/hook.wav",
-      "voiceSeconds": 6.3,
+      "voiceSeconds": 6.48,
       "start": 0.0,
-      "duration": 6.7,
+      "duration": 6.88,
       "voiceAt": 0.04,
-      "factAt": 3.65
+      "factAt": 3.39
     },
     {
       "id": "today",
@@ -70,57 +65,57 @@
       "kind": "period",
       "title": "TODAY",
       "date": "Thursday, Dec. 31",
-      "temp": 43,
+      "temp": 41,
       "tempLabel": "HIGH",
-      "icon": "fog",
-      "text": "Patchy fog, then mostly cloudy",
-      "sentence": "Patchy fog, then mostly cloudy",
+      "icon": "cloud",
+      "text": "Mostly cloudy",
+      "sentence": "Mostly cloudy",
       "rain": null,
       "note": "Gusts to 25 mph",
       "hours": [
         {
           "label": "6 AM",
-          "temp": 23,
+          "temp": 26,
           "pop": 0
         },
         {
           "label": "8 AM",
-          "temp": 28,
+          "temp": 27,
           "pop": 1
         },
         {
           "label": "10 AM",
-          "temp": 34,
+          "temp": 32,
           "pop": 1
         },
         {
           "label": "12 PM",
-          "temp": 39,
+          "temp": 37,
           "pop": 1
         },
         {
           "label": "2 PM",
-          "temp": 42,
+          "temp": 40,
           "pop": 1
         },
         {
           "label": "4 PM",
-          "temp": 41,
+          "temp": 39,
           "pop": 1
         }
       ],
-      "say": "Today: patchy fog, then mostly cloudy. High 43. Gusts to 25 mph. Tonight: low 30.",
+      "say": "Today: mostly cloudy. High 41. Gusts to 25 mph. Tonight: low 30.",
       "next": {
         "name": "Tonight",
         "temp": 30,
         "tempLabel": "LOW"
       },
-      "spoken": "Today: patchy fog, then mostly cloudy. High forty-three. Gusts to twenty-five miles an hour. Tonight: low thirty.",
+      "spoken": "Today: mostly cloudy. High forty-one. Gusts to twenty-five miles an hour. Tonight: low thirty.",
       "voiceFile": "voice/today.wav",
-      "voiceSeconds": 7.33,
-      "start": 6.7,
-      "duration": 7.73,
-      "voiceAt": 6.8
+      "voiceSeconds": 7.76,
+      "start": 6.88,
+      "duration": 8.16,
+      "voiceAt": 6.98
     },
     {
       "id": "radar",
@@ -129,10 +124,10 @@
       "say": "Here's the radar right now.",
       "spoken": "Here's the radar right now.",
       "voiceFile": "voice/radar.wav",
-      "voiceSeconds": 1.98,
-      "start": 14.43,
+      "voiceSeconds": 2.41,
+      "start": 15.04,
       "duration": 3.2,
-      "voiceAt": 14.53
+      "voiceAt": 15.14
     },
     {
       "id": "days",
@@ -148,7 +143,7 @@
           "icon": "sun-cloud",
           "text": "Partly sunny",
           "short": "Partly Sunny",
-          "star": false
+          "star": true
         },
         {
           "name": "Sat",
@@ -173,13 +168,13 @@
           "star": false
         }
       ],
-      "say": "Friday: partly sunny, 44.",
-      "spoken": "Friday: partly sunny, forty-four.",
+      "say": "Saturday: mostly sunny, 42.",
+      "spoken": "Saturday: mostly sunny, forty-two.",
       "voiceFile": "voice/days.wav",
-      "voiceSeconds": 2.5,
-      "start": 17.63,
-      "duration": 3.2,
-      "voiceAt": 17.73
+      "voiceSeconds": 3.04,
+      "start": 18.24,
+      "duration": 3.44,
+      "voiceAt": 18.34
     },
     {
       "id": "end",
@@ -187,24 +182,24 @@
       "say": "I hope everyone has a safe and happy holiday. laporteweathernow.com.",
       "spoken": "I hope everyone has a safe and happy holiday. La Port Weather Now dot com.",
       "voiceFile": "voice/end.wav",
-      "voiceSeconds": 4.72,
-      "start": 20.83,
-      "duration": 5.12,
-      "voiceAt": 20.93
+      "voiceSeconds": 5.74,
+      "start": 21.68,
+      "duration": 6.14,
+      "voiceAt": 21.78
     }
   ],
-  "caption": "LaPorte weather for Thursday, Dec. 31, from the National Weather Service:\nToday: Patchy fog, then mostly cloudy. High 43. Gusts to 25 mph.\nTonight: Mostly cloudy. Low 30.\nFriday: Partly sunny, high 44. Saturday: Mostly sunny, high 42. Sunday: Partly sunny, high 43.\nToday's Daily Scoop: Dense Fog Advisory until 9 a.m., then partly sunny near 43; rain likely Monday\nFree forecast every morning: laporteweathernow.com\nNo hype. Just the forecast.\n#LaPorte #LaPorteIndiana #LaPorteCounty #IndianaWeather #NWIndiana",
-  "words": 56,
+  "caption": "LaPorte weather for Thursday, Dec. 31, from the National Weather Service:\nToday: Mostly cloudy. High 41. Gusts to 25 mph.\nTonight: Mostly cloudy. Low 30.\nFriday: Partly sunny, high 44. Saturday: Mostly sunny, high 42. Sunday: Partly sunny, high 43.\nToday's Daily Scoop: Dense Fog Advisory until 9 a.m., then partly sunny near 43; rain likely Monday\nFree forecast every morning: laporteweathernow.com\nNo hype. Just the forecast.\n#LaPorte #LaPorteIndiana #LaPorteCounty #IndianaWeather #NWIndiana",
+  "words": 51,
   "mode": "auto",
   "normalsStation": {
     "id": "USC00124837",
     "name": "LAPORTE, IN US",
     "km": 1.0
   },
-  "seconds": 25.95,
-  "voice": "Kokoro-82M af_heart, speed 1.1",
+  "seconds": 27.82,
+  "voice": "avocado_v2:MAI_03 Helio, speed 95 (After Dark story voice, via Ned)",
   "video": "laporte-2026-12-31.mp4",
   "cover": "cover.jpg",
-  "bytes": 10482233,
-  "rendered": "2026-12-31T06:48:53-06:00"
+  "bytes": 11173973,
+  "rendered": "2026-12-31T06:50:40-06:00"
 }
