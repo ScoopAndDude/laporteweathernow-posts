@@ -1,133 +1,121 @@
 {
   "about": "The Daily Video for La Porte Weather Now (scripts/daily_video.py): official NWS weather, read aloud.",
-  "date": "2026-12-31",
-  "planned": "2026-12-31T06:48:00-06:00",
+  "date": "2027-01-01",
+  "planned": "2027-01-01T05:34:00-06:00",
   "source": "nws",
-  "forecastUpdated": "2026-12-31T12:44:36+00:00",
-  "observationTime": "2026-12-31T06:15:00-06:00",
+  "forecastUpdated": "2027-01-01T09:29:36+00:00",
+  "observationTime": "2027-01-01T04:55:00-06:00",
   "alerts": [],
   "shortFused": [],
   "hook": {
     "kind": "normal",
-    "score": 54,
-    "big": "44°",
-    "small": "12° above normal",
-    "say": "LaPorte, ready for 44° Friday? That's about 12° above normal.",
-    "when": "Friday"
+    "score": 62,
+    "big": "45°",
+    "small": "13° above normal",
+    "say": "LaPorte, ready for 45° in early January? That's about 13° above normal.",
+    "when": "today"
   },
   "hookOptions": [
     {
       "kind": "normal",
-      "score": 54,
-      "say": "LaPorte, ready for 44° Friday? That's about 12° above normal."
+      "score": 62,
+      "say": "LaPorte, ready for 45° in early January? That's about 13° above normal."
     },
     {
       "kind": "plain",
       "score": 10,
-      "say": "How's today looking, LaPorte? Mostly cloudy, high near 41°."
+      "say": "How's today looking, LaPorte? Mostly sunny, high near 45°."
     }
   ],
   "scenes": [
     {
       "id": "hook",
       "kind": "hook",
-      "label": "LAPORTE · THURSDAY, DEC. 31",
-      "big": "44°",
-      "small": "12° above normal",
-      "icon": "sun-cloud",
+      "label": "LAPORTE · FRIDAY, JAN. 1",
+      "big": "45°",
+      "small": "13° above normal",
+      "icon": "sun-small-cloud",
       "tone": "warm",
       "hookKind": "normal",
-      "say": "LaPorte, ready for 44° Friday? That's about 12° above normal.",
+      "say": "LaPorte, ready for 45° in early January? That's about 13° above normal.",
       "ask": [
         "LaPorte, ready for",
-        "Friday?"
+        "in early January?"
       ],
       "sayParts": [
-        "LaPorte, ready for 44° Friday?",
-        "That's about 12° above normal."
+        "LaPorte, ready for 45° in early January?",
+        "That's about 13° above normal."
       ],
-      "spoken": "La Port, ready for forty-four degrees Friday? That's about twelve degrees above normal.",
+      "spoken": "La Port, ready for forty-five degrees in early January? That's about thirteen degrees above normal.",
       "spokenParts": [
-        "La Port, ready for forty-four degrees Friday?",
-        "That's about twelve degrees above normal."
+        "La Port, ready for forty-five degrees in early January?",
+        "That's about thirteen degrees above normal."
       ],
-      "factAfter": 3.47,
+      "factAfter": 4.27,
       "voiceFile": "voice/hook.wav",
-      "voiceSeconds": 6.48,
+      "voiceSeconds": 7.28,
       "start": 0.0,
-      "duration": 6.88,
+      "duration": 7.68,
       "voiceAt": 0.04,
-      "factAt": 3.39
+      "factAt": 4.19
     },
     {
       "id": "today",
       "sun": null,
       "kind": "period",
       "title": "TODAY",
-      "date": "Thursday, Dec. 31",
-      "temp": 41,
+      "date": "Friday, Jan. 1",
+      "temp": 45,
       "tempLabel": "HIGH",
-      "icon": "cloud",
-      "text": "Mostly cloudy",
-      "sentence": "Mostly cloudy",
+      "icon": "sun-small-cloud",
+      "text": "Mostly sunny",
+      "sentence": "Mostly sunny",
       "rain": null,
-      "note": "Gusts to 25 mph",
+      "note": null,
       "hours": [
         {
-          "label": "6 AM",
-          "temp": 26,
+          "label": "5 AM",
+          "temp": 32,
           "pop": 0
         },
         {
-          "label": "8 AM",
-          "temp": 27,
-          "pop": 1
+          "label": "7 AM",
+          "temp": 31,
+          "pop": 0
         },
         {
-          "label": "10 AM",
-          "temp": 32,
-          "pop": 1
+          "label": "9 AM",
+          "temp": 34,
+          "pop": 0
         },
         {
-          "label": "12 PM",
-          "temp": 37,
-          "pop": 1
+          "label": "11 AM",
+          "temp": 41,
+          "pop": 0
         },
         {
-          "label": "2 PM",
-          "temp": 40,
-          "pop": 1
+          "label": "1 PM",
+          "temp": 43,
+          "pop": 0
         },
         {
-          "label": "4 PM",
-          "temp": 39,
-          "pop": 1
+          "label": "3 PM",
+          "temp": 43,
+          "pop": 0
         }
       ],
-      "say": "Today: mostly cloudy. High 41. Gusts to 25 mph. Tonight: low 30.",
+      "say": "Today: mostly sunny. High 45. Tonight: low 27.",
       "next": {
         "name": "Tonight",
-        "temp": 30,
+        "temp": 27,
         "tempLabel": "LOW"
       },
-      "spoken": "Today: mostly cloudy. High forty-one. Gusts to twenty-five miles an hour. Tonight: low thirty.",
+      "spoken": "Today: mostly sunny. High forty-five. Tonight: low twenty-seven.",
       "voiceFile": "voice/today.wav",
-      "voiceSeconds": 7.76,
-      "start": 6.88,
-      "duration": 8.16,
-      "voiceAt": 6.98
-    },
-    {
-      "id": "radar",
-      "kind": "radar",
-      "title": "RADAR",
-      "say": "Here's the radar right now.",
-      "spoken": "Here's the radar right now.",
-      "voiceFile": "voice/radar.wav",
-      "voiceSeconds": 2.41,
-      "start": 15.04,
-      "duration": 3.2,
-      "voiceAt": 15.14
+      "voiceSeconds": 5.44,
+      "start": 7.68,
+      "duration": 5.84,
+      "voiceAt": 7.78
     },
     {
       "id": "days",
@@ -135,25 +123,14 @@
       "title": "NEXT 3 DAYS",
       "days": [
         {
-          "name": "Fri",
-          "day": "Friday",
-          "hi": 44,
-          "lo": 30,
-          "pop": null,
-          "icon": "sun-cloud",
-          "text": "Partly sunny",
-          "short": "Partly Sunny",
-          "star": true
-        },
-        {
           "name": "Sat",
           "day": "Saturday",
-          "hi": 42,
-          "lo": 28,
+          "hi": 41,
+          "lo": 27,
           "pop": null,
-          "icon": "sun-small-cloud",
-          "text": "Mostly sunny",
-          "short": "Mostly Sunny",
+          "icon": "sun",
+          "text": "Sunny",
+          "short": "Sunny",
           "star": false
         },
         {
@@ -166,15 +143,26 @@
           "text": "Partly sunny",
           "short": "Partly Sunny",
           "star": false
+        },
+        {
+          "name": "Mon",
+          "day": "Monday",
+          "hi": 49,
+          "lo": 42,
+          "pop": 80,
+          "icon": "rain",
+          "text": "Light rain",
+          "short": "Light Rain",
+          "star": false
         }
       ],
-      "say": "Saturday: mostly sunny, 42.",
-      "spoken": "Saturday: mostly sunny, forty-two.",
+      "say": "Saturday: sunny, 41.",
+      "spoken": "Saturday: sunny, forty-one.",
       "voiceFile": "voice/days.wav",
-      "voiceSeconds": 3.04,
-      "start": 18.24,
-      "duration": 3.44,
-      "voiceAt": 18.34
+      "voiceSeconds": 2.54,
+      "start": 13.52,
+      "duration": 3.2,
+      "voiceAt": 13.62
     },
     {
       "id": "end",
@@ -182,24 +170,24 @@
       "say": "I hope everyone has a safe and happy holiday. laporteweathernow.com.",
       "spoken": "I hope everyone has a safe and happy holiday. La Port Weather Now dot com.",
       "voiceFile": "voice/end.wav",
-      "voiceSeconds": 5.74,
-      "start": 21.68,
-      "duration": 6.14,
-      "voiceAt": 21.78
+      "voiceSeconds": 5.48,
+      "start": 16.72,
+      "duration": 5.88,
+      "voiceAt": 16.82
     }
   ],
-  "caption": "LaPorte weather for Thursday, Dec. 31, from the National Weather Service:\nToday: Mostly cloudy. High 41. Gusts to 25 mph.\nTonight: Mostly cloudy. Low 30.\nFriday: Partly sunny, high 44. Saturday: Mostly sunny, high 42. Sunday: Partly sunny, high 43.\nToday's Daily Scoop: Dense Fog Advisory until 9 a.m., then partly sunny near 43; rain likely Monday\nFree forecast every morning: laporteweathernow.com\nNo hype. Just the forecast.\n#LaPorte #LaPorteIndiana #LaPorteCounty #IndianaWeather #NWIndiana",
-  "words": 51,
-  "mode": "auto",
+  "caption": "LaPorte weather for Friday, Jan. 1, from the National Weather Service:\nToday: Mostly sunny. High 45.\nTonight: Mostly cloudy. Low 27.\nSaturday: Sunny, high 41. Sunday: Partly sunny, high 43. Monday: Light rain, high 49.\nFree forecast every morning: laporteweathernow.com\nNo hype. Just the forecast.\n#LaPorte #LaPorteIndiana #LaPorteCounty #IndianaWeather #NWIndiana",
+  "words": 41,
+  "mode": "force",
   "normalsStation": {
     "id": "USC00124837",
     "name": "LAPORTE, IN US",
     "km": 1.0
   },
-  "seconds": 27.82,
+  "seconds": 22.6,
   "voice": "avocado_v2:MAI_03 Helio, speed 95 (After Dark story voice, via Ned)",
-  "video": "laporte-2026-12-31.mp4",
+  "video": "laporte-2027-01-01.mp4",
   "cover": "cover.jpg",
-  "bytes": 11173973,
-  "rendered": "2026-12-31T06:50:40-06:00"
+  "bytes": 9430951,
+  "rendered": "2027-01-01T05:37:18-06:00"
 }
