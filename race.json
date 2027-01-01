@@ -1,6 +1,6 @@
 {
  "about": "The Forecast Race: NOAA's new AI weather model, the National Weather Service's own forecasters and three other computer models, graded every day against the La Porte airport (KPPO). Each morning we save what each racer says about tomorrow (temperatures at four checkpoints and the 24-hour rain total) and grade it the next day. Saved forecasts are never changed. Run by La Porte Weather Now (scripts/forecast_race.py).",
- "generated": "2026-12-31T07:32:19-06:00",
+ "generated": "2027-01-01T05:32:24-06:00",
  "started": "2026-10-06",
  "station": {
   "id": "KPPO",
@@ -76,7 +76,7 @@
     "id": "ifs",
     "days": 29,
     "avgMiss": 2.1,
-    "hitPct": 75,
+    "hitPct": 74,
     "rainRight": 17,
     "rainCalls": 27,
     "wins": 6,
@@ -90,15 +90,15 @@
     "hitPct": 76,
     "rainRight": 10,
     "rainCalls": 27,
-    "wins": 8,
+    "wins": 9,
     "ties": 1,
     "rank": 2
    },
    {
     "id": "aigfs",
     "days": 29,
-    "avgMiss": 2.4,
-    "hitPct": 69,
+    "avgMiss": 2.5,
+    "hitPct": 68,
     "rainRight": 17,
     "rainCalls": 27,
     "wins": 5,
@@ -108,19 +108,19 @@
    {
     "id": "nws",
     "days": 29,
-    "avgMiss": 2.7,
-    "hitPct": 59,
+    "avgMiss": 2.9,
+    "hitPct": 56,
     "rainRight": 19,
     "rainCalls": 27,
-    "wins": 6,
+    "wins": 5,
     "ties": 0,
     "rank": 4
    },
    {
     "id": "gfs",
     "days": 29,
-    "avgMiss": 3.0,
-    "hitPct": 59,
+    "avgMiss": 3.2,
+    "hitPct": 58,
     "rainRight": 21,
     "rainCalls": 27,
     "wins": 3,
@@ -131,55 +131,55 @@
   "all": [
    {
     "id": "aifs",
-    "days": 82,
+    "days": 83,
     "avgMiss": 2.3,
     "hitPct": 72,
-    "rainRight": 45,
-    "rainCalls": 75,
-    "wins": 26,
+    "rainRight": 46,
+    "rainCalls": 76,
+    "wins": 27,
     "ties": 4,
     "rank": 1
    },
    {
     "id": "ifs",
-    "days": 82,
+    "days": 83,
     "avgMiss": 2.4,
     "hitPct": 70,
-    "rainRight": 61,
-    "rainCalls": 75,
+    "rainRight": 62,
+    "rainCalls": 76,
     "wins": 15,
     "ties": 3,
     "rank": 2
    },
    {
     "id": "nws",
-    "days": 89,
+    "days": 90,
     "avgMiss": 2.6,
     "hitPct": 63,
-    "rainRight": 70,
-    "rainCalls": 82,
+    "rainRight": 71,
+    "rainCalls": 83,
     "wins": 22,
     "ties": 2,
     "rank": 3
    },
    {
     "id": "aigfs",
-    "days": 89,
+    "days": 90,
     "avgMiss": 2.9,
     "hitPct": 65,
-    "rainRight": 68,
-    "rainCalls": 82,
+    "rainRight": 69,
+    "rainCalls": 83,
     "wins": 10,
     "ties": 2,
     "rank": 4
    },
    {
     "id": "gfs",
-    "days": 89,
-    "avgMiss": 3.3,
-    "hitPct": 59,
-    "rainRight": 74,
-    "rainCalls": 82,
+    "days": 90,
+    "avgMiss": 3.4,
+    "hitPct": 58,
+    "rainRight": 75,
+    "rainCalls": 83,
     "wins": 9,
     "ties": 4,
     "rank": 5
@@ -190,8 +190,8 @@
   "aiVsNws": {
    "a": "aigfs",
    "b": "nws",
-   "days": 89,
-   "aBetter": 45,
+   "days": 90,
+   "aBetter": 46,
    "bBetter": 40,
    "same": 4,
    "aAvgMiss": 2.9,
@@ -200,8 +200,8 @@
   "aiVsGfs": {
    "a": "aigfs",
    "b": "gfs",
-   "days": 89,
-   "aBetter": 56,
+   "days": 90,
+   "aBetter": 57,
    "bBetter": 28,
    "same": 5,
    "aAvgMiss": 2.9,
@@ -210,12 +210,12 @@
   "europeAiVsNws": {
    "a": "aifs",
    "b": "nws",
-   "days": 82,
-   "aBetter": 47,
+   "days": 83,
+   "aBetter": 48,
    "bBetter": 33,
    "same": 2,
    "aAvgMiss": 2.3,
-   "bAvgMiss": 2.5
+   "bAvgMiss": 2.6
   }
  },
  "days": [
@@ -12111,7 +12111,57 @@
      "saved": "2026-12-30T11:33Z"
     }
    },
-   "status": "waiting"
+   "status": "scored",
+   "observed": {
+    "temps": [
+     null,
+     23.0,
+     32.0,
+     33.8
+    ],
+    "rainIn": 0.0,
+    "rainHours": 24
+   },
+   "scores": {
+    "nws": {
+     "avgMiss": 5.7,
+     "hits": 0,
+     "checks": 3,
+     "worst": 8.9,
+     "rainRight": true
+    },
+    "aigfs": {
+     "avgMiss": 5.4,
+     "hits": 1,
+     "checks": 3,
+     "worst": 8.3,
+     "rainRight": true
+    },
+    "gfs": {
+     "avgMiss": 7.2,
+     "hits": 0,
+     "checks": 3,
+     "worst": 9.5,
+     "rainRight": true
+    },
+    "aifs": {
+     "avgMiss": 2.3,
+     "hits": 2,
+     "checks": 3,
+     "worst": 3.7,
+     "rainRight": true
+    },
+    "ifs": {
+     "avgMiss": 3.5,
+     "hits": 1,
+     "checks": 3,
+     "worst": 5.5,
+     "rainRight": true
+    }
+   },
+   "winners": [
+    "aifs"
+   ]
   },
   {
    "target": "2027-01-01",
@@ -12189,6 +12239,86 @@
      "rainIn": 0.0,
      "run": "2026-12-31T00:00Z",
      "saved": "2026-12-31T11:32Z"
+    }
+   },
+   "status": "waiting"
+  },
+  {
+   "target": "2027-01-02",
+   "made": "2027-01-01",
+   "checkpoints": [
+    {
+     "utc": "2027-01-02T06:00Z",
+     "local": "midnight"
+    },
+    {
+     "utc": "2027-01-02T12:00Z",
+     "local": "6 AM"
+    },
+    {
+     "utc": "2027-01-02T18:00Z",
+     "local": "noon"
+    },
+    {
+     "utc": "2027-01-03T00:00Z",
+     "local": "6 PM"
+    }
+   ],
+   "forecasts": {
+    "nws": {
+     "temps": [
+      33.0,
+      26.0,
+      38.9,
+      35.0
+     ],
+     "rainIn": 0.0,
+     "issued": "2027-01-01T11:16Z",
+     "saved": "2027-01-01T11:32Z"
+    },
+    "aigfs": {
+     "temps": [
+      31.9,
+      28.6,
+      38.1,
+      32.3
+     ],
+     "rainIn": 0.0,
+     "run": "2027-01-01T00:00Z",
+     "saved": "2027-01-01T11:32Z"
+    },
+    "gfs": {
+     "temps": [
+      33.3,
+      29.6,
+      39.5,
+      33.9
+     ],
+     "rainIn": 0.0,
+     "run": "2027-01-01T00:00Z",
+     "saved": "2027-01-01T11:32Z"
+    },
+    "aifs": {
+     "temps": [
+      35.2,
+      30.0,
+      37.2,
+      34.7
+     ],
+     "rainIn": 0.0,
+     "run": "2027-01-01T00:00Z",
+     "saved": "2027-01-01T11:33Z"
+    },
+    "ifs": {
+     "temps": [
+      30.1,
+      29.6,
+      37.2,
+      30.9
+     ],
+     "rainIn": 0.0,
+     "run": "2027-01-01T00:00Z",
+     "saved": "2027-01-01T11:33Z"
     }
    },
    "status": "waiting"
