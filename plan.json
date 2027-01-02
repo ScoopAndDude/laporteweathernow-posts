@@ -1,71 +1,71 @@
 {
   "about": "The Daily Video for La Porte Weather Now (scripts/daily_video.py): official NWS weather, read aloud.",
-  "date": "2027-01-01",
-  "planned": "2027-01-01T05:34:00-06:00",
+  "date": "2027-01-02",
+  "planned": "2027-01-02T05:27:00-06:00",
   "source": "nws",
-  "forecastUpdated": "2027-01-01T09:29:36+00:00",
-  "observationTime": "2027-01-01T04:55:00-06:00",
+  "forecastUpdated": "2027-01-02T11:14:45+00:00",
+  "observationTime": "2027-01-02T04:35:00-06:00",
   "alerts": [],
   "shortFused": [],
   "hook": {
     "kind": "normal",
-    "score": 62,
-    "big": "45°",
-    "small": "13° above normal",
-    "say": "LaPorte, ready for 45° in early January? That's about 13° above normal.",
-    "when": "today"
+    "score": 53,
+    "big": "43°",
+    "small": "11° above normal",
+    "say": "LaPorte, ready for 43° Sunday? That's about 11° above normal.",
+    "when": "Sunday"
   },
   "hookOptions": [
     {
       "kind": "normal",
-      "score": 62,
-      "say": "LaPorte, ready for 45° in early January? That's about 13° above normal."
+      "score": 53,
+      "say": "LaPorte, ready for 43° Sunday? That's about 11° above normal."
     },
     {
       "kind": "plain",
       "score": 10,
-      "say": "How's today looking, LaPorte? Mostly sunny, high near 45°."
+      "say": "How's today looking, LaPorte? Mostly sunny, high near 41°."
     }
   ],
   "scenes": [
     {
       "id": "hook",
       "kind": "hook",
-      "label": "LAPORTE · FRIDAY, JAN. 1",
-      "big": "45°",
-      "small": "13° above normal",
-      "icon": "sun-small-cloud",
+      "label": "LAPORTE · SATURDAY, JAN. 2",
+      "big": "43°",
+      "small": "11° above normal",
+      "icon": "sun-cloud",
       "tone": "warm",
       "hookKind": "normal",
-      "say": "LaPorte, ready for 45° in early January? That's about 13° above normal.",
+      "say": "LaPorte, ready for 43° Sunday? That's about 11° above normal.",
       "ask": [
         "LaPorte, ready for",
-        "in early January?"
+        "Sunday?"
       ],
       "sayParts": [
-        "LaPorte, ready for 45° in early January?",
-        "That's about 13° above normal."
+        "LaPorte, ready for 43° Sunday?",
+        "That's about 11° above normal."
       ],
-      "spoken": "La Port, ready for forty-five degrees in early January? That's about thirteen degrees above normal.",
+      "spoken": "La Port, ready for forty-three degrees Sunday? That's about eleven degrees above normal.",
       "spokenParts": [
-        "La Port, ready for forty-five degrees in early January?",
-        "That's about thirteen degrees above normal."
+        "La Port, ready for forty-three degrees Sunday?",
+        "That's about eleven degrees above normal."
       ],
-      "factAfter": 4.27,
+      "factAfter": 3.73,
       "voiceFile": "voice/hook.wav",
-      "voiceSeconds": 7.28,
+      "voiceSeconds": 6.85,
       "start": 0.0,
-      "duration": 7.68,
+      "duration": 7.25,
       "voiceAt": 0.04,
-      "factAt": 4.19
+      "factAt": 3.65
     },
     {
       "id": "today",
       "sun": null,
       "kind": "period",
       "title": "TODAY",
-      "date": "Friday, Jan. 1",
-      "temp": 45,
+      "date": "Saturday, Jan. 2",
+      "temp": 41,
       "tempLabel": "HIGH",
       "icon": "sun-small-cloud",
       "text": "Mostly sunny",
@@ -75,64 +75,53 @@
       "hours": [
         {
           "label": "5 AM",
-          "temp": 32,
+          "temp": 29,
           "pop": 0
         },
         {
           "label": "7 AM",
-          "temp": 31,
+          "temp": 28,
           "pop": 0
         },
         {
           "label": "9 AM",
-          "temp": 34,
+          "temp": 31,
           "pop": 0
         },
         {
           "label": "11 AM",
-          "temp": 41,
+          "temp": 36,
           "pop": 0
         },
         {
           "label": "1 PM",
-          "temp": 43,
+          "temp": 40,
           "pop": 0
         },
         {
           "label": "3 PM",
-          "temp": 43,
+          "temp": 41,
           "pop": 0
         }
       ],
-      "say": "Today: mostly sunny. High 45. Tonight: low 27.",
+      "say": "Today: mostly sunny. High 41. Tonight: low 27.",
       "next": {
         "name": "Tonight",
         "temp": 27,
         "tempLabel": "LOW"
       },
-      "spoken": "Today: mostly sunny. High forty-five. Tonight: low twenty-seven.",
+      "spoken": "Today: mostly sunny. High forty-one. Tonight: low twenty-seven.",
       "voiceFile": "voice/today.wav",
-      "voiceSeconds": 5.44,
-      "start": 7.68,
-      "duration": 5.84,
-      "voiceAt": 7.78
+      "voiceSeconds": 5.53,
+      "start": 7.25,
+      "duration": 5.93,
+      "voiceAt": 7.35
     },
     {
       "id": "days",
       "kind": "days",
       "title": "NEXT 3 DAYS",
       "days": [
-        {
-          "name": "Sat",
-          "day": "Saturday",
-          "hi": 41,
-          "lo": 27,
-          "pop": null,
-          "icon": "sun",
-          "text": "Sunny",
-          "short": "Sunny",
-          "star": false
-        },
         {
           "name": "Sun",
           "day": "Sunday",
@@ -142,52 +131,63 @@
           "icon": "sun-cloud",
           "text": "Partly sunny",
           "short": "Partly Sunny",
-          "star": false
+          "star": true
         },
         {
           "name": "Mon",
           "day": "Monday",
-          "hi": 49,
-          "lo": 42,
-          "pop": 80,
-          "icon": "rain",
-          "text": "Light rain",
-          "short": "Light Rain",
+          "hi": 48,
+          "lo": 41,
+          "pop": 50,
+          "icon": "sun-rain",
+          "text": "A chance of light rain",
+          "short": "Chance Light Rain",
+          "star": false
+        },
+        {
+          "name": "Tue",
+          "day": "Tuesday",
+          "hi": 51,
+          "lo": 41,
+          "pop": 20,
+          "icon": "sun-rain",
+          "text": "A slight chance of light rain",
+          "short": "Slight Chance Light Rain",
           "star": false
         }
       ],
-      "say": "Saturday: sunny, 41.",
-      "spoken": "Saturday: sunny, forty-one.",
+      "say": "Monday: a chance of light rain, 48.",
+      "spoken": "Monday: a chance of light rain, forty-eight.",
       "voiceFile": "voice/days.wav",
-      "voiceSeconds": 2.54,
-      "start": 13.52,
-      "duration": 3.2,
-      "voiceAt": 13.62
+      "voiceSeconds": 3.29,
+      "start": 13.18,
+      "duration": 3.69,
+      "voiceAt": 13.28
     },
     {
       "id": "end",
       "kind": "end",
-      "say": "I hope everyone has a safe and happy holiday. laporteweathernow.com.",
-      "spoken": "I hope everyone has a safe and happy holiday. La Port Weather Now dot com.",
+      "say": "laporteweathernow.com.",
+      "spoken": "La Port Weather Now dot com.",
       "voiceFile": "voice/end.wav",
-      "voiceSeconds": 5.48,
-      "start": 16.72,
-      "duration": 5.88,
-      "voiceAt": 16.82
+      "voiceSeconds": 2.75,
+      "start": 16.87,
+      "duration": 3.15,
+      "voiceAt": 16.97
     }
   ],
-  "caption": "LaPorte weather for Friday, Jan. 1, from the National Weather Service:\nToday: Mostly sunny. High 45.\nTonight: Mostly cloudy. Low 27.\nSaturday: Sunny, high 41. Sunday: Partly sunny, high 43. Monday: Light rain, high 49.\nFree forecast every morning: laporteweathernow.com\nNo hype. Just the forecast.\n#LaPorte #LaPorteIndiana #LaPorteCounty #IndianaWeather #NWIndiana",
-  "words": 41,
+  "caption": "LaPorte weather for Saturday, Jan. 2, from the National Weather Service:\nToday: Mostly sunny. High 41.\nTonight: Partly cloudy. Low 27.\nSunday: Partly sunny, high 43. Monday: A chance of light rain, high 48. Tuesday: A slight chance of light rain, high 51.\nFree forecast every morning: laporteweathernow.com\nNo hype. Just the forecast.\n#LaPorte #LaPorteIndiana #LaPorteCounty #IndianaWeather #NWIndiana",
+  "words": 34,
   "mode": "force",
   "normalsStation": {
     "id": "USC00124837",
     "name": "LAPORTE, IN US",
     "km": 1.0
   },
-  "seconds": 22.6,
+  "seconds": 20.02,
   "voice": "avocado_v2:MAI_03 Helio, speed 95 (After Dark story voice, via Ned)",
-  "video": "laporte-2027-01-01.mp4",
+  "video": "laporte-2027-01-02.mp4",
   "cover": "cover.jpg",
-  "bytes": 9430951,
-  "rendered": "2027-01-01T05:37:18-06:00"
+  "bytes": 8555506,
+  "rendered": "2027-01-02T05:31:39-06:00"
 }
