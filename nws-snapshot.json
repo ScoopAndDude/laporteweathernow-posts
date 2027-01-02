@@ -1,6 +1,6 @@
 {
  "about": "Official weather for La Porte, Indiana, saved by a GitHub job for the Daily Scoop (laporteweathernow.com/daily-scoop). Copied from NWS, SPC and WPC as-is; see scripts/nws_snapshot.py.",
- "fetched": "2027-01-01T12:06:08-06:00",
+ "fetched": "2027-01-02T05:02:36-06:00",
  "place": "La Porte, IN",
  "lat": 41.6081,
  "lon": -86.7189,
@@ -23,69 +23,47 @@
  },
  "observation": {
   "station": "KPPO (La Porte Municipal Airport)",
-  "time": "2027-01-01T11:35:00-06:00",
-  "weather": "Cloudy",
-  "temperatureF": 41,
-  "dewpointF": 37,
-  "humidityPercent": 87,
+  "time": "2027-01-02T04:35:00-06:00",
+  "weather": "Clear",
+  "temperatureF": 28,
+  "dewpointF": 28,
+  "humidityPercent": 100,
   "wind": {
-   "from": "N",
-   "degrees": 350,
-   "mph": 8,
+   "from": null,
+   "degrees": null,
+   "mph": 2,
    "gustMph": null
   },
   "visibilityMiles": 10.0,
-  "pressureInHg": 30.12,
-  "metar": "KPPO 011735Z AUTO 35007KT 10SM OVC034 05/03 A3012 RMK AO2"
+  "pressureInHg": 30.26,
+  "metar": "KPPO 021035Z AUTO VRB02KT 10SM CLR M02/M02 A3026 RMK AO2"
  },
  "forecast": {
-  "updated": "2027-01-01T17:29:45+00:00",
-  "generated": "2027-01-01T18:02:15+00:00",
+  "updated": "2027-01-02T10:44:56+00:00",
+  "generated": "2027-01-02T11:02:36+00:00",
   "timesNote": "Clock times in the forecast wording are already in America/Chicago (La Porte's real time). NWS writes them in America/Indiana/Indianapolis, which it has on file for La Porte by mistake.",
   "periods": [
    {
-    "name": "New Year's Day",
-    "start": "2027-01-01T13:00:00-05:00",
-    "end": "2027-01-01T18:00:00-05:00",
-    "isDaytime": true,
-    "temperatureF": 44,
-    "rainChancePercent": 0,
-    "wind": "N 5 mph",
-    "short": "Partly Sunny",
-    "detailed": "Partly sunny, with a high near 44. North wind around 5 mph."
-   },
-   {
-    "name": "Tonight",
-    "start": "2027-01-01T18:00:00-05:00",
-    "end": "2027-01-02T06:00:00-05:00",
-    "isDaytime": false,
-    "temperatureF": 28,
-    "rainChancePercent": 0,
-    "wind": "NE 5 mph",
-    "short": "Mostly Cloudy",
-    "detailed": "Mostly cloudy, with a low around 28. Northeast wind around 5 mph."
-   },
-   {
-    "name": "Saturday",
+    "name": "Today",
     "start": "2027-01-02T06:00:00-05:00",
     "end": "2027-01-02T18:00:00-05:00",
     "isDaytime": true,
     "temperatureF": 41,
     "rainChancePercent": 0,
-    "wind": "E 5 mph",
-    "short": "Sunny",
-    "detailed": "Sunny, with a high near 41. East wind around 5 mph."
+    "wind": "E 5 to 10 mph",
+    "short": "Mostly Sunny",
+    "detailed": "Mostly sunny, with a high near 41. East wind 5 to 10 mph."
    },
    {
-    "name": "Saturday Night",
+    "name": "Tonight",
     "start": "2027-01-02T18:00:00-05:00",
     "end": "2027-01-03T06:00:00-05:00",
     "isDaytime": false,
     "temperatureF": 27,
     "rainChancePercent": 0,
-    "wind": "E 5 to 10 mph",
-    "short": "Mostly Clear",
-    "detailed": "Mostly clear, with a low around 27. East wind 5 to 10 mph."
+    "wind": "SE 5 to 10 mph",
+    "short": "Partly Cloudy",
+    "detailed": "Partly cloudy, with a low around 27. Southeast wind 5 to 10 mph."
    },
    {
     "name": "Sunday",
@@ -95,8 +73,8 @@
     "temperatureF": 43,
     "rainChancePercent": 0,
     "wind": "SE 10 to 15 mph",
-    "short": "Mostly Sunny",
-    "detailed": "Mostly sunny, with a high near 43. Southeast wind 10 to 15 mph, with gusts as high as 25 mph."
+    "short": "Partly Sunny",
+    "detailed": "Partly sunny, with a high near 43. Southeast wind 10 to 15 mph, with gusts as high as 30 mph."
    },
    {
     "name": "Sunday Night",
@@ -104,10 +82,10 @@
     "end": "2027-01-04T06:00:00-05:00",
     "isDaytime": false,
     "temperatureF": 34,
-    "rainChancePercent": 9,
+    "rainChancePercent": 7,
     "wind": "SE 15 mph",
     "short": "Mostly Cloudy",
-    "detailed": "Mostly cloudy, with a low around 34."
+    "detailed": "Mostly cloudy, with a low around 34. Southeast wind around 15 mph, with gusts as high as 25 mph."
    },
    {
     "name": "Monday",
@@ -115,32 +93,32 @@
     "end": "2027-01-04T18:00:00-05:00",
     "isDaytime": true,
     "temperatureF": 48,
-    "rainChancePercent": 67,
+    "rainChancePercent": 51,
     "wind": "SE 15 mph",
-    "short": "Light Rain Likely",
-    "detailed": "Rain likely after 6am. Mostly cloudy, with a high near 48. Chance of precipitation is 70%."
+    "short": "Chance Light Rain",
+    "detailed": "A chance of rain after 6am. Mostly cloudy, with a high near 48. Southeast wind around 15 mph, with gusts as high as 25 mph. Chance of precipitation is 50%."
    },
    {
     "name": "Monday Night",
     "start": "2027-01-04T18:00:00-05:00",
     "end": "2027-01-05T06:00:00-05:00",
     "isDaytime": false,
-    "temperatureF": 42,
-    "rainChancePercent": 27,
-    "wind": "S 5 to 10 mph",
-    "short": "Chance Light Rain then Mostly Cloudy",
-    "detailed": "A chance of rain before 6pm. Mostly cloudy, with a low around 42. Chance of precipitation is 30%."
+    "temperatureF": 41,
+    "rainChancePercent": 22,
+    "wind": "S 5 to 15 mph",
+    "short": "Slight Chance Light Rain then Mostly Cloudy",
+    "detailed": "A slight chance of rain before 6pm. Mostly cloudy, with a low around 41. Chance of precipitation is 20%."
    },
    {
     "name": "Tuesday",
     "start": "2027-01-05T06:00:00-05:00",
     "end": "2027-01-05T18:00:00-05:00",
     "isDaytime": true,
-    "temperatureF": 52,
-    "rainChancePercent": 20,
+    "temperatureF": 51,
+    "rainChancePercent": 18,
     "wind": "S 5 to 10 mph",
-    "short": "Mostly Cloudy then Slight Chance Light Rain",
-    "detailed": "A slight chance of rain after noon. Mostly cloudy, with a high near 52. Chance of precipitation is 20%."
+    "short": "Slight Chance Light Rain",
+    "detailed": "A slight chance of rain after 6am. Mostly cloudy, with a high near 51. Chance of precipitation is 20%."
    },
    {
     "name": "Tuesday Night",
@@ -148,10 +126,10 @@
     "end": "2027-01-06T06:00:00-05:00",
     "isDaytime": false,
     "temperatureF": 41,
-    "rainChancePercent": 32,
-    "wind": "S 5 mph",
-    "short": "Chance Light Rain",
-    "detailed": "A chance of rain. Mostly cloudy, with a low around 41. Chance of precipitation is 30%."
+    "rainChancePercent": 18,
+    "wind": "S 5 to 10 mph",
+    "short": "Slight Chance Light Rain",
+    "detailed": "A slight chance of rain before midnight. Mostly cloudy, with a low around 41. Chance of precipitation is 20%."
    },
    {
     "name": "Wednesday",
@@ -159,10 +137,10 @@
     "end": "2027-01-06T18:00:00-05:00",
     "isDaytime": true,
     "temperatureF": 52,
-    "rainChancePercent": 22,
+    "rainChancePercent": 14,
     "wind": "S 5 to 10 mph",
-    "short": "Slight Chance Light Rain",
-    "detailed": "A slight chance of rain. Mostly cloudy, with a high near 52. Chance of precipitation is 20%."
+    "short": "Mostly Cloudy",
+    "detailed": "Mostly cloudy, with a high near 52."
    },
    {
     "name": "Wednesday Night",
@@ -170,32 +148,54 @@
     "end": "2027-01-07T06:00:00-05:00",
     "isDaytime": false,
     "temperatureF": 40,
-    "rainChancePercent": 15,
-    "wind": "SW 5 mph",
-    "short": "Slight Chance Light Rain then Mostly Cloudy",
-    "detailed": "A slight chance of rain before 6pm. Mostly cloudy, with a low around 40."
+    "rainChancePercent": 9,
+    "wind": "SW 5 to 10 mph",
+    "short": "Mostly Cloudy",
+    "detailed": "Mostly cloudy, with a low around 40."
    },
    {
     "name": "Thursday",
     "start": "2027-01-07T06:00:00-05:00",
     "end": "2027-01-07T18:00:00-05:00",
     "isDaytime": true,
-    "temperatureF": 53,
-    "rainChancePercent": 6,
+    "temperatureF": 54,
+    "rainChancePercent": 2,
     "wind": "SW 5 to 10 mph",
-    "short": "Mostly Cloudy",
-    "detailed": "Mostly cloudy, with a high near 53."
+    "short": "Partly Sunny",
+    "detailed": "Partly sunny, with a high near 54."
    },
    {
     "name": "Thursday Night",
     "start": "2027-01-07T18:00:00-05:00",
     "end": "2027-01-08T06:00:00-05:00",
     "isDaytime": false,
-    "temperatureF": 43,
-    "rainChancePercent": 13,
+    "temperatureF": 42,
+    "rainChancePercent": 4,
     "wind": "S 5 mph",
     "short": "Mostly Cloudy",
-    "detailed": "Mostly cloudy, with a low around 43."
+    "detailed": "Mostly cloudy, with a low around 42."
+   },
+   {
+    "name": "Friday",
+    "start": "2027-01-08T06:00:00-05:00",
+    "end": "2027-01-08T18:00:00-05:00",
+    "isDaytime": true,
+    "temperatureF": 56,
+    "rainChancePercent": 13,
+    "wind": "S 5 to 10 mph",
+    "short": "Partly Sunny",
+    "detailed": "Partly sunny, with a high near 56."
+   },
+   {
+    "name": "Friday Night",
+    "start": "2027-01-08T18:00:00-05:00",
+    "end": "2027-01-09T06:00:00-05:00",
+    "isDaytime": false,
+    "temperatureF": 43,
+    "rainChancePercent": 22,
+    "wind": "E 5 mph",
+    "short": "Slight Chance Light Rain",
+    "detailed": "A slight chance of rain after 6pm. Mostly cloudy, with a low around 43."
    }
   ]
  },
@@ -205,19 +205,11 @@
   "next72hInches": 0.04,
   "byPeriod": [
    {
-    "name": "New Year's Day",
+    "name": "Today",
     "inches": 0.0
    },
    {
     "name": "Tonight",
-    "inches": 0.0
-   },
-   {
-    "name": "Saturday",
-    "inches": 0.0
-   },
-   {
-    "name": "Saturday Night",
     "inches": 0.0
    },
    {
@@ -230,7 +222,7 @@
    },
    {
     "name": "Monday",
-    "inches": 0.05
+    "inches": 0.04
    },
    {
     "name": "Monday Night",
@@ -238,7 +230,7 @@
    },
    {
     "name": "Tuesday",
-    "inches": 0
+    "inches": 0.0
    },
    {
     "name": "Tuesday Night",
@@ -258,6 +250,14 @@
    },
    {
     "name": "Thursday Night",
+    "inches": 0
+   },
+   {
+    "name": "Friday",
+    "inches": 0
+   },
+   {
+    "name": "Friday Night",
     "inches": 0
    }
   ]
@@ -268,28 +268,15 @@
   "nearbyCountiesFullText": []
  },
  "discussion": {
-  "issued": "2027-01-01T11:29:00-06:00",
-  "ageHours": 0.6,
-  "text": "000\nFXUS63 KIWX 011729\nAFDIWX\n\nArea Forecast Discussion\nNational Weather Service Northern Indiana\n1229 PM EST Fri Jan 1 2027\n\n.KEY MESSAGES...\n\n- Quiet and dry weather continues through the weekend.\n\n- 30-70% chances for rain late Sunday night into Monday, with the \n  best chances for light rain west of US 31.\n\n- Mild next week with highs in the upper 40s to low 50s.\n\n&&\n\n.DISCUSSION...\nIssued at 1228 PM EST Fri Jan 1 2027\n\nHappy New Year! A weak cold front is moving through currently, \nwith surface observations already showing winds starting to \nshift from southwest to northwest across the area. No \nprecipitation is expected with the front as there is a lot of \ndry air in the low levels and upper level ridging at 500mb is \nmoving in from the Plains. Mid level clouds will prevail through\nthe afternoon and evening. Surface observations also show \ntemperatures currently in the upper 30s to low 40s and with the \ncloud cover around and front moving through, temperatures are \nclose to forecasted highs for the day. High pressure then builds\nonce again over the Great Lakes and Ontario following the \nfrontal passage with quiet and dry conditions lasting through \nthe weekend. Modest CAA from northerly flow will keep \ntemperatures seasonable this weekend with highs in the low 40s \nand lows in the upper 20s to mid 30s. \n\nTemperatures will remain well above normal into early next week\nwith highs in the low 50s amid increasing WAA. Leftover \nmoisture and energy from the atmospheric river currently \nimpacting California will allow for an area of low pressure to \ndevelop across the Rockies over the weekend and eject eastward \nacross the Midwest. The system's attendant warm front will lift \nnorth and allow for moisture to surge towards the Ohio River \nValley. We continue to keep 30-70% chances for rain in the \nforecast for Monday but with each model run, chances appear \nmeager and more limited for any precipitation. Moisture and \nforcing will be limited with this system as the front breaks \ndown across the area, so have kept the highest PoPs of 50-70% \nconfined to along and west of US 31. Elsewhere, PoPs of 20-30% \nMonday. Precipitation will fall as light rain given temperatures\nin the low 50s and amounts will be less than 0.25\".\n\n&&\n\n.AVIATION /18Z TAFS THROUGH 18Z SATURDAY/...\nIssued at 1219 PM EST Fri Jan 1 2027\n\nSlow moving front will continue south, bringing with it a shift\nin the wind to more of a northerly component as well as some\nMVFR cigs. Timing of previous TAFs for KSBN seems reasonable,\nalthough could end up a hair sooner with KBEH already MVFR.\nStill some question on how far south the lower cigs makes it and\nimpacts to KFWA, so left lowest cig at 3 kft for now. Scouring\nof low level moisture should arrive late evening into the\novernight hours.\n\n&&\n\n.IWX WATCHES/WARNINGS/ADVISORIES...\nIN...None.\nOH...None.\nMI...None.\nMARINE...None.\n\n&&\n\n$$\n\nDISCUSSION...Johnson\nAVIATION...Fisher"
+  "issued": "2027-01-02T01:24:00-06:00",
+  "ageHours": 3.6,
+  "text": "000\nFXUS63 KIWX 020724\nAFDIWX\n\nArea Forecast Discussion\nNational Weather Service Northern Indiana\n224 AM EST Sat Jan 2 2027\n\n.KEY MESSAGES...\n\n- Dry conditions expected through the weekend, with highs in the\n  40s and lows ranging from the mid 20s to the mid 30s (coldest\n  north). Breezy on Sunday.\n\n- The next chance for light rain will be on Monday (20-75%) \n  west of Interstate 69. The greatest chances will be west of US\n  31. Chances (20-50 percent) for rain persist Tuesday and \n  Wednesday, greatest chances Tuesday.\n\n- Warmer next week with highs in the mid-upper 40s and low-mid\n  50s. \n\n&&\n\n.DISCUSSION...\nIssued at 223 AM EST Sat Jan 2 2027\n\nDry conditions persist this weekend as high pressure/upper level \nridge build in overhead. Highs will be in the low to mid 40s, with \nlows in the 20s tonight and 30s Sunday night. Otherwise, expect \nlight east-northeast winds today to shift ESE and strengthen on \nSunday ahead of an approaching low pressure system. Gusts up to \naround 20-25 mph are possible Sun afternoon. \n\nTricky forecast for Monday's precipitation chances, with the highly \namplified ridge squeezed between broad low pressure over the \nAtlantic and another to the west initially (Rockies/Plains) then \nlifting north. The trough extending from that low attempts to break \ndown the western edge of the ridge through Monday/Tue, and whether \nor not it succeeds will impact our precipitation chances. An \nelongated and occluding surface low in the northern plains will \nlikely lift a warm front through our CWA Monday, which will be a \nfocus for that initial precipitation with weak moisture advection. \nGiven it runs right into the ridge and the upper level wave washes \nout, I suspect our best potential will be farther west (of US 31) in \nthe 12-18z time frame before it begins to taper off with \nnorthward/eastward extent. Have 20-75% chances that period, lowest \nnear I 69. As we go into Tuesday, the cold front moves through \nand we see additional chances, best further east (30-50%)-but \nconfidence is pretty low. It will depend on if the low over the \nAtlantic can actually shift eastward allowing our ridge to drift\nto the E/NE CONUS. Models really differ for Wednesday, with the\nECMWF mostly dry with a weak shortwave behind the front that \nproduces very little precip Tue PM-Wed AM...and the GFS showing \na very steep trough swinging through with much broader \nprecipitation (up to 0.35\") across much of our CWA. Given lower \nconfidence in any one solution have 20-40% chances Tue PM and \nthen 20-30% Wed AM. \n\nOtherwise, fairly zonal flow through the remainder of the week could \nbring some chances for precipitation but nothing promising until \nFriday-Friday night (depending on your model). High temperatures \nwill be in the mid-upper 40s and low 50s Monday, then the low to mid \n50s through Thursday. Friday and Saturday could reach the mid-upper \n50s. \n\n&&\n\n.AVIATION /06Z TAFS THROUGH 06Z SUNDAY/...\nIssued at 1224 AM EST Sat Jan 2 2027\n\nAs a shortwave rotates eastward, high pressure pushes in similar to \na clipper setup and mid level heights rise as ridging enters. Given \nthe pressure gradient, sustained winds get to 10 kts during the\nmorning and into the early afternoon and then they may approach\nthat threshold again Saturday night. Meanwhile, dry air is \npushing in from the north as noted by lowering dew points and \nstratus is breaking up there as well. Moisture resides below the\nlow level inversion, but it appears like its too dry for \nstratus or fog until we get to midday. There's also some high \nmoisture that should keep adverse flight conditions at bay until\nmidday. Aviation guidance brings in MVFR CIGs during the midday\ntime frame until the early evening. Meanwhile RAP time sections\nhave the moisture residing in the column later into the early \novernight. Given guidance's differences in handling that, this \nforecast has lowered confidence. Will go with highest confidence\nforecast for now and it may need additional amendments over \ntime.\n\n&&\n\n.IWX WATCHES/WARNINGS/ADVISORIES...\nIN...None.\nOH...None.\nMI...None.\nMARINE...None.\n\n&&\n\n$$\n\nDISCUSSION...MCD\nAVIATION...Roller"
  },
  "hazardousWeatherOutlook": null,
  "hydrologicOutlook": null,
  "spc": [
   {
    "day": 1,
-   "valid": "202701011630",
-   "expires": "202701021200",
-   "riskAtLaPorte": "No thunderstorm or severe risk area",
-   "riskAreasAnywhere": [
-    "General Thunderstorms Risk",
-    "Marginal Risk",
-    "Slight Risk"
-   ],
-   "summary": "Thunderstorms capable of producing severe/damaging winds and brief tornadoes will continue to move eastward across parts of coastal southern California through the afternoon and early evening.",
-   "text": "SPC AC 011626\n\n   Day 1 Convective Outlook  \n   NWS Storm Prediction Center Norman OK\n   1026 AM CST Fri Jan 01 2027\n\n   Valid 011630Z - 021200Z\n\n   ...THERE IS A SLIGHT RISK OF SEVERE THUNDERSTORMS ACROSS PARTS OF\n   COASTAL SOUTHERN CALIFORNIA...\n\n   ...SUMMARY...\n   Thunderstorms capable of producing severe/damaging winds and brief\n   tornadoes will continue to move eastward across parts of coastal\n   southern California through the afternoon and early evening.\n\n   ...Southern California into the Lower Colorado River Valley...\n   Water vapor satellite imagery shows a pronounced upper trough over\n   the eastern Pacific approaching the coast of central/southern CA. As\n   this upper trough develops east-northeastward through the period\n   over the West Coast, strong low-level warm/moist advection will\n   continue over coastal southern CA and parts of the lower CO River\n   Valley. 16Z surface analysis shows a sub-1000 mb low near Point\n   Conception CA. This low should develop/reform northeastward by early\n   evening over western NV in tandem with the translation of the upper\n   trough. Ongoing convective bands across the Los Angeles metro and\n   vicinity will develop eastward through the remainder of the morning\n   into the afternoon. The airmass inland is only weakly unstable\n   (MLCAPE around 250 J/kg or less), but filtered daytime heating and a\n   further modest increase in low-level moisture should support weak\n   instability peaking by mid/late afternoon, with MLCAPE up to 500\n   J/kg possible along/near the coast. Strong low-level and deep-layer\n   shear, with 0-1 km SRH around 150-250 m2/s2, should prove favorable\n   for updraft rotation. Consensus of 12Z high-resolution guidance\n   suggests that another band of convection capable of producing\n   damaging winds and brief tornadoes will develop/strengthen offshore\n   and move inland this afternoon, mainly impacting Orange/San Diego\n   counties and vicinity. The severe risk behind ongoing\n   showers/convection over southern CA should wane through the\n   afternoon as low-level flow veers/weakens.\n\n   This band will continue inland across interior southern CA, and\n   should tend to weaken as it encounters a less unstable airmass.\n   Eventually, it will encounter greater low-level moisture across the\n   lower CO River Valley this evening. A gradual uptick in convective\n   intensity may occur as thunderstorms move east-northeastward, with\n   isolated severe/damaging winds and perhaps a tornado possible. The\n   wind threat may persist with eastward extent across southern AZ late\n   tonight, but instability is forecast to become increasingly\n   negligible into southeast AZ.\n\n   ..Gleason/Halbert-K.. 01/01/2027\n\n   CLICK TO GET WUUS01 PTSDY1 PRODUCT\n\n   NOTE: THE NEXT DAY 1 OUTLOOK IS SCHEDULED BY 2000Z"
-  },
-  {
-   "day": 2,
    "valid": "202701021200",
    "expires": "202701031200",
    "riskAtLaPorte": "No thunderstorm or severe risk area",
@@ -297,11 +284,11 @@
     "General Thunderstorms Risk",
     "Marginal Risk"
    ],
-   "summary": "A broken line of strong to perhaps severe thunderstorms may develop and overspread portions of the central and southern Great Plains Saturday evening and overnight.",
-   "text": "SPC AC 011716\n\n   Day 2 Convective Outlook  \n   NWS Storm Prediction Center Norman OK\n   1116 AM CST Fri Jan 01 2027\n\n   Valid 021200Z - 031200Z\n\n   ...THERE IS A MARGINAL RISK OF SEVERE THUNDERSTORMS OVER PARTS OF\n   THE CENTRAL TO SOUTHERN PLAINS...\n\n   ...SUMMARY...\n   A broken line of strong to perhaps severe thunderstorms may develop\n   and overspread portions of the central and southern Great Plains\n   Saturday evening and overnight.\n\n   ...Discussion...\n   A progressive shortwave trough will move across AZ and NM Saturday\n   with a leading 70-80 kt midlevel speed max into the southern High\n   Plains by 00Z. Wind fields aloft will be meridional in nature, with\n   a tight temperature gradient extending from central NE into\n   northwest TX by 12Z Sunday. Low pressure will deepen over WY and CO,\n   with a broad zone of south to southeast low-level winds ahead of the\n   upper trough. \n\n   With high pressure over the east, moisture return will be limited in\n   quality, with primarily 50s F dewpoints spreading north out of TX\n   and across OK, KS, and into southern NE. Marginal instability will\n   develop with MUCAPE around 500 J/kg common within the moist axis.\n   However, a bit stronger instability may develop briefly during the\n   evening over the TX Panhandle/western OK/southwest KS where lapse\n   rates will be steepest.\n\n   Storms are expected to form near the developing cold front after 00Z\n   and perhaps closer to 03Z from southwest KS into the TX Panhandle,\n   most likely a broken line of cells. A few of the earlier cells may\n   produce marginal hail. Shear profiles will remain strong as the\n   front continues east overnight. However, the relatively cool\n   boundary layer is expected to mitigate tornado potential. It appears\n   the most likely risk will be locally strong to damaging wind gusts.\n   If SBCAPE trends increase in later model runs, low tornado\n   probabilities could be needed.\n\n   ..Jewell.. 01/01/2027\n\n   CLICK TO GET WUUS02 PTSDY2 PRODUCT\n\n   NOTE: THE NEXT DAY 2 OUTLOOK IS SCHEDULED BY 0700Z"
+   "summary": "Thunderstorms associated with isolated severe wind gusts and marginally severe hail will be possible this evening across parts of the southern and central Plains.",
+   "text": "SPC AC 020551\n\n   Day 1 Convective Outlook  \n   NWS Storm Prediction Center Norman OK\n   1151 PM CST Fri Jan 01 2027\n\n   Valid 021200Z - 031200Z\n\n   ...THERE IS A MARGINAL RISK OF SEVERE THUNDERSTORMS ACROSS PARTS OF\n   THE SOUTHERN AND CENTRAL PLAINS...\n\n   ...SUMMARY...\n   Thunderstorms associated with isolated severe wind gusts and\n   marginally severe hail will be possible this evening across parts of\n   the southern and central Plains.\n\n   ...Southern and Central Plains...\n   An upper-level trough will move quickly eastward across the western\n   U.S. today, as mid-level flow becomes southwesterly over the\n   southern and central Plains. Ahead of the approaching system,\n   moisture advection will take place in the southern Plains. Surface\n   dewpoints are expected to increase into the mid to upper 50s F from\n   parts of west and north Texas northward into Oklahoma and\n   south-central Kansas. The western edge of the moist sector will\n   extend from west-central Texas northward into the Texas Panhandle\n   and western Kansas, where an axis of weak instability is forecast to\n   develop by late afternoon. To the west of this instability axis,\n   short-term model forecasts suggest that this convection will\n   organize into line and move eastward across the southern and central\n   Plains this evening.\n\n   Although instability will remain weak over the southern and central\n   High Plains, forecast soundings near the line of storms early this\n   evening have 0-6 km shear in the 55 to 60 knot range with 40 knots\n   of flow at about 1 km above the ground. This should support an\n   isolated potential for severe wind gusts along the stronger parts of\n   the line. 700-500 mb lapse rates in the 7.5 to 8 C/km range also\n   could be sufficient for an isolated large threat. In addition,\n   forecast hodographs are long and looped early this evening in the\n   eastern Texas Panhandle, with 0-3 km storm-relative helicity in the\n   300 to 350 m2/s2 range. This could support a marginal tornado\n   threat, mainly with rotating elements embedded in the line. The\n   potential for isolated severe wind gusts is expected to continue\n   through most of the evening as the line moves into north Texas,\n   central Oklahoma, central Kansas and south-central Nebraska.\n\n   ..Broyles/Halbert-E.. 01/02/2027\n\n   CLICK TO GET WUUS01 PTSDY1 PRODUCT\n\n   NOTE: THE NEXT DAY 1 OUTLOOK IS SCHEDULED BY 1300Z"
   },
   {
-   "day": 3,
+   "day": 2,
    "valid": "202701031200",
    "expires": "202701041200",
    "riskAtLaPorte": "No thunderstorm or severe risk area",
@@ -309,8 +296,19 @@
     "General Thunderstorms Risk",
     "Marginal Risk"
    ],
-   "summary": "Strong to severe storms are possible within the ArkLaTex vicinity on Sunday.",
-   "text": "SPC AC 010830\n\n   Day 3 Convective Outlook  \n   NWS Storm Prediction Center Norman OK\n   0230 AM CST Fri Jan 01 2027\n\n   Valid 031200Z - 041200Z\n\n   ...THERE IS A MARGINAL RISK OF SEVERE THUNDERSTORMS WITHIN THE\n   ARKLATEX VICINITY...\n\n   ...SUMMARY...\n   Strong to severe storms are possible within the ArkLaTex vicinity on\n   Sunday.\n\n   ...Synopsis...\n   A negatively tilted trough will lift through the Plains into the\n   Midwest on Sunday. The strongest mid-level flow will extend as far\n   south as the ArkLaTex vicinity, though this flow will be weakening\n   though the period. The surface low in the central Plains will weaken\n   with time as well. Moisture will continue to track northward at\n   least into parts of Arkansas. A cold front will serve as a focus for\n   convection from the lower Missouri Valley into portions of the lower\n   Mississippi Valley.\n\n   ...ArkLaTex Vicinity...\n   While mid-level ascent will tend to weaken and lift away from the\n   region with time, a zone of at least modest destabilization appears\n   possible where dewpoints in the upper 50s/low 60s F are most likely.\n   This area of more favorable low-level moisture will coincide with\n   moderately strong deep-layer shear during a portions of the\n   afternoon. A mix of linear structures and cells will be possible.\n   Wind damage will likely be the main concern. The threat for severe\n   weather appears marginal given the limited (500-750 J/kg MUCAPE)\n   buoyancy and poor low-level lapse rates.\n\n   ...Eastern Kansas...\n   Cold temperatures aloft (around -20 C or lower at 500 mb) will be\n   present. Though showers and thunderstorms early in the period will\n   tend to limit overall instability later in the day, this cold air\n   aloft will allow for isolated thunderstorms along the cold front.\n   This activity may be somewhat shallow in nature. Small hail could\n   occur, but severe hail does not appear likely.\n\n   ..Wendt.. 01/01/2027\n\n   CLICK TO GET WUUS03 PTSDY3 PRODUCT\n\n   NOTE: THE NEXT DAY 3 OUTLOOK IS SCHEDULED BY 1930Z"
+   "summary": "Strong to severe storms are possible on Sunday from northeast Texas into southwest Missouri.",
+   "text": "SPC AC 020652\n\n   Day 2 Convective Outlook  \n   NWS Storm Prediction Center Norman OK\n   1252 AM CST Sat Jan 02 2027\n\n   Valid 031200Z - 041200Z\n\n   ...THERE IS A MARGINAL RISK OF SEVERE THUNDERSTORMS FROM PARTS OF\n   EAST TEXAS INTO SOUTHERN MISSOURI...\n\n   ...SUMMARY...\n   Strong to severe storms are possible on Sunday from northeast Texas\n   into southwest Missouri.\n\n   ...Synopsis...\n   An upper-level trough will move through the southern Plains into\n   parts of the Mid-South and lower Missouri/mid-Mississippi Valleys.\n   This trough will lose amplitude as it lifts northeastward. An\n   initially deep surface cyclone in the central Plains will also\n   weaken with and attendant cold front slowing as it moves eastward.\n\n   ...ArkLaTex Vicinity...\n   While the main forcing for ascent will be located farther north, a\n   more favorable overlap of buoyancy (at least near-surface based) and\n   stronger effective shear will be present within the region during\n   the afternoon. Given the larger westerly component to the\n   mid/upper-level winds and the tendency for the surface boundary to\n   slow, supercell potential will be greater. Damaging winds are likely\n   to be the primary concern. The risk for a tornado or two as well as\n   marginally severe hail will be more conditional on a supercell mode\n   with surface-based CAPE developing. Hodographs will be somewhat\n   enlarged on the southern flank of the low-level jet and mid-level\n   lapse rates will be modestly steep.\n\n   ...Central Arkansas into southern Missouri...\n   Cloud cover is expected to keep temperatures cool and\n   destabilization less than farther south. That said, the track of the\n   mid-level jet will be through these areas during the late afternoon\n   and evening. Strong forcing for ascent appears likely to support the\n   development of a narrow band of convection. Low-level stability will\n   likely reduce the overall efficiency/coverage of strong to severe\n   wind gusts, but where even minimal buoyancy can develop such gusts\n   will be possible.\n\n   ..Wendt.. 01/02/2027\n\n   CLICK TO GET WUUS02 PTSDY2 PRODUCT\n\n   NOTE: THE NEXT DAY 2 OUTLOOK IS SCHEDULED BY 1730Z"
+  },
+  {
+   "day": 3,
+   "valid": "202701041200",
+   "expires": "202701051200",
+   "riskAtLaPorte": "No thunderstorm or severe risk area",
+   "riskAreasAnywhere": [
+    "General Thunderstorms Risk"
+   ],
+   "summary": "Potential for severe weather is expected to remain low on Monday.",
+   "text": "SPC AC 020824\n\n   Day 3 Convective Outlook  \n   NWS Storm Prediction Center Norman OK\n   0224 AM CST Sat Jan 02 2027\n\n   Valid 041200Z - 051200Z\n\n   ...NO SEVERE THUNDERSTORM AREAS FORECAST...\n\n   ...SUMMARY...\n   Potential for severe weather is expected to remain low on Monday.\n\n   ...Synopsis...\n   The primary shortwave trough across the CONUS will lift through the\n   Great Lakes on Monday. In its wake, flow aloft will become weaker\n   and quasi-zonal, particularly for central/southern portions of the\n   CONUS. A stalled and increasingly ill-defined frontal zone will be\n   positioned in the lower Mississippi Valley. Here, showers and\n   thunderstorms are likely to be ongoing during the early morning.\n   Mid-level flow will remain modestly strong, but low-level\n   flow/convergence will not be strong. Couple this with only marginal\n   buoyancy and potential for severe weather appears low.\n\n   ..Wendt.. 01/02/2027\n\n   CLICK TO GET WUUS03 PTSDY3 PRODUCT\n\n   NOTE: THE NEXT DAY 3 OUTLOOK IS SCHEDULED BY 1930Z"
   }
  ],
  "wpcExcessiveRain": [
@@ -339,9 +337,29 @@
   "about": "NWS hour-by-hour rain chances for work hours, 6 a.m. to 6 p.m. Central (30-49% = possible, 50%+ = likely).",
   "days": [
    {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "summary": "dry through work hours (6 a.m. to 6 p.m.)",
     "hours": [
+     {
+      "hour": 6,
+      "rainChancePercent": 0
+     },
+     {
+      "hour": 7,
+      "rainChancePercent": 0
+     },
+     {
+      "hour": 8,
+      "rainChancePercent": 0
+     },
+     {
+      "hour": 9,
+      "rainChancePercent": 0
+     },
+     {
+      "hour": 10,
+      "rainChancePercent": 0
+     },
      {
       "hour": 11,
       "rainChancePercent": 0
@@ -373,7 +391,7 @@
     ]
    },
    {
-    "date": "2027-01-02",
+    "date": "2027-01-03",
     "summary": "dry through work hours (6 a.m. to 6 p.m.)",
     "hours": [
      {
@@ -447,53 +465,10 @@
   },
   "days": [
    {
-    "date": "2027-01-01",
-    "nws": {
-     "high": 44,
-     "low": null,
-     "rain": 0
-    },
-    "models": {
-     "ncep_nbm_conus": {
-      "high": 44,
-      "low": 31,
-      "rain": 1
-     },
-     "ncep_hrrr_conus": {
-      "high": 42,
-      "low": 31,
-      "rain": 1
-     },
-     "gfs_seamless": {
-      "high": 42,
-      "low": 31,
-      "rain": 1
-     },
-     "ecmwf_ifs025": {
-      "high": 44,
-      "low": 29,
-      "rain": 0
-     }
-    },
-    "blend": {
-     "high": 44,
-     "low": 31
-    },
-    "adjusted": {
-     "high": 45,
-     "low": 29
-    },
-    "spread": {
-     "high": 2,
-     "low": 2
-    },
-    "note": "NWS and the models agree within a few degrees"
-   },
-   {
     "date": "2027-01-02",
     "nws": {
      "high": 41,
-     "low": 28,
+     "low": null,
      "rain": 0
     },
     "models": {
@@ -503,18 +478,18 @@
       "rain": 0
      },
      "ncep_hrrr_conus": {
-      "high": 37,
+      "high": 39,
       "low": 30,
       "rain": 0
      },
      "gfs_seamless": {
-      "high": 37,
+      "high": 39,
       "low": 30,
       "rain": 0
      },
      "ecmwf_ifs025": {
       "high": 40,
-      "low": 27,
+      "low": 26,
       "rain": 0
      }
     },
@@ -527,8 +502,8 @@
      "low": 26
     },
     "spread": {
-     "high": 4,
-     "low": 3
+     "high": 2,
+     "low": 4
     },
     "note": "NWS and the models agree within a few degrees"
    },
@@ -537,26 +512,28 @@
     "nws": {
      "high": 43,
      "low": 27,
-     "rain": 9
+     "rain": 7
     },
     "models": {
      "ncep_nbm_conus": {
-      "high": 43,
+      "high": 42,
       "low": 28,
       "rain": 0
      },
      "ncep_hrrr_conus": {
+      "high": 40,
+      "low": 30,
       "rain": 0
      },
      "gfs_seamless": {
-      "high": 42,
-      "low": 31,
+      "high": 40,
+      "low": 30,
       "rain": 0
      },
      "ecmwf_ifs025": {
       "high": 42,
       "low": 27,
-      "rain": 2
+      "rain": 0
      }
     },
     "blend": {
@@ -568,8 +545,8 @@
      "low": 26
     },
     "spread": {
-     "high": 1,
-     "low": 4
+     "high": 3,
+     "low": 3
     },
     "note": "NWS and the models agree within a few degrees"
    },
@@ -578,26 +555,26 @@
     "nws": {
      "high": 48,
      "low": 34,
-     "rain": 67
+     "rain": 51
     },
     "models": {
      "ncep_nbm_conus": {
       "high": 48,
-      "low": 36,
-      "rain": 57
+      "low": 35,
+      "rain": 26
      },
      "ncep_hrrr_conus": {
-      "rain": 57
+      "rain": 26
      },
      "gfs_seamless": {
-      "high": 44,
-      "low": 34,
-      "rain": 57
+      "high": 42,
+      "low": 35,
+      "rain": 26
      },
      "ecmwf_ifs025": {
       "high": 48,
       "low": 34,
-      "rain": 50
+      "rain": 61
      }
     },
     "blend": {
@@ -609,24 +586,65 @@
      "low": 32
     },
     "spread": {
+     "high": 6,
+     "low": 1
+    },
+    "note": "the models disagree on the high by 6 degrees (less certain)"
+   },
+   {
+    "date": "2027-01-05",
+    "nws": {
+     "high": 51,
+     "low": 41,
+     "rain": 18
+    },
+    "models": {
+     "ncep_nbm_conus": {
+      "high": 51,
+      "low": 43,
+      "rain": 22
+     },
+     "ncep_hrrr_conus": {
+      "rain": 22
+     },
+     "gfs_seamless": {
+      "high": 47,
+      "low": 41,
+      "rain": 22
+     },
+     "ecmwf_ifs025": {
+      "high": 50,
+      "low": 38,
+      "rain": 10
+     }
+    },
+    "blend": {
+     "high": 50,
+     "low": 41
+    },
+    "adjusted": {
+     "high": 51,
+     "low": 39
+    },
+    "spread": {
      "high": 4,
-     "low": 2
+     "low": 5
     },
     "note": "NWS and the models agree within a few degrees"
    }
   ],
   "suggested": [
    {
-    "date": "2027-01-02",
-    "high": 41,
-    "low": 26,
-    "rain": 0
-   },
-   {
     "date": "2027-01-03",
     "high": 43,
     "low": 26,
-    "rain": 9
+    "rain": 7
+   },
+   {
+    "date": "2027-01-04",
+    "high": 49,
+    "low": 32,
+    "rain": 51
    }
   ]
  },
